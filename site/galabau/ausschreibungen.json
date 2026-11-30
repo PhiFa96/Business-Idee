@@ -1,5 +1,467 @@
 [
   {
+    "id": "826350-2026",
+    "publishedAt": "2026-11-26T23:00:00.000Z",
+    "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
+    "buyer": "Landkreis Göttingen",
+    "buyerCity": "Göttingen",
+    "country": "DEU",
+    "cpv": [
+      "45112700",
+      "45000000",
+      "45112500",
+      "45112710",
+      "45112730",
+      "45233222",
+      "45233250",
+      "45236000",
+      "45342000",
+      "77300000",
+      "77310000"
+    ],
+    "cpvMain": "45112700",
+    "valueEur": null,
+    "deadline": "2026-12-14T10:00:00.000Z",
+    "nuts": [
+      "DE91C",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/826350-2026",
+    "matchedCpv": [
+      "45112710",
+      "77300000",
+      "77310000",
+      "45112700",
+      "45112730"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-11-27T14:10:16.388Z"
+  },
+  {
+    "id": "826999-2026",
+    "publishedAt": "2026-11-26T23:00:00.000Z",
+    "title": "Deutschland – Straßenreinigung – Rahmenvereinbarung Reinigung der Verkehrsflächen Konrad 1+2, 2027 - 2029",
+    "buyer": "Bundesgesellschaft für Endlagerung mbH (BGE)",
+    "buyerCity": "Peine",
+    "country": "DEU",
+    "cpv": [
+      "90611000",
+      "77314000"
+    ],
+    "cpvMain": "90611000",
+    "valueEur": null,
+    "deadline": "2027-01-13T09:00:00.000Z",
+    "nuts": [
+      "DE912",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/826999-2026",
+    "matchedCpv": [
+      "77314000"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-11-27T14:10:16.388Z"
+  },
+  {
+    "id": "825446-2026",
+    "publishedAt": "2026-11-26T23:00:00.000Z",
+    "title": "Deutschland – Baumpflege – Baumpflege im Stadtgebiet Salzgitters",
+    "buyer": "Stadt Salzgitter",
+    "buyerCity": "Salzgitter",
+    "country": "DEU",
+    "cpv": [
+      "77211500",
+      "77211400"
+    ],
+    "cpvMain": "77211500",
+    "valueEur": 477721.3,
+    "deadline": null,
+    "nuts": [
+      "DE912",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/825446-2026",
+    "matchedCpv": [
+      "77211500",
+      "77211400"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-11-27T14:10:16.388Z"
+  },
+  {
+    "id": "826077-2026",
+    "publishedAt": "2026-11-26T23:00:00.000Z",
+    "title": "Deutschland – Landschaftsgärtnerische Bauleistungen für Spielplätze – Landschaftsbauarbeiten",
+    "buyer": "Gemeindeverwaltung Haßloch",
+    "buyerCity": "Haßloch",
+    "country": "DEU",
+    "cpv": [
+      "45112723",
+      "45112500",
+      "45232452",
+      "45262522",
+      "45233222",
+      "37535200",
+      "45112710",
+      "45342000",
+      "44112100",
+      "44211000"
+    ],
+    "cpvMain": "45112723",
+    "valueEur": null,
+    "deadline": "2026-12-02T08:15:00.000Z",
+    "nuts": [
+      "DEB3C",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/826077-2026",
+    "matchedCpv": [
+      "45112710",
+      "45112723"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-11-27T14:10:16.388Z"
+  },
+  {
+    "id": "827014-2026",
+    "publishedAt": "2026-11-26T23:00:00.000Z",
+    "title": "Deutschland – Dachabdichtungs- und -dämmarbeiten – 118 KliPrien BA3 - RoMed Klinik Prien am Chiemsee-Erneuerung Funktionsbau - 118-3340 Dachabdichtung",
+    "buyer": "Kliniken der Stadt und des Lkr. Rosenheim GmbH",
+    "buyerCity": "Rosenheim",
+    "country": "DEU",
+    "cpv": [
+      "45261410",
+      "45112713"
+    ],
+    "cpvMain": "45261410",
+    "valueEur": 0,
+    "deadline": null,
+    "nuts": [
+      "DE21K",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/827014-2026",
+    "matchedCpv": [
+      "45112713"
+    ],
+    "score": 40,
+    "firstSeenAt": "2026-11-27T14:10:16.388Z"
+  },
+  {
+    "id": "823466-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Rahmenvertrag für Baumkontrolle und Erfassung",
+    "buyer": "Rennbahngemeinde Hoppegarten",
+    "buyerCity": "Hoppegarten",
+    "country": "DEU",
+    "cpv": [
+      "77310000"
+    ],
+    "cpvMain": "77310000",
+    "valueEur": 506250,
+    "deadline": "2027-01-11T08:00:00.000Z",
+    "nuts": [
+      "DE409",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/823466-2026",
+    "matchedCpv": [
+      "77310000"
+    ],
+    "score": 95,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "820972-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Grundstückspflege – Grünflächenpflege städtische Liegenschaften Wülfrath",
+    "buyer": "Kreis Mettmann - Der Landrat, Amt 10 -Zentrale Vergabestelle-",
+    "buyerCity": "Mettmann",
+    "country": "DEU",
+    "cpv": [
+      "77314000"
+    ],
+    "cpvMain": "77314000",
+    "valueEur": null,
+    "deadline": "2027-01-04T09:00:00.000Z",
+    "nuts": [
+      "DEA1C",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/820972-2026",
+    "matchedCpv": [
+      "77314000"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "822911-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – Landkreis Ludwigslust-Parchim - Erweiterungsbau für das Gymnasiales Schulzentrum in 19243 Wittenburg - Los 50 - Außenanlagen",
+    "buyer": "Landkreis Ludwigslust-Parchim - Der Landrat",
+    "buyerCity": "Parchim",
+    "country": "DEU",
+    "cpv": [
+      "45221250",
+      "03120000",
+      "45112700",
+      "45112710"
+    ],
+    "cpvMain": "45221250",
+    "valueEur": null,
+    "deadline": "2027-01-08T08:00:00.000Z",
+    "nuts": [
+      "DE80O",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/822911-2026",
+    "matchedCpv": [
+      "45112710",
+      "45112700"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "823497-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Rahmenvertrag für Baumpflege und -fällung",
+    "buyer": "Rennbahngemeinde Hoppegarten",
+    "buyerCity": "Hoppegarten",
+    "country": "DEU",
+    "cpv": [
+      "77310000",
+      "77211500"
+    ],
+    "cpvMain": "77310000",
+    "valueEur": null,
+    "deadline": "2026-12-15T09:00:00.000Z",
+    "nuts": [
+      "DE409",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/823497-2026",
+    "matchedCpv": [
+      "77310000",
+      "77211500"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "823930-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Grundstückspflege – Außenanlagenpflege und Winterdienst in Ueckermünde und Pasewalk",
+    "buyer": "Staatliches Bau- und Liegenschaftsamt Neubrandenburg",
+    "buyerCity": "Neubrandenburg",
+    "country": "DEU",
+    "cpv": [
+      "77314000",
+      "90620000",
+      "90630000",
+      "90612000"
+    ],
+    "cpvMain": "77314000",
+    "valueEur": null,
+    "deadline": "2027-01-07T22:59:00.000Z",
+    "nuts": [
+      "DE80N",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/823930-2026",
+    "matchedCpv": [
+      "77314000"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "823678-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Dienstleistungen im Gartenbau – A 4, A 14, Los 6 AM Döbeln, Trassennahe flächige Grünpflege",
+    "buyer": "Die Autobahn GmbH des Bundes - NL Ost",
+    "buyerCity": "Halle (Saale)",
+    "country": "DEU",
+    "cpv": [
+      "77300000",
+      "77310000"
+    ],
+    "cpvMain": "77300000",
+    "valueEur": 340458.88,
+    "deadline": null,
+    "nuts": [
+      "DED43",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/823678-2026",
+    "matchedCpv": [
+      "77300000",
+      "77310000"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "821172-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Pflege von Parkanlagen – Parkpflege Los 3",
+    "buyer": "Grün Berlin GmbH",
+    "buyerCity": "Berlin",
+    "country": "DEU",
+    "cpv": [
+      "77313000"
+    ],
+    "cpvMain": "77313000",
+    "valueEur": null,
+    "deadline": "2026-12-03T13:00:00.000Z",
+    "nuts": [
+      "DE300",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/821172-2026",
+    "matchedCpv": [
+      "77313000"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "821380-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Dienstleistungen im Gartenbau – RV - Pflege von Vegetationsflächen an den kommunalen Schulen in der Landeshauptstadt Dresden",
+    "buyer": "Landeshauptstadt Dresden, GB Bildung, Jugend und Sport, Amt für Schulen",
+    "buyerCity": "Dresden",
+    "country": "DEU",
+    "cpv": [
+      "77300000"
+    ],
+    "cpvMain": "77300000",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DED21",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/821380-2026",
+    "matchedCpv": [
+      "77300000"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "823958-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Hausmeisterdienste – Facility-Management Dienstleistung in der ZUE Wegberg",
+    "buyer": "Bezirksregierung Köln",
+    "buyerCity": "Köln",
+    "country": "DEU",
+    "cpv": [
+      "98341140",
+      "77300000",
+      "77310000",
+      "77314000",
+      "77340000",
+      "90620000",
+      "90630000",
+      "98341100"
+    ],
+    "cpvMain": "98341140",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DEA29",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/823958-2026",
+    "matchedCpv": [
+      "77300000",
+      "77310000",
+      "77314000",
+      "77340000"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "820545-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Pflegearbeiten für Sportplätze – RV Regenerationsarbeiten auf den Sportplätzen der Stadt Vechta",
+    "buyer": "Stadt Vechta",
+    "buyerCity": "Vechta",
+    "country": "DEU",
+    "cpv": [
+      "77320000"
+    ],
+    "cpvMain": "77320000",
+    "valueEur": null,
+    "deadline": "2027-01-13T22:59:00.000Z",
+    "nuts": [
+      "DE94F",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/820545-2026",
+    "matchedCpv": [
+      "77320000"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "820730-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Landschaftsgärtnerische Bauleistungen für Gartenanlagen – Freianlagen Neubau Stützpunktgebäude Balje",
+    "buyer": "Wasserstraßen- und Schifffahrtsamt Elbe-Nordsee",
+    "buyerCity": "Hamburg",
+    "country": "DEU",
+    "cpv": [
+      "45112712"
+    ],
+    "cpvMain": "45112712",
+    "valueEur": null,
+    "deadline": "2027-01-14T09:30:00.000Z",
+    "nuts": [
+      "DE939",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/820730-2026",
+    "matchedCpv": [
+      "45112712"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
+    "id": "821128-2026",
+    "publishedAt": "2026-11-25T23:00:00.000Z",
+    "title": "Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – Kurparkterrassen Bad Neuenahr-Ahrweiler / Büro- und Veranstaltungsgebäude: Dacharbeiten / Dämmung, Abdichtung, Entwässerung, Gründach, Spengler",
+    "buyer": "Ahrtal Marketing GmbH",
+    "buyerCity": "Bad Neuenahr-Ahrweiler",
+    "country": "DEU",
+    "cpv": [
+      "45260000",
+      "45261210",
+      "45261410",
+      "45321000",
+      "45261420",
+      "45112713"
+    ],
+    "cpvMain": "45260000",
+    "valueEur": 446910.23,
+    "deadline": null,
+    "nuts": [
+      "DEB12",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/821128-2026",
+    "matchedCpv": [
+      "45112713"
+    ],
+    "score": 60,
+    "firstSeenAt": "2026-11-26T14:12:57.962Z"
+  },
+  {
     "id": "819421-2026",
     "publishedAt": "2026-11-24T23:00:00.000Z",
     "title": "Deutschland – Baumpflege – BE-Objekte (Berlin), Baum-Ersterfassung, Regelkontrolle, Los 7-8, 2026",
@@ -1321,7 +1783,7 @@
       "77300000",
       "77310000"
     ],
-    "score": 68,
+    "score": 63,
     "firstSeenAt": "2026-11-17T13:44:39.935Z"
   },
   {
@@ -2503,7 +2965,7 @@
       "77310000",
       "45112700"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-11-10T12:53:52.450Z"
   },
   {
@@ -2753,7 +3215,7 @@
     "matchedCpv": [
       "45112713"
     ],
-    "score": 75,
+    "score": 60,
     "firstSeenAt": "2026-11-10T12:53:52.450Z"
   },
   {
@@ -2883,7 +3345,7 @@
     "matchedCpv": [
       "77314000"
     ],
-    "score": 95,
+    "score": 80,
     "firstSeenAt": "2026-11-09T13:13:35.556Z"
   },
   {
@@ -2907,7 +3369,7 @@
     "matchedCpv": [
       "77211500"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-11-09T13:13:35.556Z"
   },
   {
@@ -2931,7 +3393,7 @@
     "matchedCpv": [
       "45112710"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-11-09T13:13:35.556Z"
   },
   {
@@ -3097,7 +3559,7 @@
     "matchedCpv": [
       "77342000"
     ],
-    "score": 63,
+    "score": 48,
     "firstSeenAt": "2026-11-09T13:13:35.556Z"
   },
   {
@@ -3217,7 +3679,7 @@
     "matchedCpv": [
       "77211500"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-11-06T12:21:37.296Z"
   },
   {
@@ -3268,7 +3730,7 @@
     "matchedCpv": [
       "77211500"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-11-06T12:21:37.296Z"
   },
   {
@@ -3498,7 +3960,7 @@
     "matchedCpv": [
       "77310000"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-11-05T12:39:11.599Z"
   },
   {
@@ -3522,7 +3984,7 @@
     "matchedCpv": [
       "77300000"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-11-05T12:39:11.599Z"
   },
   {
@@ -3576,7 +4038,7 @@
     "matchedCpv": [
       "77310000"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-11-05T12:39:11.599Z"
   },
   {
@@ -3624,7 +4086,7 @@
     "matchedCpv": [
       "77211500"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-11-05T12:39:11.599Z"
   },
   {
@@ -3786,7 +4248,7 @@
     "matchedCpv": [
       "77310000"
     ],
-    "score": 95,
+    "score": 80,
     "firstSeenAt": "2026-11-04T12:24:07.370Z"
   },
   {
@@ -3810,7 +4272,7 @@
     "matchedCpv": [
       "77310000"
     ],
-    "score": 95,
+    "score": 80,
     "firstSeenAt": "2026-11-04T12:24:07.370Z"
   },
   {
@@ -4090,7 +4552,7 @@
     "matchedCpv": [
       "77313000"
     ],
-    "score": 68,
+    "score": 63,
     "firstSeenAt": "2026-11-02T12:46:08.276Z"
   },
   {

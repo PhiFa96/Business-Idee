@@ -2611,7 +2611,10 @@
     "826999-2026": "2026-11-27T14:10:16.388Z",
     "825446-2026": "2026-11-27T14:10:16.388Z",
     "826077-2026": "2026-11-27T14:10:16.388Z",
-    "827014-2026": "2026-11-27T14:10:16.388Z"
+    "827014-2026": "2026-11-27T14:10:16.388Z",
+    "829008-2026": "2026-11-30T15:59:27.046Z",
+    "829130-2026": "2026-11-30T15:59:27.046Z",
+    "830764-2026": "2026-11-30T15:59:27.046Z"
   },
   "notices": {
     "519810-2026": {
@@ -67150,7 +67153,7 @@
       "matchedCpv": [
         "77313000"
       ],
-      "score": 68
+      "score": 63
     },
     "758105-2026": {
       "id": "758105-2026",
@@ -67580,7 +67583,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 95
+      "score": 80
     },
     "767519-2026": {
       "id": "767519-2026",
@@ -67603,7 +67606,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 95
+      "score": 80
     },
     "765684-2026": {
       "id": "765684-2026",
@@ -67829,7 +67832,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 83
+      "score": 68
     },
     "769654-2026": {
       "id": "769654-2026",
@@ -67852,7 +67855,7 @@
       "matchedCpv": [
         "77300000"
       ],
-      "score": 83
+      "score": 68
     },
     "770589-2026": {
       "id": "770589-2026",
@@ -67904,7 +67907,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 83
+      "score": 68
     },
     "771295-2026": {
       "id": "771295-2026",
@@ -67950,7 +67953,7 @@
       "matchedCpv": [
         "77211500"
       ],
-      "score": 83
+      "score": 68
     },
     "768117-2026": {
       "id": "768117-2026",
@@ -68198,7 +68201,7 @@
       "matchedCpv": [
         "77211500"
       ],
-      "score": 83
+      "score": 68
     },
     "774392-2026": {
       "id": "774392-2026",
@@ -68247,7 +68250,7 @@
       "matchedCpv": [
         "77211500"
       ],
-      "score": 83
+      "score": 68
     },
     "772805-2026": {
       "id": "772805-2026",
@@ -68398,7 +68401,7 @@
       "matchedCpv": [
         "77314000"
       ],
-      "score": 95
+      "score": 80
     },
     "777844-2026": {
       "id": "777844-2026",
@@ -68421,7 +68424,7 @@
       "matchedCpv": [
         "77211500"
       ],
-      "score": 83
+      "score": 68
     },
     "777906-2026": {
       "id": "777906-2026",
@@ -68444,7 +68447,7 @@
       "matchedCpv": [
         "45112710"
       ],
-      "score": 83
+      "score": 68
     },
     "778876-2026": {
       "id": "778876-2026",
@@ -68604,7 +68607,7 @@
       "matchedCpv": [
         "77342000"
       ],
-      "score": 63
+      "score": 48
     },
     "780755-2026": {
       "id": "780755-2026",
@@ -68654,7 +68657,7 @@
         "77310000",
         "45112700"
       ],
-      "score": 83
+      "score": 68
     },
     "780694-2026": {
       "id": "780694-2026",
@@ -68895,7 +68898,7 @@
       "matchedCpv": [
         "45112713"
       ],
-      "score": 75
+      "score": 60
     },
     "781760-2026": {
       "id": "781760-2026",
@@ -70002,7 +70005,7 @@
         "77300000",
         "77310000"
       ],
-      "score": 68
+      "score": 63
     },
     "799846-2026": {
       "id": "799846-2026",
@@ -71804,7 +71807,98 @@
         "45112713"
       ],
       "score": 40
+    },
+    "829008-2026": {
+      "id": "829008-2026",
+      "publishedAt": "2026-11-29T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
+      "buyer": "Landkreis Göttingen",
+      "buyerCity": "Göttingen",
+      "country": "DEU",
+      "cpv": [
+        "45112700",
+        "45000000",
+        "45112500",
+        "45112710",
+        "45112730",
+        "45233222",
+        "45233250",
+        "45236000",
+        "45342000",
+        "77300000",
+        "77310000"
+      ],
+      "cpvMain": "45112700",
+      "valueEur": null,
+      "deadline": "2026-12-14T10:00:00.000Z",
+      "nuts": [
+        "DE91C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/829008-2026",
+      "matchedCpv": [
+        "45112710",
+        "77300000",
+        "77310000",
+        "45112700",
+        "45112730"
+      ],
+      "score": 83
+    },
+    "829130-2026": {
+      "id": "829130-2026",
+      "publishedAt": "2026-11-29T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Infrastrukturelles Gebäudemanagement für den Gesamtbestand",
+      "buyer": "GWB »Elstertal« - Geraer Wohnungsbaugesellschaft mbH",
+      "buyerCity": "Gera",
+      "country": "DEU",
+      "cpv": [
+        "77310000",
+        "90910000",
+        "90620000",
+        "98341140"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-01-20T09:00:00.000Z",
+      "nuts": [
+        "DEG02",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/829130-2026",
+      "matchedCpv": [
+        "77310000"
+      ],
+      "score": 83
+    },
+    "830764-2026": {
+      "id": "830764-2026",
+      "publishedAt": "2026-11-29T23:00:00.000Z",
+      "title": "Deutschland – Umweltüberwachung im Bau – Markterkundung ökologische Baubegleitung (Gehölze/Baumschutz)",
+      "buyer": "Stromnetz Berlin GmbH",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "71313450",
+        "71313000",
+        "71420000",
+        "71520000",
+        "71521000",
+        "77211500"
+      ],
+      "cpvMain": "71313450",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/830764-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 68
     }
   },
-  "lastRun": "2026-11-27T14:10:16.388Z"
+  "lastRun": "2026-11-30T15:59:27.046Z"
 }
