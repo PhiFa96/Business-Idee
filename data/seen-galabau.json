@@ -2614,7 +2614,13 @@
     "827014-2026": "2026-11-27T14:10:16.388Z",
     "829008-2026": "2026-11-30T15:59:27.046Z",
     "829130-2026": "2026-11-30T15:59:27.046Z",
-    "830764-2026": "2026-11-30T15:59:27.046Z"
+    "830764-2026": "2026-11-30T15:59:27.046Z",
+    "834977-2026": "2026-12-01T22:59:56.555Z",
+    "834278-2026": "2026-12-01T22:59:56.555Z",
+    "832205-2026": "2026-12-01T22:59:56.555Z",
+    "832052-2026": "2026-12-01T22:59:56.555Z",
+    "834970-2026": "2026-12-01T22:59:56.555Z",
+    "834135-2026": "2026-12-01T22:59:56.555Z"
   },
   "notices": {
     "519810-2026": {
@@ -67180,7 +67186,7 @@
         "77310000",
         "77340000"
       ],
-      "score": 68
+      "score": 63
     },
     "758447-2026": {
       "id": "758447-2026",
@@ -67230,7 +67236,7 @@
         "77300000",
         "77340000"
       ],
-      "score": 68
+      "score": 63
     },
     "758543-2026": {
       "id": "758543-2026",
@@ -67253,7 +67259,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 68
+      "score": 63
     },
     "758456-2026": {
       "id": "758456-2026",
@@ -67491,7 +67497,7 @@
         "45112710",
         "45112700"
       ],
-      "score": 68
+      "score": 63
     },
     "763516-2026": {
       "id": "763516-2026",
@@ -68132,7 +68138,7 @@
       "matchedCpv": [
         "77311000"
       ],
-      "score": 83
+      "score": 68
     },
     "772321-2026": {
       "id": "772321-2026",
@@ -68178,7 +68184,7 @@
       "matchedCpv": [
         "77311000"
       ],
-      "score": 83
+      "score": 68
     },
     "773401-2026": {
       "id": "773401-2026",
@@ -68703,7 +68709,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 83
+      "score": 68
     },
     "781630-2026": {
       "id": "781630-2026",
@@ -69046,7 +69052,7 @@
         "77300000",
         "77330000"
       ],
-      "score": 83
+      "score": 68
     },
     "784198-2026": {
       "id": "784198-2026",
@@ -69096,7 +69102,7 @@
         "77300000",
         "77314000"
       ],
-      "score": 83
+      "score": 68
     },
     "786259-2026": {
       "id": "786259-2026",
@@ -69375,7 +69381,7 @@
         "77310000",
         "77340000"
       ],
-      "score": 83
+      "score": 68
     },
     "788437-2026": {
       "id": "788437-2026",
@@ -69400,7 +69406,7 @@
         "77310000",
         "77300000"
       ],
-      "score": 83
+      "score": 68
     },
     "789090-2026": {
       "id": "789090-2026",
@@ -70137,7 +70143,7 @@
       "matchedCpv": [
         "45112713"
       ],
-      "score": 48
+      "score": 43
     },
     "801557-2026": {
       "id": "801557-2026",
@@ -71034,7 +71040,7 @@
         "45112710",
         "45112723"
       ],
-      "score": 68
+      "score": 63
     },
     "809234-2026": {
       "id": "809234-2026",
@@ -71090,7 +71096,7 @@
       "matchedCpv": [
         "45112710"
       ],
-      "score": 68
+      "score": 63
     },
     "817237-2026": {
       "id": "817237-2026",
@@ -71898,7 +71904,177 @@
         "77211500"
       ],
       "score": 68
+    },
+    "834977-2026": {
+      "id": "834977-2026",
+      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "title": "Deutschland – Aushub- und Erdbewegungsarbeiten – CEF-Maßnahmen 1. BA",
+      "buyer": "FEEG - Freiheit Emscher Entwicklungsgesellschaft mbH",
+      "buyerCity": "Essen",
+      "country": "DEU",
+      "cpv": [
+        "45112000",
+        "45111000",
+        "45232400",
+        "45112700",
+        "45112710",
+        "45113000",
+        "45232410",
+        "45232450",
+        "45112711"
+      ],
+      "cpvMain": "45112000",
+      "valueEur": 6162632.35,
+      "deadline": "2027-01-04T11:00:00.000Z",
+      "nuts": [
+        "DEA13",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/834977-2026",
+      "matchedCpv": [
+        "45112710",
+        "45112700",
+        "45112711"
+      ],
+      "score": 95
+    },
+    "834278-2026": {
+      "id": "834278-2026",
+      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – OV Ext. BK SM Forst",
+      "buyer": "Landesbetrieb Straßenwesen Brandenburg Dienststätte Wünsdorf",
+      "buyerCity": "Hoppegarten",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": null,
+      "deadline": "2027-01-07T08:00:00.000Z",
+      "nuts": [
+        "DE40G",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/834278-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 83
+    },
+    "832205-2026": {
+      "id": "832205-2026",
+      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "title": "Deutschland – Schneeräumung – Leistungen zum Winterdienst sowie Grünflächenpflege und Freiflächensäuberung für diverse von der BIM GmbH verwaltete Polizei-Liegenschaften im Berliner Stadtgebiet",
+      "buyer": "Land Berlin – Sondervermögen Immobilien des Landes Berlin (SILB) c/o BIM Berliner Immobilienmanagement GmbH",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "90620000",
+        "77300000",
+        "70000000",
+        "77310000",
+        "77340000",
+        "90600000",
+        "90610000",
+        "90630000"
+      ],
+      "cpvMain": "90620000",
+      "valueEur": 1310019.69,
+      "deadline": null,
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/832205-2026",
+      "matchedCpv": [
+        "77300000",
+        "77310000",
+        "77340000"
+      ],
+      "score": 80
+    },
+    "832052-2026": {
+      "id": "832052-2026",
+      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Grünflächenpflege 2027 ff.",
+      "buyer": "Grün Berlin GmbH",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77310000",
+        "77313000",
+        "77211500",
+        "77340000",
+        "77314100",
+        "77311000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/832052-2026",
+      "matchedCpv": [
+        "77310000",
+        "77313000",
+        "77211500",
+        "77340000",
+        "77311000",
+        "77314100"
+      ],
+      "score": 68
+    },
+    "834970-2026": {
+      "id": "834970-2026",
+      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "title": "Deutschland – Grundstückspflege – Grau und Grünpflege Zentrale Ginnheim und HV Hessen",
+      "buyer": "Deutsche Bundesbank, Zentralbereich Beschaffungen",
+      "buyerCity": "Frankfurt am Main",
+      "country": "DEU",
+      "cpv": [
+        "77314000"
+      ],
+      "cpvMain": "77314000",
+      "valueEur": 0,
+      "deadline": null,
+      "nuts": [
+        "DE712",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/834970-2026",
+      "matchedCpv": [
+        "77314000"
+      ],
+      "score": 60
+    },
+    "834135-2026": {
+      "id": "834135-2026",
+      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Neubau eines Informationszentrums \"Naturerlebnis Stausee\" an der Talsperre Kelbra - Freianlagen / Außenanlagen",
+      "buyer": "Talsperrenbetrieb Sachsen-Anhalt Anstalt öffentlichen Rechts",
+      "buyerCity": "Blankenburg / Harz",
+      "country": "DEU",
+      "cpv": [
+        "45112700",
+        "45112712",
+        "44113620"
+      ],
+      "cpvMain": "45112700",
+      "valueEur": 0,
+      "deadline": "2027-01-11T11:58:00.000Z",
+      "nuts": [
+        "DEE0A",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/834135-2026",
+      "matchedCpv": [
+        "45112700",
+        "45112712"
+      ],
+      "score": 55
     }
   },
-  "lastRun": "2026-11-30T15:59:27.046Z"
+  "lastRun": "2026-12-01T22:59:56.555Z"
 }
