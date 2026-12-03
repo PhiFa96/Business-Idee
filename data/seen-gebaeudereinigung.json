@@ -6299,7 +6299,48 @@
     "832182-2026": "2026-12-01T22:59:56.555Z",
     "833020-2026": "2026-12-01T22:59:56.555Z",
     "833302-2026": "2026-12-01T22:59:56.555Z",
-    "833733-2026": "2026-12-01T22:59:56.555Z"
+    "833733-2026": "2026-12-01T22:59:56.555Z",
+    "841393-2026": "2026-12-03T04:08:18.254Z",
+    "838018-2026": "2026-12-03T04:08:18.254Z",
+    "840324-2026": "2026-12-03T04:08:18.254Z",
+    "840377-2026": "2026-12-03T04:08:18.254Z",
+    "840401-2026": "2026-12-03T04:08:18.254Z",
+    "840409-2026": "2026-12-03T04:08:18.254Z",
+    "840808-2026": "2026-12-03T04:08:18.254Z",
+    "840993-2026": "2026-12-03T04:08:18.254Z",
+    "841397-2026": "2026-12-03T04:08:18.254Z",
+    "842262-2026": "2026-12-03T04:08:18.254Z",
+    "836222-2026": "2026-12-03T04:08:18.254Z",
+    "836416-2026": "2026-12-03T04:08:18.254Z",
+    "837363-2026": "2026-12-03T04:08:18.254Z",
+    "838010-2026": "2026-12-03T04:08:18.254Z",
+    "838121-2026": "2026-12-03T04:08:18.254Z",
+    "838347-2026": "2026-12-03T04:08:18.254Z",
+    "839131-2026": "2026-12-03T04:08:18.254Z",
+    "839358-2026": "2026-12-03T04:08:18.254Z",
+    "841081-2026": "2026-12-03T04:08:18.254Z",
+    "841149-2026": "2026-12-03T04:08:18.254Z",
+    "842622-2026": "2026-12-03T04:08:18.254Z",
+    "835673-2026": "2026-12-03T04:08:18.254Z",
+    "836478-2026": "2026-12-03T04:08:18.254Z",
+    "837103-2026": "2026-12-03T04:08:18.254Z",
+    "837109-2026": "2026-12-03T04:08:18.254Z",
+    "837879-2026": "2026-12-03T04:08:18.254Z",
+    "838945-2026": "2026-12-03T04:08:18.254Z",
+    "839371-2026": "2026-12-03T04:08:18.254Z",
+    "842082-2026": "2026-12-03T04:08:18.254Z",
+    "836701-2026": "2026-12-03T04:08:18.254Z",
+    "837447-2026": "2026-12-03T04:08:18.254Z",
+    "837665-2026": "2026-12-03T04:08:18.254Z",
+    "838539-2026": "2026-12-03T04:08:18.254Z",
+    "840462-2026": "2026-12-03T04:08:18.254Z",
+    "840481-2026": "2026-12-03T04:08:18.254Z",
+    "840818-2026": "2026-12-03T04:08:18.254Z",
+    "841679-2026": "2026-12-03T04:08:18.254Z",
+    "841795-2026": "2026-12-03T04:08:18.254Z",
+    "842413-2026": "2026-12-03T04:08:18.254Z",
+    "837319-2026": "2026-12-03T04:08:18.254Z",
+    "838852-2026": "2026-12-03T04:08:18.254Z"
   },
   "notices": {
     "447978-2026": {
@@ -163413,7 +163454,7 @@
       "matchedCpv": [
         "90911300"
       ],
-      "score": 68
+      "score": 63
     },
     "826346-2026": {
       "id": "826346-2026",
@@ -164326,7 +164367,1025 @@
         "90911200"
       ],
       "score": 68
+    },
+    "841393-2026": {
+      "id": "841393-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Fensterreinigung – Glas- und Rahmenreinigung ZDF Mainz",
+      "buyer": "Zweites Deutsches Fernsehen",
+      "buyerCity": "Mainz",
+      "country": "DEU",
+      "cpv": [
+        "90911300"
+      ],
+      "cpvMain": "90911300",
+      "valueEur": 290000,
+      "deadline": "2027-01-15T11:00:00.000Z",
+      "nuts": [
+        "DEB35",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/841393-2026",
+      "matchedCpv": [
+        "90911300"
+      ],
+      "score": 95
+    },
+    "838018-2026": {
+      "id": "838018-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – K20/K21 Reinigungsdienstleistungen (Unterhaltsreinigung) 2027-2028 (RV mit VO))",
+      "buyer": "Kunstsammlung Nordrhein-Westfalen",
+      "buyerCity": "Düsseldorf",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 1065915.44,
+      "deadline": "2027-01-04T11:00:00.000Z",
+      "nuts": [
+        "DEA11",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/838018-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 95
+    },
+    "840324-2026": {
+      "id": "840324-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Offenes Verfahren (EU-weit) zur Vergabe von Gebäudereinigungsleistungen (Unterhalts- und Glasreinigungsleistungen) für Bundesliegenschaften in Leipzig und Umgebung (Sachsen, Thüringen, Brandenburg), Bundesanstalt für Immobilienaufgaben, Direktion Erfurt VOEK 308-26",
+      "buyer": "Bundesanstalt für Immobilienaufgaben",
+      "buyerCity": "Bonn",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90911300"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-02-01T08:00:00.000Z",
+      "nuts": [
+        "DED51",
+        "DEU",
+        "DEG0M",
+        "DED53"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/840324-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911300"
+      ],
+      "score": 83
+    },
+    "840377-2026": {
+      "id": "840377-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – Reinigungsdienstleistungen DG Stralsund",
+      "buyer": "DRV Bund Einkaufsmanagement",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "90910000"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": null,
+      "deadline": "2027-01-19T09:00:00.000Z",
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/840377-2026",
+      "matchedCpv": [
+        "90910000"
+      ],
+      "score": 83
+    },
+    "840401-2026": {
+      "id": "840401-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Reinigungsleistung innen 7 Bürogebäude",
+      "buyer": "Jobcenter im Regionalverband Saarbrücken",
+      "buyerCity": "Saarbrücken",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-01-14T13:00:00.000Z",
+      "nuts": [
+        "DEC01",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/840401-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 83
+    },
+    "840409-2026": {
+      "id": "840409-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – BLB /Z /NL Düsseldorf/Infrastrukturelle Gebäudedienstleistungen/Unterhaltsreinigung_100-26-00159",
+      "buyer": "Bau- und Liegenschaftsbetrieb NRW Zentrale",
+      "buyerCity": "Düsseldorf",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90910000",
+        "90911100"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2026-12-15T10:00:00.000Z",
+      "nuts": [
+        "DEA11",
+        "DEU",
+        "DEA1C",
+        "DEA18",
+        "DEA1A",
+        "DEA19",
+        "DEA1D"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/840409-2026",
+      "matchedCpv": [
+        "90911200",
+        "90910000",
+        "90911100"
+      ],
+      "score": 83
+    },
+    "840808-2026": {
+      "id": "840808-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – ST 26043 Unterhalts- und Grundreinigung am Berufsbildungszentrum Grevenbroich (BBZ GV), Bergheimer Str. 53, 41515 Grevenbroich",
+      "buyer": "Rhein-Kreis Neuss - Die Landrätin - Zentrales Vergabemanagement",
+      "buyerCity": "Grevenbroich",
+      "country": "DEU",
+      "cpv": [
+        "90910000",
+        "90919300"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": null,
+      "deadline": "2027-01-14T08:00:00.000Z",
+      "nuts": [
+        "DEA1D",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/840808-2026",
+      "matchedCpv": [
+        "90910000",
+        "90919300"
+      ],
+      "score": 83
+    },
+    "840993-2026": {
+      "id": "840993-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhaltsreinigung für das ADBV Coburg",
+      "buyer": "Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - Zentrale Vergabestelle -",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2026-12-15T09:00:00.000Z",
+      "nuts": [
+        "DE243",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/840993-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 83
+    },
+    "841397-2026": {
+      "id": "841397-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhaltsreinigung/Grundreinigung",
+      "buyer": "Der Magistrat der Stadt Bad Soden am Taunus",
+      "buyerCity": "Bad Soden am Taunus",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90910000",
+        "90900000"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-01-13T09:00:00.000Z",
+      "nuts": [
+        "DE71A",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/841397-2026",
+      "matchedCpv": [
+        "90911200",
+        "90910000"
+      ],
+      "score": 83
+    },
+    "842262-2026": {
+      "id": "842262-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhaltsreinigung München",
+      "buyer": "Mobil Krankenkasse",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-01-11T12:00:00.000Z",
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/842262-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 83
+    },
+    "836222-2026": {
+      "id": "836222-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Reinigungsarbeiten",
+      "buyer": "Stadtwerke Unterschleißheim",
+      "buyerCity": "Unterschleißheim",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90910000"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-01-07T15:00:00.000Z",
+      "nuts": [
+        "DE21H",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/836222-2026",
+      "matchedCpv": [
+        "90911200",
+        "90910000"
+      ],
+      "score": 83
+    },
+    "836416-2026": {
+      "id": "836416-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhaltsreinigung Amt für Bodenmanagement und Finanzamt Eschwege (2 Lose)",
+      "buyer": "Land Hessen, vertreten durch das Hessische Competence Center -Beschaffungen-",
+      "buyerCity": "Wiesbaden",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-01-12T11:00:00.000Z",
+      "nuts": [
+        "DEB3C",
+        "DEU",
+        "DE737"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/836416-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 83
+    },
+    "837363-2026": {
+      "id": "837363-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Gebäude- und Glasreinigung für Zweckverband Schulzentrum Eichstätt-Schottenau",
+      "buyer": "Zweckverband Schulzentrum Eichstätt-Schottenau",
+      "buyerCity": "Eichstätt",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90911300"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-01-13T09:00:00.000Z",
+      "nuts": [
+        "DE219",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/837363-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911300"
+      ],
+      "score": 83
+    },
+    "838010-2026": {
+      "id": "838010-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Reinigungarbeiten AquariUSH Freizeitbad",
+      "buyer": "Stadtwerke Unterschleißheim",
+      "buyerCity": "Unterschleißheim",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-01-07T14:55:00.000Z",
+      "nuts": [
+        "DE21H",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/838010-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 83
+    },
+    "838121-2026": {
+      "id": "838121-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – Schule mit dem Förderschwerpunkt geistige Entwicklung Kurfürst-Johann-Georg, Käthe-Kollwitz-Straße 16, 08349 Johanngeorgenstadt_Unterhalts- und Grundreinigung",
+      "buyer": "Offizielle Bezeichnung: Landratsamt Erzgebirgskreis Abteilung 2, Referat 23000 Liegenschaften und Zentrale Dienste SG Zentraler Service- ZENTRALE VERGABESTELLE",
+      "buyerCity": "Annaberg-Buchholz",
+      "country": "DEU",
+      "cpv": [
+        "90910000"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": null,
+      "deadline": "2027-01-12T09:00:00.000Z",
+      "nuts": [
+        "DED42",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/838121-2026",
+      "matchedCpv": [
+        "90910000"
+      ],
+      "score": 83
+    },
+    "838347-2026": {
+      "id": "838347-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – Rahmenvereinbarung über Reinigung/Desinfektion RLT-Anlagen",
+      "buyer": "Bundeswehr-Dienstleistungszentrum Rostock",
+      "buyerCity": "Rostock",
+      "country": "DEU",
+      "cpv": [
+        "90910000",
+        "90900000"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": null,
+      "deadline": "2027-01-13T12:00:00.000Z",
+      "nuts": [
+        "DE803",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/838347-2026",
+      "matchedCpv": [
+        "90910000"
+      ],
+      "score": 83
+    },
+    "839131-2026": {
+      "id": "839131-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Offenes Verfahren (EU-weit) zur Vergabe von Gebäudereinigungsleistungen (Unterhalts- und Glasreinigungsleistungen) für eine Liegenschaft in Nordrhein-Westfalen (Münster), Bundesanstalt für Immobilienaufgaben, Direktion Dortmund VOEK 118-26",
+      "buyer": "Bundesanstalt für Immobilienaufgaben",
+      "buyerCity": "Bonn",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90911300"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2026-12-14T08:00:00.000Z",
+      "nuts": [
+        "DEA33",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/839131-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911300"
+      ],
+      "score": 83
+    },
+    "839358-2026": {
+      "id": "839358-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Grund- und Mittelschule Auf der Schanz",
+      "buyer": "Stadt Ingolstadt",
+      "buyerCity": "Ingolstadt",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 123811.66,
+      "deadline": null,
+      "nuts": [
+        "DE211",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/839358-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 80
+    },
+    "841081-2026": {
+      "id": "841081-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Reinigungsdienstleistungen für die Landespolizeiinspektion Gera (LPI)",
+      "buyer": "Thüringer Landesamt für Bau und Verkehr",
+      "buyerCity": "Erfurt",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 306476.8,
+      "deadline": null,
+      "nuts": [
+        "DEG02",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/841081-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 80
+    },
+    "841149-2026": {
+      "id": "841149-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhaltsreinigung Regionaldirektion München",
+      "buyer": "Berufsgenossenschaft Handel und Warenlogistik",
+      "buyerCity": "Mannheim",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 364296,
+      "deadline": null,
+      "nuts": [
+        "DE21H",
+        "DEU",
+        "DE212"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/841149-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 80
+    },
+    "842622-2026": {
+      "id": "842622-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Büroreinigung – Unterhaltsreinigung in den Liegenschaften des Polizeipräsidiums Hagen",
+      "buyer": "Polizeipräsidium Hagen",
+      "buyerCity": "Hagen",
+      "country": "DEU",
+      "cpv": [
+        "90919200",
+        "90911200"
+      ],
+      "cpvMain": "90919200",
+      "valueEur": 4250000,
+      "deadline": null,
+      "nuts": [
+        "DEA53",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/842622-2026",
+      "matchedCpv": [
+        "90919200",
+        "90911200"
+      ],
+      "score": 80
+    },
+    "835673-2026": {
+      "id": "835673-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Wohnungs-, Gebäude- und Fensterreinigung – Unterhalts-, Grund-, Zusatz- und Glasreinigung 2027 bis 2028 mit Verlängerungsoption um 2x ein weiteres Jahr - 10 Objekte",
+      "buyer": "Stadt Amberg",
+      "buyerCity": "Amberg",
+      "country": "DEU",
+      "cpv": [
+        "90911000",
+        "90911200",
+        "90911300"
+      ],
+      "cpvMain": "90911000",
+      "valueEur": 832211.13,
+      "deadline": null,
+      "nuts": [
+        "DE231",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/835673-2026",
+      "matchedCpv": [
+        "90911000",
+        "90911200",
+        "90911300"
+      ],
+      "score": 80
+    },
+    "836478-2026": {
+      "id": "836478-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Offenes Verfahren (EU-weit) zur Vergabe von Gebäudereinigungsleistungen (Unterhalts- und Glasreinigungsleistungen) für Bundesliegenschaften in Stuttgart u. U. (Baden-Württemberg), Bundesanstalt für Immobilienaufgaben, Direktion Freiburg - VOEK 202-25",
+      "buyer": "Bundesanstalt für Immobilienaufgaben",
+      "buyerCity": "Bonn",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90911300"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 5097082,
+      "deadline": null,
+      "nuts": [
+        "DE111",
+        "DE116",
+        "DE115",
+        "DE143",
+        "DE141",
+        "DE12A",
+        "DE113",
+        "DE112",
+        "DE11B",
+        "DE11A",
+        "DE117",
+        "DE118",
+        "DE119",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/836478-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911300"
+      ],
+      "score": 80
+    },
+    "837103-2026": {
+      "id": "837103-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – BKE Erweiterungsbau - Baureinigung - Vergabe 1016/2026",
+      "buyer": "Bundesamt für Bauwesen und Raumordnung, in Vertretung für die Bundesrepublik Deutschland",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 443846.9,
+      "deadline": null,
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/837103-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 80
+    },
+    "837109-2026": {
+      "id": "837109-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Offenes Verfahren (EU-weit) zur Vergabe von Gebäudereinigungsleistungen (Unterhaltsreinigung) für vier Liegenschaften in Bad Reichenhall und Traunstein, VOEK 067-26",
+      "buyer": "Bundesanstalt für Immobilienaufgaben",
+      "buyerCity": "Bonn",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 553866.42,
+      "deadline": null,
+      "nuts": [
+        "DE215",
+        "DE21M",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/837109-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 80
+    },
+    "837879-2026": {
+      "id": "837879-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Offenes Verfahren (EU-weit) zur Vergabe von Gebäudereinigungsleistungen (Unterhalts- und Glasreinigungsleistungen) für Bundesliegenschaften in Frankfurt am Main, Offenbach am Main, Bingen am Rhein und Langen, VOEK 158-26",
+      "buyer": "Bundesanstalt für Immobilienaufgaben",
+      "buyerCity": "Bonn",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90911300"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 2039597,
+      "deadline": null,
+      "nuts": [
+        "DE712",
+        "DE713",
+        "DEB3J",
+        "DE71C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/837879-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911300"
+      ],
+      "score": 80
+    },
+    "838945-2026": {
+      "id": "838945-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – 10041600-Unterhaltsreinigung inkl. Regieleistungen für Veranstaltungen am GIZ Standort Berlin Repräsentanz",
+      "buyer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+      "buyerCity": "Eschborn",
+      "country": "DEU",
+      "cpv": [
+        "90910000",
+        "90911000",
+        "90911200"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": 346747.48,
+      "deadline": null,
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/838945-2026",
+      "matchedCpv": [
+        "90910000",
+        "90911000",
+        "90911200"
+      ],
+      "score": 80
+    },
+    "839371-2026": {
+      "id": "839371-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – Spülleistungen im Personalrestaurant und der de-zentralen Spüldienstleistungen für das Universitätsklinikum Aachen",
+      "buyer": "Universitätsklinikum Aachen AöR",
+      "buyerCity": "Aachen",
+      "country": "DEU",
+      "cpv": [
+        "90910000"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DEA2D",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/839371-2026",
+      "matchedCpv": [
+        "90910000"
+      ],
+      "score": 68
+    },
+    "842082-2026": {
+      "id": "842082-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhalts- und Glasreinigungsarbeiten im Dienstgebäude Don-Bosco-Str. 1 des LUA",
+      "buyer": "Landesamt für Umwelt- und Arbeitsschutz",
+      "buyerCity": "Saarbrücken",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90911300"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DEC01",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/842082-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911300"
+      ],
+      "score": 68
+    },
+    "836701-2026": {
+      "id": "836701-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhaltsreinigung im JuGS Gailhof, Am Jugendheim 7 in 30900 Wedemark",
+      "buyer": "Region Hannover",
+      "buyerCity": "Hannover",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE929",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/836701-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 68
+    },
+    "837447-2026": {
+      "id": "837447-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Vergabe Unterhaltsreinigung der Universität Augsburg (Verfahren nach Zurückversetzung)",
+      "buyer": "Universität Augsburg",
+      "buyerCity": "Augsburg",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90919200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2026-12-09T07:00:00.000Z",
+      "nuts": [
+        "DE271",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/837447-2026",
+      "matchedCpv": [
+        "90911200",
+        "90919200"
+      ],
+      "score": 68
+    },
+    "837665-2026": {
+      "id": "837665-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – Reinigungsdienstleistungen in der Zentralen Unterbringungseinrichtung Krefeld",
+      "buyer": "Bezirksregierung Düsseldorf",
+      "buyerCity": "Düsseldorf",
+      "country": "DEU",
+      "cpv": [
+        "90910000",
+        "90911000",
+        "90911100",
+        "90911200"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DEA14",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/837665-2026",
+      "matchedCpv": [
+        "90910000",
+        "90911000",
+        "90911100",
+        "90911200"
+      ],
+      "score": 68
+    },
+    "838539-2026": {
+      "id": "838539-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Entleerung von Abfallbehältern – 2026/0381 Entsorgung von Haus- und Sperrmüll (gemischte Siedlungsabfälle) am Standort Munster (außerhalb der bestehenden Satzung) inklusive Behältergestellung",
+      "buyer": "Bundeswehr-Dienstleistungszentrum Munster",
+      "buyerCity": "Munster",
+      "country": "DEU",
+      "cpv": [
+        "90918000"
+      ],
+      "cpvMain": "90918000",
+      "valueEur": null,
+      "deadline": "2026-12-17T12:00:00.000Z",
+      "nuts": [
+        "DE938",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/838539-2026",
+      "matchedCpv": [
+        "90918000"
+      ],
+      "score": 63
+    },
+    "840462-2026": {
+      "id": "840462-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Gebäude- und Glasreinigung der Justizbehörden Amberg",
+      "buyer": "Freistaat Bayern - vertreten durch den Präsidenten des Landgerichts Amberg",
+      "buyerCity": "Amberg",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90911300"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 828.502,
+      "deadline": null,
+      "nuts": [
+        "DE231",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/840462-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911300"
+      ],
+      "score": 60
+    },
+    "840481-2026": {
+      "id": "840481-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – Umbau und Sanierung der Nikolaikirche Anklam zur Integration des Lilienthal Flight Museum (LFM)",
+      "buyer": "Hansestadt Anklam",
+      "buyerCity": "Anklam",
+      "country": "DEU",
+      "cpv": [
+        "90910000",
+        "90911200",
+        "45212300"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": 47937.66,
+      "deadline": null,
+      "nuts": [
+        "DE80N",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/840481-2026",
+      "matchedCpv": [
+        "90910000",
+        "90911200"
+      ],
+      "score": 60
+    },
+    "840818-2026": {
+      "id": "840818-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Baureinigung - Neubau der Goetheschule in Marl",
+      "buyer": "Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabestelle",
+      "buyerCity": "Marl",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "90911200"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": 38107.26,
+      "deadline": null,
+      "nuts": [
+        "DEA36",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/840818-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 60
+    },
+    "841679-2026": {
+      "id": "841679-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Denksteinweg 17 - Baureinigung",
+      "buyer": "SBH | Schulbau Hamburg",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "90910000"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": 9983,
+      "deadline": null,
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/841679-2026",
+      "matchedCpv": [
+        "90910000"
+      ],
+      "score": 60
+    },
+    "841795-2026": {
+      "id": "841795-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhaltsreinigung Finanzamt Nürnberg",
+      "buyer": "Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - Zentrale Vergabestelle -",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 0,
+      "deadline": null,
+      "nuts": [
+        "DE254",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/841795-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 60
+    },
+    "842413-2026": {
+      "id": "842413-2026",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "title": "Deutschland – Entleerung von Abfallbehältern – Durchführung der Papierkorbentleerungen im Gebiet der Stadt Görlitz für 4 Jahre | Offenes Verfahren gemäß § 15 VgV",
+      "buyer": "Stadtverwaltung Görlitz",
+      "buyerCity": "Görlitz",
+      "country": "DEU",
+      "cpv": [
+        "90918000"
+      ],
+      "cpvMain": "90918000",
+      "valueEur": 376806.24,
+      "deadline": null,
+      "nuts": [
+        "DED2D",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/842413-2026",
+      "matchedCpv": [
+        "90918000"
+      ],
+      "score": 60
+    },
+    "837319-2026": {
+      "id": "837319-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Reinigung von Schulen – Unterhalts-, Grund- und Tagesreinigung an 6 Schul- und 2 Schulfilialstandorten",
+      "buyer": "Bezirksamt Spandau von Berlin",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "90919300"
+      ],
+      "cpvMain": "90919300",
+      "valueEur": 852361.77,
+      "deadline": null,
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/837319-2026",
+      "matchedCpv": [
+        "90919300"
+      ],
+      "score": 60
+    },
+    "838852-2026": {
+      "id": "838852-2026",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Ausschreibung Gebäudereinigung - Gemeinde Baierbrunn",
+      "buyer": "Gemeinde Baierbrunn",
+      "buyerCity": "Baierbrunn",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90900000"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 0,
+      "deadline": null,
+      "nuts": [
+        "DE21H",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/838852-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 60
     }
   },
-  "lastRun": "2026-12-01T22:59:56.555Z"
+  "lastRun": "2026-12-03T04:08:18.254Z"
 }
