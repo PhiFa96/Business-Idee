@@ -6378,7 +6378,18 @@
     "849896-2026": "2026-12-07T15:58:59.903Z",
     "850483-2026": "2026-12-07T15:58:59.903Z",
     "847659-2026": "2026-12-07T15:58:59.903Z",
-    "849796-2026": "2026-12-07T15:58:59.903Z"
+    "849796-2026": "2026-12-07T15:58:59.903Z",
+    "851675-2026": "2026-12-08T15:48:47.826Z",
+    "852202-2026": "2026-12-08T15:48:47.826Z",
+    "852370-2026": "2026-12-08T15:48:47.826Z",
+    "853007-2026": "2026-12-08T15:48:47.826Z",
+    "853219-2026": "2026-12-08T15:48:47.826Z",
+    "853475-2026": "2026-12-08T15:48:47.826Z",
+    "853675-2026": "2026-12-08T15:48:47.826Z",
+    "852266-2026": "2026-12-08T15:48:47.826Z",
+    "852375-2026": "2026-12-08T15:48:47.826Z",
+    "852979-2026": "2026-12-08T15:48:47.826Z",
+    "853753-2026": "2026-12-08T15:48:47.826Z"
   },
   "notices": {
     "447978-2026": {
@@ -157228,7 +157239,7 @@
       "matchedCpv": [
         "90910000"
       ],
-      "score": 68
+      "score": 63
     },
     "777935-2026": {
       "id": "777935-2026",
@@ -158779,7 +158790,7 @@
         "90911200",
         "90911300"
       ],
-      "score": 83
+      "score": 68
     },
     "787066-2026": {
       "id": "787066-2026",
@@ -158906,7 +158917,7 @@
         "90911000",
         "90911200"
       ],
-      "score": 83
+      "score": 68
     },
     "787813-2026": {
       "id": "787813-2026",
@@ -160766,7 +160777,7 @@
         "90911200",
         "90911300"
       ],
-      "score": 83
+      "score": 68
     },
     "800816-2026": {
       "id": "800816-2026",
@@ -161029,7 +161040,7 @@
       "matchedCpv": [
         "90911200"
       ],
-      "score": 83
+      "score": 68
     },
     "805795-2026": {
       "id": "805795-2026",
@@ -162553,7 +162564,7 @@
         "90911200",
         "90911300"
       ],
-      "score": 83
+      "score": 68
     },
     "817757-2026": {
       "id": "817757-2026",
@@ -164310,7 +164321,7 @@
         "90911000",
         "90911300"
       ],
-      "score": 68
+      "score": 63
     },
     "832182-2026": {
       "id": "832182-2026",
@@ -166359,7 +166370,284 @@
         "90911000"
       ],
       "score": 60
+    },
+    "851675-2026": {
+      "id": "851675-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – Unterhaltsreinigung ab Mai 2027",
+      "buyer": "Grün Berlin GmbH",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "90910000"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": null,
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/851675-2026",
+      "matchedCpv": [
+        "90910000"
+      ],
+      "score": 83
+    },
+    "852202-2026": {
+      "id": "852202-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Wohnungs-, Gebäude- und Fensterreinigung – Gebäudereinigung für die Gebäude F, S",
+      "buyer": "Freistaat Bayern, vertreten durch die Hochschule für Angewandte Wissenschaften München",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "90911000",
+        "90911200",
+        "90911300"
+      ],
+      "cpvMain": "90911000",
+      "valueEur": null,
+      "deadline": "2027-01-12T09:00:00.000Z",
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/852202-2026",
+      "matchedCpv": [
+        "90911000",
+        "90911200",
+        "90911300"
+      ],
+      "score": 83
+    },
+    "852370-2026": {
+      "id": "852370-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Vertrag über die Unterhaltsreinigung in der Liegenschaft der Bundeswehr in Warendorf und Milte",
+      "buyer": "Bundeswehr-Dienstleistungszentrum Münster",
+      "buyerCity": "Münster",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2026-12-21T12:00:00.000Z",
+      "nuts": [
+        "DEA38",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/852370-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 83
+    },
+    "853007-2026": {
+      "id": "853007-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhalts-, Grund- und Glasreinigung",
+      "buyer": "Leibniz-Institut für Plasmaforschung & Technologie",
+      "buyerCity": "Greifswald, Hansestadt",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90911300"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-01-07T10:30:00.000Z",
+      "nuts": [
+        "DE80N",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/853007-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911300"
+      ],
+      "score": 83
+    },
+    "853219-2026": {
+      "id": "853219-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Vergabe Reinigungsleistungen",
+      "buyer": "Landkreis Ebersberg",
+      "buyerCity": "Ebersberg",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90911300",
+        "90911000"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-01-12T11:00:00.000Z",
+      "nuts": [
+        "DE218",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/853219-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911300",
+        "90911000"
+      ],
+      "score": 83
+    },
+    "853475-2026": {
+      "id": "853475-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhaltsreingiung in der Direktion Bonn für die Berufsgenossenschaft Handel und Warenlogistik",
+      "buyer": "Berufsgenossenschaft Handel und Warenlogistik",
+      "buyerCity": "Mannheim",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 248190,
+      "deadline": null,
+      "nuts": [
+        "DEA22",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/853475-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 80
+    },
+    "853675-2026": {
+      "id": "853675-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhalts- und Grundreinigung für Objekte der Verbandsgemeinde Linz am Rhein",
+      "buyer": "Verbandsgemeindeverwaltung Linz am Rhein",
+      "buyerCity": "Linz am Rhein",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 369212.5,
+      "deadline": null,
+      "nuts": [
+        "DEB18",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/853675-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 80
+    },
+    "852266-2026": {
+      "id": "852266-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Wohnungs-, Gebäude- und Fensterreinigung – Infrastrukturelle Facility Services 2027 - 08_2026",
+      "buyer": "Labor Berlin - Charité Vivantes GmbH",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "90911000",
+        "77314000",
+        "90610000",
+        "90620000",
+        "90630000",
+        "90900000",
+        "90910000",
+        "90911200",
+        "90911300",
+        "90922000"
+      ],
+      "cpvMain": "90911000",
+      "valueEur": 2000,
+      "deadline": "2027-01-13T10:00:00.000Z",
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/852266-2026",
+      "matchedCpv": [
+        "90911000",
+        "90910000",
+        "90911200",
+        "90911300"
+      ],
+      "score": 75
+    },
+    "852375-2026": {
+      "id": "852375-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – Abschluss eines Dienstleistungsvertrages für Reinigungsleistungen im Dienstgebäude AIB Halle - SLD-2026-0408",
+      "buyer": "Amt für Immobilien- und Baumanagement Halle (Saale) (AIB Halle)",
+      "buyerCity": "Halle (Saale)",
+      "country": "DEU",
+      "cpv": [
+        "90910000",
+        "71200000",
+        "71240000"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": null,
+      "deadline": "2026-12-15T11:00:00.000Z",
+      "nuts": [
+        "DEE02",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/852375-2026",
+      "matchedCpv": [
+        "90910000"
+      ],
+      "score": 68
+    },
+    "852979-2026": {
+      "id": "852979-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Wohnungs-, Gebäude- und Fensterreinigung – Unterhalts- und Sonderreinigung im Hessischen Landtag",
+      "buyer": "Land Hessen, vertreten durch das Hessische Competence Center -Beschaffungen-",
+      "buyerCity": "Wiesbaden",
+      "country": "DEU",
+      "cpv": [
+        "90911000"
+      ],
+      "cpvMain": "90911000",
+      "valueEur": null,
+      "deadline": "2026-12-16T11:00:00.000Z",
+      "nuts": [
+        "DE714",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/852979-2026",
+      "matchedCpv": [
+        "90911000"
+      ],
+      "score": 68
+    },
+    "853753-2026": {
+      "id": "853753-2026",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "title": "Deutschland – Reinigung von Schulen – Unterhaltsreinigung von Grundschulen im Stadtgebiet Solingen",
+      "buyer": "Stadt Solingen",
+      "buyerCity": "Solingen",
+      "country": "DEU",
+      "cpv": [
+        "90919300"
+      ],
+      "cpvMain": "90919300",
+      "valueEur": null,
+      "deadline": "2027-01-06T09:00:00.000Z",
+      "nuts": [
+        "DEA19",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/853753-2026",
+      "matchedCpv": [
+        "90919300"
+      ],
+      "score": 63
     }
   },
-  "lastRun": "2026-12-07T15:58:59.903Z"
+  "lastRun": "2026-12-08T15:48:47.826Z"
 }
