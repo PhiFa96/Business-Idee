@@ -1,5 +1,1254 @@
 [
   {
+    "id": "847599-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Elektroinstallationsarbeiten – Elektroinstallation",
+    "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung, SG Bau",
+    "buyerCity": "Erlangen",
+    "country": "DEU",
+    "cpv": [
+      "45311200"
+    ],
+    "cpvMain": "45311200",
+    "valueEur": 5157822.98,
+    "deadline": "2027-01-26T08:10:00.000Z",
+    "nuts": [
+      "DE254",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847599-2026",
+    "matchedCpv": [
+      "45311200"
+    ],
+    "score": 95,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "846885-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bauinstallationsarbeiten – Heizungsinstallation, Sanitärinstallation",
+    "buyer": "Stadt Sankt Augustin",
+    "buyerCity": "Sankt Augustin",
+    "country": "DEU",
+    "cpv": [
+      "45300000",
+      "45330000",
+      "45332400",
+      "45331100"
+    ],
+    "cpvMain": "45300000",
+    "valueEur": null,
+    "deadline": "2027-01-21T10:00:00.000Z",
+    "nuts": [
+      "DEA2C",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/846885-2026",
+    "matchedCpv": [
+      "45330000",
+      "45332400",
+      "45331100"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "846957-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installateurarbeiten – Neubau Wohnheim und Förderstätte",
+    "buyer": "Rummelsberger Diakonie e.V.",
+    "buyerCity": "Schwarzenbruck",
+    "country": "DEU",
+    "cpv": [
+      "45330000",
+      "45331200"
+    ],
+    "cpvMain": "45330000",
+    "valueEur": null,
+    "deadline": "2027-01-22T10:00:00.000Z",
+    "nuts": [
+      "DE254",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/846957-2026",
+    "matchedCpv": [
+      "45330000",
+      "45331200"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847160-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bauarbeiten – Sanierung GGS Bergstraße Alt-Wetter - Sanitär",
+    "buyer": "Stadt Wetter (Ruhr)",
+    "buyerCity": "Wetter (Ruhr)",
+    "country": "DEU",
+    "cpv": [
+      "45000000",
+      "45232460",
+      "45332000",
+      "45332200",
+      "45332300",
+      "45332400",
+      "45330000"
+    ],
+    "cpvMain": "45000000",
+    "valueEur": null,
+    "deadline": "2027-01-19T09:00:00.000Z",
+    "nuts": [
+      "DEA56",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847160-2026",
+    "matchedCpv": [
+      "45332000",
+      "45330000",
+      "45332200",
+      "45332300",
+      "45332400"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847664-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bauarbeiten – Sanierung Geschwister-Scholl-Gymnasium Stadt Wetter (Ruhr) - Sanitärtechnische Anlagen",
+    "buyer": "Stadt Wetter (Ruhr)",
+    "buyerCity": "Wetter (Ruhr)",
+    "country": "DEU",
+    "cpv": [
+      "45000000",
+      "45232460",
+      "45332200",
+      "45332300",
+      "45332400",
+      "45332000",
+      "45330000",
+      "45343200"
+    ],
+    "cpvMain": "45000000",
+    "valueEur": null,
+    "deadline": "2027-01-14T09:00:00.000Z",
+    "nuts": [
+      "DEA56",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847664-2026",
+    "matchedCpv": [
+      "45332000",
+      "45330000",
+      "45332200",
+      "45332300",
+      "45332400"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "848464-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Sonstige Elektroinstallationsarbeiten – Neubau Wohnheim und Förderstätte",
+    "buyer": "Rummelsberger Diakonie e.V.",
+    "buyerCity": "Schwarzenbruck",
+    "country": "DEU",
+    "cpv": [
+      "45317000"
+    ],
+    "cpvMain": "45317000",
+    "valueEur": null,
+    "deadline": "2027-01-22T07:00:00.000Z",
+    "nuts": [
+      "DE254",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/848464-2026",
+    "matchedCpv": [
+      "45317000"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "848817-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bauarbeiten – Sanierung GGS Bergstraße Alt-Wetter - Elektro",
+    "buyer": "Stadt Wetter (Ruhr)",
+    "buyerCity": "Wetter (Ruhr)",
+    "country": "DEU",
+    "cpv": [
+      "45000000",
+      "45311000",
+      "45311200",
+      "45312000",
+      "45312100",
+      "45312200",
+      "45316000",
+      "45300000",
+      "45315100",
+      "45317000",
+      "45317300",
+      "45315400",
+      "45315300",
+      "45310000",
+      "45315600"
+    ],
+    "cpvMain": "45000000",
+    "valueEur": null,
+    "deadline": "2027-01-19T09:00:00.000Z",
+    "nuts": [
+      "DEA56",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/848817-2026",
+    "matchedCpv": [
+      "45311000",
+      "45311200",
+      "45316000",
+      "45317000",
+      "45310000",
+      "45312000",
+      "45312100",
+      "45312200",
+      "45315100",
+      "45317300",
+      "45315400",
+      "45315300",
+      "45315600"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "848867-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installateurarbeiten – Neubau Wohnheim und Förderstätte",
+    "buyer": "Rummelsberger Diakonie e.V.",
+    "buyerCity": "Schwarzenbruck",
+    "country": "DEU",
+    "cpv": [
+      "45330000",
+      "45332000",
+      "45332400"
+    ],
+    "cpvMain": "45330000",
+    "valueEur": null,
+    "deadline": "2027-01-22T08:00:00.000Z",
+    "nuts": [
+      "DE254",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/848867-2026",
+    "matchedCpv": [
+      "45330000",
+      "45332000",
+      "45332400"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849458-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bauarbeiten – Sanierung Geschwister-Scholl-Gymnasium Stadt Wetter (Ruhr) - Starkstrom/Schwachstrom",
+    "buyer": "Stadt Wetter (Ruhr)",
+    "buyerCity": "Wetter (Ruhr)",
+    "country": "DEU",
+    "cpv": [
+      "45000000",
+      "45315600",
+      "45311000",
+      "45316000",
+      "45312100",
+      "45312200",
+      "45212190",
+      "42521000",
+      "45311200",
+      "45315100",
+      "45315400",
+      "45315700",
+      "45317000",
+      "45317300"
+    ],
+    "cpvMain": "45000000",
+    "valueEur": null,
+    "deadline": "2027-01-14T11:00:00.000Z",
+    "nuts": [
+      "DEA56",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849458-2026",
+    "matchedCpv": [
+      "45311000",
+      "45316000",
+      "45311200",
+      "45317000",
+      "45315600",
+      "45312100",
+      "45312200",
+      "45315100",
+      "45315400",
+      "45315700",
+      "45317300"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849557-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bauarbeiten – Sanierung GGS Bergstraße Alt-Wetter - Lüftung",
+    "buyer": "Stadt Wetter (Ruhr)",
+    "buyerCity": "Wetter (Ruhr)",
+    "country": "DEU",
+    "cpv": [
+      "45000000",
+      "45331000",
+      "45331210",
+      "45331200"
+    ],
+    "cpvMain": "45000000",
+    "valueEur": null,
+    "deadline": "2027-01-19T09:00:00.000Z",
+    "nuts": [
+      "DEA56",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849557-2026",
+    "matchedCpv": [
+      "45331000",
+      "45331210",
+      "45331200"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849629-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Heizanlage – Realschule Bobenheim-Roxheim: Wärmeversorgungsanlagen",
+    "buyer": "Kreisverwaltung Rhein-Pfalz-Kreis",
+    "buyerCity": "Ludwigshafen",
+    "country": "DEU",
+    "cpv": [
+      "45232141",
+      "45331000"
+    ],
+    "cpvMain": "45232141",
+    "valueEur": null,
+    "deadline": "2027-01-08T10:00:00.000Z",
+    "nuts": [
+      "DEB3I",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849629-2026",
+    "matchedCpv": [
+      "45331000"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849711-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bau von Theatern – Los 52 - Sanitärinstallation; Landestheater Altenburg, Theaterplatz 19, 04600 Altenburg, Sanierung Kronenboden",
+    "buyer": "Landkreis Altenburger Land",
+    "buyerCity": "Altenburg",
+    "country": "DEU",
+    "cpv": [
+      "45212322",
+      "45332000",
+      "45332400"
+    ],
+    "cpvMain": "45212322",
+    "valueEur": null,
+    "deadline": "2027-01-12T09:00:00.000Z",
+    "nuts": [
+      "DEG0M",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849711-2026",
+    "matchedCpv": [
+      "45332000",
+      "45332400"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "850133-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bauarbeiten – Sanierung GGS Bergstraße Alt-Wetter - Heizung",
+    "buyer": "Stadt Wetter (Ruhr)",
+    "buyerCity": "Wetter (Ruhr)",
+    "country": "DEU",
+    "cpv": [
+      "45000000",
+      "45331000",
+      "45315000"
+    ],
+    "cpvMain": "45000000",
+    "valueEur": null,
+    "deadline": "2027-01-19T09:00:00.000Z",
+    "nuts": [
+      "DEA56",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/850133-2026",
+    "matchedCpv": [
+      "45331000",
+      "45315000"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "850335-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Elektroinstallationsarbeiten – Erweiterung und Umbau der Roßdorfschule - Elektroinstallation",
+    "buyer": "Stadt Nürtingen",
+    "buyerCity": "Nürtingen",
+    "country": "DEU",
+    "cpv": [
+      "45311200"
+    ],
+    "cpvMain": "45311200",
+    "valueEur": null,
+    "deadline": "2026-12-21T09:00:00.000Z",
+    "nuts": [
+      "DE113",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/850335-2026",
+    "matchedCpv": [
+      "45311200"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "850391-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bauarbeiten – Sanierung Geschwister-Scholl-Gymnasium Stadt Wetter (Ruhr) - Lüftungstechnische Anlagen",
+    "buyer": "Stadt Wetter (Ruhr)",
+    "buyerCity": "Wetter (Ruhr)",
+    "country": "DEU",
+    "cpv": [
+      "45000000",
+      "45331000",
+      "45331200",
+      "45331210"
+    ],
+    "cpvMain": "45000000",
+    "valueEur": null,
+    "deadline": "2027-01-14T09:00:00.000Z",
+    "nuts": [
+      "DEA56",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/850391-2026",
+    "matchedCpv": [
+      "45331000",
+      "45331200",
+      "45331210"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "850426-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bauinstallationsarbeiten – Raumlufttechnische Anlagen - VE 603",
+    "buyer": "Stadt Fürth",
+    "buyerCity": "Fürth",
+    "country": "DEU",
+    "cpv": [
+      "45300000",
+      "45330000",
+      "45331000",
+      "45331200"
+    ],
+    "cpvMain": "45300000",
+    "valueEur": null,
+    "deadline": "2027-01-14T08:00:00.000Z",
+    "nuts": [
+      "DE253",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/850426-2026",
+    "matchedCpv": [
+      "45330000",
+      "45331000",
+      "45331200"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "850533-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Elektroinstallationsarbeiten – Neubau Kindertagesstätte Hergensweiler - Elektroinstallation PV-Anlage",
+    "buyer": "Gemeinde Hergensweiler",
+    "buyerCity": "Hergensweiler",
+    "country": "DEU",
+    "cpv": [
+      "45311200",
+      "09331200"
+    ],
+    "cpvMain": "45311200",
+    "valueEur": null,
+    "deadline": "2027-01-11T09:00:00.000Z",
+    "nuts": [
+      "DE27A",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/850533-2026",
+    "matchedCpv": [
+      "45311200"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847175-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Elektroinstallationsarbeiten – Polizeipräsidium, Gesamtsanierung Elektroarbeiten (Gesamtsanierung Altbau)",
+    "buyer": "Vermögen und Bau Baden-Württemberg, Amt Heilbronn",
+    "buyerCity": "Heilbronn",
+    "country": "DEU",
+    "cpv": [
+      "45311200"
+    ],
+    "cpvMain": "45311200",
+    "valueEur": 3609267.59,
+    "deadline": null,
+    "nuts": [
+      "DE117",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847175-2026",
+    "matchedCpv": [
+      "45311200"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847335-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – OTH MZH Heizunganlagen",
+    "buyer": "Staatliches Bauamt Amberg-Sulzbach",
+    "buyerCity": "Amberg",
+    "country": "DEU",
+    "cpv": [
+      "45331000"
+    ],
+    "cpvMain": "45331000",
+    "valueEur": 342826.64,
+    "deadline": null,
+    "nuts": [
+      "DE231",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847335-2026",
+    "matchedCpv": [
+      "45331000"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847931-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Elektroinstallationsarbeiten – 2026 E0 TUREG Abstellhallen ELT",
+    "buyer": "Staatliches Bauamt Passau",
+    "buyerCity": "Passau",
+    "country": "DEU",
+    "cpv": [
+      "45311200"
+    ],
+    "cpvMain": "45311200",
+    "valueEur": 735097.51,
+    "deadline": null,
+    "nuts": [
+      "DE229",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847931-2026",
+    "matchedCpv": [
+      "45311200"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "848384-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Straßenbeleuchtungsanlagen – Elektrotechnische Arbeiten im Beleuchtungsnetz",
+    "buyer": "Landeshauptstadt Kiel - Der Oberbürgermeister",
+    "buyerCity": "Kiel",
+    "country": "DEU",
+    "cpv": [
+      "45316110",
+      "50232100",
+      "45231400",
+      "45310000"
+    ],
+    "cpvMain": "45316110",
+    "valueEur": 2050000,
+    "deadline": null,
+    "nuts": [
+      "DEF02",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/848384-2026",
+    "matchedCpv": [
+      "45310000",
+      "45316110"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "848693-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – 4.041.1 Heizung",
+    "buyer": "Landratsamt Oberallgäu",
+    "buyerCity": "Sonthofen",
+    "country": "DEU",
+    "cpv": [
+      "45331000",
+      "45315000"
+    ],
+    "cpvMain": "45331000",
+    "valueEur": 803840.24,
+    "deadline": null,
+    "nuts": [
+      "DE27E",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/848693-2026",
+    "matchedCpv": [
+      "45331000",
+      "45315000"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "850340-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Elektroinstallationsarbeiten – Brandschutzsanierung Berufskolleg Ost in Essen – hier: Elektroinstallationen",
+    "buyer": "Stadt Essen, vertreten durch die GVE Grundstücksverwaltung Stadt Essen GmbH",
+    "buyerCity": "Essen",
+    "country": "DEU",
+    "cpv": [
+      "45311200"
+    ],
+    "cpvMain": "45311200",
+    "valueEur": 1774656.45,
+    "deadline": null,
+    "nuts": [
+      "DEA13",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/850340-2026",
+    "matchedCpv": [
+      "45311200"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847934-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Mittelspannungsarbeiten – Schwerpunktstation MS und Trafo",
+    "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung, SG Bau",
+    "buyerCity": "Erlangen",
+    "country": "DEU",
+    "cpv": [
+      "45315500"
+    ],
+    "cpvMain": "45315500",
+    "valueEur": 804028.81,
+    "deadline": "2027-01-26T08:02:00.000Z",
+    "nuts": [
+      "DE254",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847934-2026",
+    "matchedCpv": [
+      "45315500"
+    ],
+    "score": 75,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849021-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Elektrotechnikinstallation – CCP Sanierung der Allgemein- und Sicherheitsbeleuchtung",
+    "buyer": "Zentrale Vergabestelle",
+    "buyerCity": "Pforzheim",
+    "country": "DEU",
+    "cpv": [
+      "45315100",
+      "45311100",
+      "45315600",
+      "45315700",
+      "45317000",
+      "31518200",
+      "31527260"
+    ],
+    "cpvMain": "45315100",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DE129",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849021-2026",
+    "matchedCpv": [
+      "45311100",
+      "45317000",
+      "45315100",
+      "45315600",
+      "45315700"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849224-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Heizungs- u. Kälteanlagen 70-00482-2180-432 - PR1293139-2180-B",
+    "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau",
+    "buyerCity": "München",
+    "country": "DEU",
+    "cpv": [
+      "45331000",
+      "45331231"
+    ],
+    "cpvMain": "45331000",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DE131",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849224-2026",
+    "matchedCpv": [
+      "45331000",
+      "45331231"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849825-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Schaltanlagen – Gebäudeautomation 70-00231-2530-412 - PR1272551-2530-B",
+    "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau",
+    "buyerCity": "München",
+    "country": "DEU",
+    "cpv": [
+      "45315700",
+      "45311100"
+    ],
+    "cpvMain": "45315700",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DEB32",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849825-2026",
+    "matchedCpv": [
+      "45311100",
+      "45315700"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "850487-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Baustelleneinrichtung – ZV - Wohnbau Stadt Coburg GmbH - Heiligkreuzstraße 24+26 - Baustelleneinrichtung (NEU)",
+    "buyer": "Stadt Coburg - Beschaffungsamt",
+    "buyerCity": "Coburg",
+    "country": "DEU",
+    "cpv": [
+      "45113000",
+      "45315300",
+      "45311000"
+    ],
+    "cpvMain": "45113000",
+    "valueEur": null,
+    "deadline": "2026-12-14T08:00:00.000Z",
+    "nuts": [
+      "DE243",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/850487-2026",
+    "matchedCpv": [
+      "45311000",
+      "45315300"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "846798-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Lüftungsanlagen – Raumlufttechnische Anlagen (E22)",
+    "buyer": "Sprinkenhof GmbH",
+    "buyerCity": "Hamburg",
+    "country": "DEU",
+    "cpv": [
+      "45331210"
+    ],
+    "cpvMain": "45331210",
+    "valueEur": null,
+    "deadline": "2027-01-21T11:00:00.000Z",
+    "nuts": [
+      "DE600",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/846798-2026",
+    "matchedCpv": [
+      "45331210"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847007-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Lüftungs- und Klimaanlagen – Neubau Leoschule - Gebäudeautomation/MSR-Anlagen",
+    "buyer": "Zentrale Gebäudebewirtschaftung Lünen",
+    "buyerCity": "Lünen",
+    "country": "DEU",
+    "cpv": [
+      "45331200"
+    ],
+    "cpvMain": "45331200",
+    "valueEur": null,
+    "deadline": "2027-01-20T09:00:00.000Z",
+    "nuts": [
+      "DEA5C",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847007-2026",
+    "matchedCpv": [
+      "45331200"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847058-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Aufzügen – Aufzugsanlagen Kunstaufzug, 2024 KHK, Sanierung der Kunsthalle zu Kiel",
+    "buyer": "Christian-Albrechts-Universität zu Kiel",
+    "buyerCity": "Kiel",
+    "country": "DEU",
+    "cpv": [
+      "45313100"
+    ],
+    "cpvMain": "45313100",
+    "valueEur": null,
+    "deadline": "2027-01-25T08:35:00.000Z",
+    "nuts": [
+      "DEF02",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847058-2026",
+    "matchedCpv": [
+      "45313100"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847075-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Aufzügen – 1 Aufzugsanlage für Bürogebäude in Saarbrücken",
+    "buyer": "DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)",
+    "buyerCity": "Berlin",
+    "country": "DEU",
+    "cpv": [
+      "45313100"
+    ],
+    "cpvMain": "45313100",
+    "valueEur": null,
+    "deadline": "2027-01-08T09:00:00.000Z",
+    "nuts": [
+      "DEC01",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847075-2026",
+    "matchedCpv": [
+      "45313100"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847544-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Bau von Kläranlagen – Erweiterung der Kläranlage Denkendorf - Maschinelle Ausrüstung - Teil 6: Faulgasbehandlung",
+    "buyer": "Gemeinde Denkendorf",
+    "buyerCity": "Denkendorf",
+    "country": "DEU",
+    "cpv": [
+      "45252100",
+      "45252130",
+      "45333000"
+    ],
+    "cpvMain": "45252100",
+    "valueEur": null,
+    "deadline": "2027-01-21T13:00:00.000Z",
+    "nuts": [
+      "DE219",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847544-2026",
+    "matchedCpv": [
+      "45333000"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "847789-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Lüftungsanlagen – Hanau, Am Hauptbahnhof 1, Lüftungsarbeiten und Gebäudeautomation",
+    "buyer": "Bundesagentur für Arbeit, BA-SH GB9",
+    "buyerCity": "Nürnberg",
+    "country": "DEU",
+    "cpv": [
+      "45331210",
+      "48921000"
+    ],
+    "cpvMain": "45331210",
+    "valueEur": null,
+    "deadline": "2027-01-25T08:00:00.000Z",
+    "nuts": [
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/847789-2026",
+    "matchedCpv": [
+      "45331210"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "848310-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Elektrotechnikinstallation – Burgschule Linden - Ersatzneubau - Gebäudeautomation",
+    "buyer": "Landkreis Gießen - Der Kreisausschuss -",
+    "buyerCity": "Gießen",
+    "country": "DEU",
+    "cpv": [
+      "45315100",
+      "42961200",
+      "51900000"
+    ],
+    "cpvMain": "45315100",
+    "valueEur": null,
+    "deadline": "2027-01-22T09:00:00.000Z",
+    "nuts": [
+      "DE721",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/848310-2026",
+    "matchedCpv": [
+      "45315100"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "848743-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Lüftungsanlagen – Neubau Leoschule - RLT-Anlagen",
+    "buyer": "Zentrale Gebäudebewirtschaftung Lünen",
+    "buyerCity": "Lünen",
+    "country": "DEU",
+    "cpv": [
+      "45331210"
+    ],
+    "cpvMain": "45331210",
+    "valueEur": null,
+    "deadline": "2027-01-19T09:00:00.000Z",
+    "nuts": [
+      "DEA5C",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/848743-2026",
+    "matchedCpv": [
+      "45331210"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849537-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Wasserinstallationsarbeiten – Neubau Leoschule - GWA-Anlagen",
+    "buyer": "Zentrale Gebäudebewirtschaftung Lünen",
+    "buyerCity": "Lünen",
+    "country": "DEU",
+    "cpv": [
+      "45332200"
+    ],
+    "cpvMain": "45332200",
+    "valueEur": null,
+    "deadline": "2027-01-18T09:00:00.000Z",
+    "nuts": [
+      "DEA5C",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849537-2026",
+    "matchedCpv": [
+      "45332200"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "850223-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Geschwindigkeitskontrollkameras – Beschaffung von stationären Geschwindigkeitsüberwachungsanlagen",
+    "buyer": "Rhein-Sieg-Kreis",
+    "buyerCity": "Siegburg",
+    "country": "DEU",
+    "cpv": [
+      "34971000",
+      "45316210"
+    ],
+    "cpvMain": "34971000",
+    "valueEur": null,
+    "deadline": "2027-01-19T09:00:00.000Z",
+    "nuts": [
+      "DEU",
+      "DEA2C"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/850223-2026",
+    "matchedCpv": [
+      "45316210"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "850341-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Verkehrsüberwachung – Allgemeine Ordnungsaufgaben / Stationäre Rotlichtüberwachung",
+    "buyer": "Stadt Norderstedt - Die Oberbürgermeisterin",
+    "buyerCity": "Norderstedt",
+    "country": "DEU",
+    "cpv": [
+      "63712710",
+      "45316210"
+    ],
+    "cpvMain": "63712710",
+    "valueEur": null,
+    "deadline": "2027-01-07T09:00:00.000Z",
+    "nuts": [
+      "DEF0D",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/850341-2026",
+    "matchedCpv": [
+      "45316210"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "846886-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Beleuchtungsanlagen im Freien – ZIRS Umbau Rostock Seehafen, Bph 1.1 - Gewerk 50Hz",
+    "buyer": "DB Netz AG (Bukr 16)",
+    "buyerCity": "Frankfurt Main",
+    "country": "DEU",
+    "cpv": [
+      "45316100",
+      "34944000"
+    ],
+    "cpvMain": "45316100",
+    "valueEur": 5740662.86,
+    "deadline": null,
+    "nuts": [
+      "DE803",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/846886-2026",
+    "matchedCpv": [
+      "45316100"
+    ],
+    "score": 60,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "850357-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – Nordhäuser Straße 2. BA - Komplexer Tiefbau",
+    "buyer": "Landeshauptstadt Erfurt, Stadtverwaltung, Stadtkämmerei, Verdingungsstelle",
+    "buyerCity": "Erfurt",
+    "country": "DEU",
+    "cpv": [
+      "45221250",
+      "45233120",
+      "45316110",
+      "45316212",
+      "45112730"
+    ],
+    "cpvMain": "45221250",
+    "valueEur": 3878367.71,
+    "deadline": null,
+    "nuts": [
+      "DEG01",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/850357-2026",
+    "matchedCpv": [
+      "45316110",
+      "45316212"
+    ],
+    "score": 60,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "848127-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Fassadenarbeiten – Fassadenarbeiten 70-00482-2180-308 - PR1209060-2180-B",
+    "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau",
+    "buyerCity": "München",
+    "country": "DEU",
+    "cpv": [
+      "45443000",
+      "45315300",
+      "45262670"
+    ],
+    "cpvMain": "45443000",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DE131",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/848127-2026",
+    "matchedCpv": [
+      "45315300"
+    ],
+    "score": 48,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849247-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Gleisbauarbeiten – S13 - Los 6.001- 3/4 gleisiger Ausbau Bonn-Oberkassel",
+    "buyer": "DB Netz AG (Bukr 16)",
+    "buyerCity": "Frankfurt Main",
+    "country": "DEU",
+    "cpv": [
+      "45234116",
+      "45200000",
+      "45314300"
+    ],
+    "cpvMain": "45234116",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DEA22",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849247-2026",
+    "matchedCpv": [
+      "45314300"
+    ],
+    "score": 48,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849789-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Schaltanlagen – Brandschutzertüchtigung der Betriebsräume - MSR-Technik für Lüftungsanlagen",
+    "buyer": "Stuttgarter Straßenbahnen AG",
+    "buyerCity": "Stuttgart",
+    "country": "DEU",
+    "cpv": [
+      "45315700",
+      "45331210"
+    ],
+    "cpvMain": "45315700",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DE111",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849789-2026",
+    "matchedCpv": [
+      "45315700",
+      "45331210"
+    ],
+    "score": 48,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "848941-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Zentralheizungen – Erweiterung Städt. Wirtschaftsschule zur Integration der Staatl. FOS - Heizungstechnik",
+    "buyer": "Stadt Schwabach",
+    "buyerCity": "Schwabach",
+    "country": "DEU",
+    "cpv": [
+      "45331100"
+    ],
+    "cpvMain": "45331100",
+    "valueEur": 0,
+    "deadline": null,
+    "nuts": [
+      "DE255",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/848941-2026",
+    "matchedCpv": [
+      "45331100"
+    ],
+    "score": 40,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
+    "id": "849088-2026",
+    "publishedAt": "2026-12-06T23:00:00.000Z",
+    "title": "Deutschland – Installation von Sanitäreinrichtungen – Erweiterung Städt. Wirtschaftsschule zur Integration der Staatl. FOS - Sanitäranlagen",
+    "buyer": "Stadt Schwabach",
+    "buyerCity": "Schwabach",
+    "country": "DEU",
+    "cpv": [
+      "45332400"
+    ],
+    "cpvMain": "45332400",
+    "valueEur": 0,
+    "deadline": null,
+    "nuts": [
+      "DE255",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/849088-2026",
+    "matchedCpv": [
+      "45332400"
+    ],
+    "score": 40,
+    "firstSeenAt": "2026-12-07T15:58:59.903Z"
+  },
+  {
     "id": "843443-2026",
     "publishedAt": "2026-12-03T23:00:00.000Z",
     "title": "Deutschland – Elektroinstallationsarbeiten – Tieloh 28 - Elektro",
@@ -1742,7 +2991,7 @@
     "matchedCpv": [
       "45315700"
     ],
-    "score": 48,
+    "score": 43,
     "firstSeenAt": "2026-12-04T05:28:20.950Z"
   },
   {
@@ -10378,7 +11627,7 @@
     "matchedCpv": [
       "45331000"
     ],
-    "score": 68,
+    "score": 63,
     "firstSeenAt": "2026-11-26T14:12:57.962Z"
   },
   {
@@ -11070,7 +12319,7 @@
     "matchedCpv": [
       "45331231"
     ],
-    "score": 48,
+    "score": 43,
     "firstSeenAt": "2026-11-26T14:12:57.962Z"
   },
   {
@@ -26459,7 +27708,7 @@
       "45331000",
       "45333000"
     ],
-    "score": 80,
+    "score": 75,
     "firstSeenAt": "2026-11-11T12:02:25.164Z"
   },
   {
@@ -26509,7 +27758,7 @@
       "45331000",
       "45333000"
     ],
-    "score": 80,
+    "score": 75,
     "firstSeenAt": "2026-11-11T12:02:25.164Z"
   },
   {
@@ -26758,7 +28007,7 @@
     "matchedCpv": [
       "45311200"
     ],
-    "score": 68,
+    "score": 63,
     "firstSeenAt": "2026-11-11T12:02:25.164Z"
   },
   {
@@ -27211,7 +28460,7 @@
     "matchedCpv": [
       "45331210"
     ],
-    "score": 60,
+    "score": 55,
     "firstSeenAt": "2026-11-11T12:02:25.164Z"
   },
   {
@@ -27552,7 +28801,7 @@
       "45331210",
       "45331221"
     ],
-    "score": 48,
+    "score": 43,
     "firstSeenAt": "2026-11-11T12:02:25.164Z"
   },
   {
@@ -28435,7 +29684,7 @@
     "matchedCpv": [
       "45331000"
     ],
-    "score": 68,
+    "score": 63,
     "firstSeenAt": "2026-11-10T12:53:52.450Z"
   },
   {
@@ -28492,7 +29741,7 @@
       "45332000",
       "45331100"
     ],
-    "score": 68,
+    "score": 63,
     "firstSeenAt": "2026-11-10T12:53:52.450Z"
   },
   {
@@ -28708,7 +29957,7 @@
       "45315000",
       "45331100"
     ],
-    "score": 68,
+    "score": 63,
     "firstSeenAt": "2026-11-10T12:53:52.450Z"
   },
   {
@@ -28734,7 +29983,7 @@
       "45311000",
       "45316000"
     ],
-    "score": 68,
+    "score": 63,
     "firstSeenAt": "2026-11-10T12:53:52.450Z"
   },
   {
@@ -29406,7 +30655,7 @@
     "matchedCpv": [
       "45332400"
     ],
-    "score": 48,
+    "score": 43,
     "firstSeenAt": "2026-11-10T12:53:52.450Z"
   },
   {
@@ -29431,7 +30680,7 @@
     "matchedCpv": [
       "45332400"
     ],
-    "score": 48,
+    "score": 43,
     "firstSeenAt": "2026-11-10T12:53:52.450Z"
   },
   {
@@ -29455,7 +30704,7 @@
     "matchedCpv": [
       "45331210"
     ],
-    "score": 48,
+    "score": 43,
     "firstSeenAt": "2026-11-10T12:53:52.450Z"
   },
   {
@@ -29479,7 +30728,7 @@
     "matchedCpv": [
       "45331200"
     ],
-    "score": 48,
+    "score": 43,
     "firstSeenAt": "2026-11-10T12:53:52.450Z"
   },
   {

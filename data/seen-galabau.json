@@ -2682,7 +2682,19 @@
     "852913-2026": "2026-12-08T15:48:47.826Z",
     "850924-2026": "2026-12-08T15:48:47.826Z",
     "851723-2026": "2026-12-08T15:48:47.826Z",
-    "853622-2026": "2026-12-08T15:48:47.826Z"
+    "853622-2026": "2026-12-08T15:48:47.826Z",
+    "854041-2026": "2026-12-09T18:16:09.998Z",
+    "855232-2026": "2026-12-09T18:16:09.998Z",
+    "855365-2026": "2026-12-09T18:16:09.998Z",
+    "855379-2026": "2026-12-09T18:16:09.998Z",
+    "855834-2026": "2026-12-09T18:16:09.998Z",
+    "855970-2026": "2026-12-09T18:16:09.998Z",
+    "856631-2026": "2026-12-09T18:16:09.998Z",
+    "854321-2026": "2026-12-09T18:16:09.998Z",
+    "854431-2026": "2026-12-09T18:16:09.998Z",
+    "854788-2026": "2026-12-09T18:16:09.998Z",
+    "854083-2026": "2026-12-09T18:16:09.998Z",
+    "856213-2026": "2026-12-09T18:16:09.998Z"
   },
   "notices": {
     "519810-2026": {
@@ -73720,7 +73732,325 @@
         "45112712"
       ],
       "score": 40
+    },
+    "854041-2026": {
+      "id": "854041-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Rahmenvereinbarung Baumpflege",
+      "buyer": "Land Berlin, vertreten durch das Bezirksamt Treptow-Köpenick von Berlin",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": 1010000,
+      "deadline": "2027-01-07T08:00:00.000Z",
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/854041-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 95
+    },
+    "855232-2026": {
+      "id": "855232-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Freianlagen",
+      "buyer": "Neubau GS Spardorf mit Turnhalle",
+      "buyerCity": "91080 Uttenreuth",
+      "country": "DEU",
+      "cpv": [
+        "45112700",
+        "45112000",
+        "45233000",
+        "45212000",
+        "45236100",
+        "45232400",
+        "45232100",
+        "45340000",
+        "45232210",
+        "45262300",
+        "77310000",
+        "45233200",
+        "45212200",
+        "45236110",
+        "45223200"
+      ],
+      "cpvMain": "45112700",
+      "valueEur": 1720000,
+      "deadline": "2027-01-25T09:00:00.000Z",
+      "nuts": [
+        "DE257",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/855232-2026",
+      "matchedCpv": [
+        "77310000",
+        "45112700"
+      ],
+      "score": 95
+    },
+    "855365-2026": {
+      "id": "855365-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Rahmenvereinbarung für die Baumpflege und für Baumfällarbeiten auf den Flächen der Stadt Bernau bei Berlin, LOS 4 - Eichwerder, Friedenstal, Waldfrieden, Schönow",
+      "buyer": "Stadt Bernau bei Berlin",
+      "buyerCity": "Bernau bei Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": 495730,
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "nuts": [
+        "DE405",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/855365-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 95
+    },
+    "855379-2026": {
+      "id": "855379-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Garten- und Landschaftspflege auf den Friedhöfen der EG Stadt Osterwieck",
+      "buyer": "Einheitsgemeinde Stadt Osterwieck",
+      "buyerCity": "Osterwieck",
+      "country": "DEU",
+      "cpv": [
+        "77300000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": 300000,
+      "deadline": "2027-01-21T09:00:00.000Z",
+      "nuts": [
+        "DEE09",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/855379-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 95
+    },
+    "855834-2026": {
+      "id": "855834-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Rahmenvereinbarung für die Baumpflege und für Baumfällarbeiten auf den Flächen der Stadt Bernau bei Berlin, Los 1 Stadtzentrum, Wallanlagen, Nibelungen, Bernau Süd",
+      "buyer": "Stadt Bernau bei Berlin",
+      "buyerCity": "Bernau bei Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": 533732,
+      "deadline": "2027-01-06T08:00:00.000Z",
+      "nuts": [
+        "DE405",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/855834-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 95
+    },
+    "855970-2026": {
+      "id": "855970-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Rahmenvereinbarung für die Baumpflege und für Baumfällarbeiten auf den Flächen der Stadt Bernau bei Berlin, LOS 2 - Pankeborn, Rutenfeld, Lobetal, Viehtrift, Rehberge, Kirschgarten, Ladeburg",
+      "buyer": "Stadt Bernau bei Berlin",
+      "buyerCity": "Bernau bei Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": 401068,
+      "deadline": "2027-01-06T09:00:00.000Z",
+      "nuts": [
+        "DE405",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/855970-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 95
+    },
+    "856631-2026": {
+      "id": "856631-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Rahmenvereinbarung für die Baumpflege und für Baumfällarbeiten auf den Flächen der Stadt Bernau bei Berlin, LOS 5 - Liegenschaftliche Flächen",
+      "buyer": "Stadt Bernau bei Berlin",
+      "buyerCity": "Bernau bei Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": 336829.6,
+      "deadline": "2027-01-06T12:00:00.000Z",
+      "nuts": [
+        "DE405",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/856631-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 95
+    },
+    "854321-2026": {
+      "id": "854321-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Pflegearbeiten für Ziergärten und Parks – Staudenpflege 2027",
+      "buyer": "Stadt Frankfurt am Main, Grünflächenamt",
+      "buyerCity": "Frankfurt am Main",
+      "country": "DEU",
+      "cpv": [
+        "77311000",
+        "77310000"
+      ],
+      "cpvMain": "77311000",
+      "valueEur": null,
+      "deadline": "2027-01-13T11:00:00.000Z",
+      "nuts": [],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/854321-2026",
+      "matchedCpv": [
+        "77311000",
+        "77310000"
+      ],
+      "score": 83
+    },
+    "854431-2026": {
+      "id": "854431-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Gärtnerische Jahrespflege Bezirk 20 für das Jahr 2027 - Instandhaltungsleistungen von Vegetationsflächen und öffentlichen Anlagen - 2 Lose (opt. Verlängerung bis 2030)",
+      "buyer": "Stadt Münster - Zentrale Rechtsdienstleistungen und Vergabemanagement",
+      "buyerCity": "Münster",
+      "country": "DEU",
+      "cpv": [
+        "77310000",
+        "45112710",
+        "45112711",
+        "45112720",
+        "45112723",
+        "45112730",
+        "50870000",
+        "77313000",
+        "77314000",
+        "77342000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-01-15T06:30:00.000Z",
+      "nuts": [
+        "DEA33",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/854431-2026",
+      "matchedCpv": [
+        "77310000",
+        "45112710",
+        "77313000",
+        "77314000",
+        "45112711",
+        "45112720",
+        "45112723",
+        "45112730",
+        "77342000"
+      ],
+      "score": 83
+    },
+    "854788-2026": {
+      "id": "854788-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Polder Bellenkopf/Rappenwört VP908a: Unterhaltungspflege 2027-2028",
+      "buyer": "Land Baden-Württemberg, vertreten durch das Regierungspräsidium Karlsruhe - Referat 53.2",
+      "buyerCity": "Karlsruhe",
+      "country": "DEU",
+      "cpv": [
+        "77310000",
+        "77300000",
+        "77314000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-01-21T13:00:00.000Z",
+      "nuts": [
+        "DE122",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/854788-2026",
+      "matchedCpv": [
+        "77310000",
+        "77300000",
+        "77314000"
+      ],
+      "score": 83
+    },
+    "854083-2026": {
+      "id": "854083-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Verkehrssicherung in 2 Forstbetrieben (2 Fachlose)",
+      "buyer": "Landesbetrieb Forst Brandenburg - Vergabemanagement Standort Eberswalde",
+      "buyerCity": "Eberswalde",
+      "country": "DEU",
+      "cpv": [
+        "77211500",
+        "77341000"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": 68701.75,
+      "deadline": null,
+      "nuts": [
+        "DE405",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/854083-2026",
+      "matchedCpv": [
+        "77211500",
+        "77341000"
+      ],
+      "score": 60
+    },
+    "856213-2026": {
+      "id": "856213-2026",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "title": "Deutschland – Dachabdichtungs- und -dämmarbeiten – Kongresshalle Nürnberg_Ausbau für kulturelle Nutzungen_ Retentionsdach II Dach ü.1.OG ( Grundsätzliche Nutzbarmachung und Substanzsicherung )",
+      "buyer": "Stadt Nürnberg, Projektbaudienststelle Kulturgroßbauprojekte",
+      "buyerCity": "Nürnberg",
+      "country": "DEU",
+      "cpv": [
+        "45261410",
+        "45111000",
+        "45112713",
+        "45261310",
+        "45262410",
+        "45340000"
+      ],
+      "cpvMain": "45261410",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE254",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/856213-2026",
+      "matchedCpv": [
+        "45112713"
+      ],
+      "score": 48
     }
   },
-  "lastRun": "2026-12-08T15:48:47.826Z"
+  "lastRun": "2026-12-09T18:16:09.998Z"
 }
