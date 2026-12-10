@@ -2694,7 +2694,21 @@
     "854431-2026": "2026-12-09T18:16:09.998Z",
     "854788-2026": "2026-12-09T18:16:09.998Z",
     "854083-2026": "2026-12-09T18:16:09.998Z",
-    "856213-2026": "2026-12-09T18:16:09.998Z"
+    "856213-2026": "2026-12-09T18:16:09.998Z",
+    "858202-2026": "2026-12-10T20:01:42.925Z",
+    "857861-2026": "2026-12-10T20:01:42.925Z",
+    "857961-2026": "2026-12-10T20:01:42.925Z",
+    "858154-2026": "2026-12-10T20:01:42.925Z",
+    "858588-2026": "2026-12-10T20:01:42.925Z",
+    "858716-2026": "2026-12-10T20:01:42.925Z",
+    "859724-2026": "2026-12-10T20:01:42.925Z",
+    "859817-2026": "2026-12-10T20:01:42.925Z",
+    "858691-2026": "2026-12-10T20:01:42.925Z",
+    "858792-2026": "2026-12-10T20:01:42.925Z",
+    "857404-2026": "2026-12-10T20:01:42.925Z",
+    "860171-2026": "2026-12-10T20:01:42.925Z",
+    "860556-2026": "2026-12-10T20:01:42.925Z",
+    "857623-2026": "2026-12-10T20:01:42.925Z"
   },
   "notices": {
     "519810-2026": {
@@ -74050,7 +74064,350 @@
         "45112713"
       ],
       "score": 48
+    },
+    "858202-2026": {
+      "id": "858202-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Rahmenvereinbarung Fällung und Fräsung",
+      "buyer": "Land Berlin, vertreten durch das Bezirksamt Treptow-Köpenick von Berlin",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": 510000,
+      "deadline": "2027-01-13T08:00:00.000Z",
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/858202-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 95
+    },
+    "857861-2026": {
+      "id": "857861-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Straßenbauarbeiten – Verkehrs-, Entwässerungs- und Außenanlagen",
+      "buyer": "Magistrat der Stadt Kassel",
+      "buyerCity": "Kassel",
+      "country": "DEU",
+      "cpv": [
+        "45233120",
+        "45233222",
+        "45112500",
+        "45232410",
+        "45232450",
+        "45112710",
+        "45342000",
+        "45316110",
+        "45232300"
+      ],
+      "cpvMain": "45233120",
+      "valueEur": null,
+      "deadline": "2027-01-12T08:00:00.000Z",
+      "nuts": [
+        "DE731",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/857861-2026",
+      "matchedCpv": [
+        "45112710"
+      ],
+      "score": 83
+    },
+    "857961-2026": {
+      "id": "857961-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen in Landwirtschaft, Forstwirtschft, Gartenbau, Aquakultur und Bienenzucht – Grünanlagenpflege im Neuen Lustgarten Potsdam für 2 Jahre",
+      "buyer": "Betrieb gewerblicher Art Lustgarten der Stadt Potsdam c/o Entwicklungsträger Bornstedter Feld GmbH",
+      "buyerCity": "Potsdam",
+      "country": "DEU",
+      "cpv": [
+        "77000000",
+        "77300000"
+      ],
+      "cpvMain": "77000000",
+      "valueEur": null,
+      "deadline": "2027-01-11T10:00:00.000Z",
+      "nuts": [
+        "DE404",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/857961-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 83
+    },
+    "858154-2026": {
+      "id": "858154-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Diverse_Liegenschaften_Friesoythe_Cloppenburg_Gartenpflegearbeiten",
+      "buyer": "Landkreis Cloppenburg",
+      "buyerCity": "Cloppenburg",
+      "country": "DEU",
+      "cpv": [
+        "77300000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2026-12-22T09:00:00.000Z",
+      "nuts": [
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/858154-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 83
+    },
+    "858588-2026": {
+      "id": "858588-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Grünflächenpflege an Straßenbahngleisen 2027",
+      "buyer": "Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle",
+      "buyerCity": "Braunschweig",
+      "country": "DEU",
+      "cpv": [
+        "77300000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2027-01-13T08:00:00.000Z",
+      "nuts": [
+        "DE911",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/858588-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 83
+    },
+    "858716-2026": {
+      "id": "858716-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Externe Baumkontrolle SM Calau 2027",
+      "buyer": "Landesbetrieb Straßenwesen Brandenburg Dienststätte Cottbus",
+      "buyerCity": "Hoppegarten",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": null,
+      "deadline": "2027-01-14T08:15:00.000Z",
+      "nuts": [
+        "DE40B",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/858716-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 83
+    },
+    "859724-2026": {
+      "id": "859724-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Pflege der Dachbegrünung und Kiesdächer - TU Dresden, diverse Gebäude",
+      "buyer": "Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement",
+      "buyerCity": "Dresden",
+      "country": "DEU",
+      "cpv": [
+        "77300000",
+        "77310000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2027-01-15T08:00:00.000Z",
+      "nuts": [
+        "DED21",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/859724-2026",
+      "matchedCpv": [
+        "77300000",
+        "77310000"
+      ],
+      "score": 83
+    },
+    "859817-2026": {
+      "id": "859817-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Garten- und Landschaftsbau",
+      "buyer": "Gemeinde Pastetten",
+      "buyerCity": "Pastetten",
+      "country": "DEU",
+      "cpv": [
+        "45112700",
+        "45112710"
+      ],
+      "cpvMain": "45112700",
+      "valueEur": null,
+      "deadline": "2027-01-18T08:00:00.000Z",
+      "nuts": [
+        "DE212",
+        "DEU",
+        "DE21A"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/859817-2026",
+      "matchedCpv": [
+        "45112710",
+        "45112700"
+      ],
+      "score": 83
+    },
+    "858691-2026": {
+      "id": "858691-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Erdbewegungsarbeiten – M ST 26009 Vergabe Freianlagen-Eingangsbereich Fördermaßnahme KoMoNa im Rahmen Umbau u. Erweiterung Martinus-Schule, Fouesnantplatz 2 40670 Meerbusch - Strümp",
+      "buyer": "Stadt Meerbusch",
+      "buyerCity": "Meerbusch",
+      "country": "DEU",
+      "cpv": [
+        "45112500",
+        "45112700",
+        "45112710"
+      ],
+      "cpvMain": "45112500",
+      "valueEur": 136613.98,
+      "deadline": null,
+      "nuts": [
+        "DEA1D",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/858691-2026",
+      "matchedCpv": [
+        "45112710",
+        "45112700"
+      ],
+      "score": 80
+    },
+    "858792-2026": {
+      "id": "858792-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Fahrgestelle mit Karosserieaufbau – Lieferung LKW-Hubarbeitsbühne",
+      "buyer": "Stadt Münster - Zentrale Rechtsdienstleistungen und Vergabemanagement",
+      "buyerCity": "Münster",
+      "country": "DEU",
+      "cpv": [
+        "34139200",
+        "34142100",
+        "77211500"
+      ],
+      "cpvMain": "34139200",
+      "valueEur": 289940,
+      "deadline": null,
+      "nuts": [
+        "DEA33",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/858792-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 80
+    },
+    "857404-2026": {
+      "id": "857404-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Pflege von öffentlichen Grünanlagen und Spielplätzen der Stadt Bernau bei Berlin",
+      "buyer": "Stadt Bernau bei Berlin",
+      "buyerCity": "Bernau bei Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77310000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE405",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/857404-2026",
+      "matchedCpv": [
+        "77310000"
+      ],
+      "score": 68
+    },
+    "860171-2026": {
+      "id": "860171-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Pflege von öffentlichen Grünanlagen und Spielplätzen der Stadt Bernau bei Berlin",
+      "buyer": "Stadt Bernau bei Berlin",
+      "buyerCity": "Bernau bei Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77310000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE405",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/860171-2026",
+      "matchedCpv": [
+        "77310000"
+      ],
+      "score": 68
+    },
+    "860556-2026": {
+      "id": "860556-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Bauleistungen für Grünanlagen – 500.05 Freianlagen Haltoner Str.",
+      "buyer": "Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen, V M 1 - Vergabestelle für den Öffentlichen Hochbau",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "45112710"
+      ],
+      "cpvMain": "45112710",
+      "valueEur": null,
+      "deadline": "2026-12-10T10:00:00.000Z",
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/860556-2026",
+      "matchedCpv": [
+        "45112710"
+      ],
+      "score": 63
+    },
+    "857623-2026": {
+      "id": "857623-2026",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "title": "Deutschland – Dachabdichtungs- und -dämmarbeiten – Müssenredder 59 - Dachabdichtung und Begrünung",
+      "buyer": "SBH | Schulbau Hamburg",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "45261410",
+        "45112713",
+        "45260000",
+        "45261300"
+      ],
+      "cpvMain": "45261410",
+      "valueEur": 19850000,
+      "deadline": "2026-12-17T09:00:00.000Z",
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/857623-2026",
+      "matchedCpv": [
+        "45112713"
+      ],
+      "score": 50
     }
   },
-  "lastRun": "2026-12-09T18:16:09.998Z"
+  "lastRun": "2026-12-10T20:01:42.925Z"
 }
