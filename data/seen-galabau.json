@@ -2708,7 +2708,17 @@
     "857404-2026": "2026-12-10T20:01:42.925Z",
     "860171-2026": "2026-12-10T20:01:42.925Z",
     "860556-2026": "2026-12-10T20:01:42.925Z",
-    "857623-2026": "2026-12-10T20:01:42.925Z"
+    "857623-2026": "2026-12-10T20:01:42.925Z",
+    "860977-2026": "2026-12-11T21:14:48.601Z",
+    "862637-2026": "2026-12-11T21:14:48.601Z",
+    "863460-2026": "2026-12-11T21:14:48.601Z",
+    "863774-2026": "2026-12-11T21:14:48.601Z",
+    "863975-2026": "2026-12-11T21:14:48.601Z",
+    "863708-2026": "2026-12-11T21:14:48.601Z",
+    "861393-2026": "2026-12-11T21:14:48.601Z",
+    "862063-2026": "2026-12-11T21:14:48.601Z",
+    "864200-2026": "2026-12-11T21:14:48.601Z",
+    "862089-2026": "2026-12-11T21:14:48.601Z"
   },
   "notices": {
     "519810-2026": {
@@ -69469,7 +69479,7 @@
         "77310000",
         "77340000"
       ],
-      "score": 68
+      "score": 63
     },
     "788437-2026": {
       "id": "788437-2026",
@@ -69494,7 +69504,7 @@
         "77310000",
         "77300000"
       ],
-      "score": 68
+      "score": 63
     },
     "789090-2026": {
       "id": "789090-2026",
@@ -69639,7 +69649,7 @@
         "45112710",
         "45112700"
       ],
-      "score": 95
+      "score": 80
     },
     "791089-2026": {
       "id": "791089-2026",
@@ -69878,7 +69888,7 @@
         "45112700",
         "45112712"
       ],
-      "score": 83
+      "score": 68
     },
     "793148-2026": {
       "id": "793148-2026",
@@ -70474,7 +70484,7 @@
         "77313000",
         "77314000"
       ],
-      "score": 83
+      "score": 68
     },
     "805535-2026": {
       "id": "805535-2026",
@@ -70525,7 +70535,7 @@
         "45112700",
         "45112712"
       ],
-      "score": 83
+      "score": 68
     },
     "806193-2026": {
       "id": "806193-2026",
@@ -70572,7 +70582,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 83
+      "score": 68
     },
     "807260-2026": {
       "id": "807260-2026",
@@ -70592,7 +70602,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 83
+      "score": 68
     },
     "805576-2026": {
       "id": "805576-2026",
@@ -71204,7 +71214,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 83
+      "score": 68
     },
     "817116-2026": {
       "id": "817116-2026",
@@ -71407,7 +71417,7 @@
       "matchedCpv": [
         "45112713"
       ],
-      "score": 75
+      "score": 60
     },
     "819444-2026": {
       "id": "819444-2026",
@@ -72805,7 +72815,7 @@
         "77310000",
         "77300000"
       ],
-      "score": 68
+      "score": 63
     },
     "844066-2026": {
       "id": "844066-2026",
@@ -74407,7 +74417,258 @@
         "45112713"
       ],
       "score": 50
+    },
+    "860977-2026": {
+      "id": "860977-2026",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "title": "Deutschland – Anlegen von Rasen – 6003170163 - Pflege Sportrasenfläche",
+      "buyer": "Bundeswehr-Dienstleistungszentrum Zweibrücken",
+      "buyerCity": "Zweibrücken",
+      "country": "DEU",
+      "cpv": [
+        "77314100",
+        "71421000",
+        "77300000"
+      ],
+      "cpvMain": "77314100",
+      "valueEur": null,
+      "deadline": "2027-01-20T12:00:00.000Z",
+      "nuts": [
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/860977-2026",
+      "matchedCpv": [
+        "77300000",
+        "77314100"
+      ],
+      "score": 83
+    },
+    "862637-2026": {
+      "id": "862637-2026",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Dauerpflege von Grünflächen im Wuppertaler Stadtgebiet in 3 Losen: Elberfeld-Mitte, Ronsdorf Heckinghausen",
+      "buyer": "Stadt Wuppertal",
+      "buyerCity": "Wuppertal",
+      "country": "DEU",
+      "cpv": [
+        "77300000",
+        "77000000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2027-01-13T07:00:00.000Z",
+      "nuts": [
+        "DEA1A",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/862637-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 83
+    },
+    "863460-2026": {
+      "id": "863460-2026",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "title": "Deutschland – Erzeugnisse der Forst- und Holzwirtschaft – Gehölzpflege an Kitas, Schulen und öffentlichen Gebäuden in 2 Losen",
+      "buyer": "Stadt Aachen - Zentrale Vergabestelle FB60/310",
+      "buyerCity": "Aachen",
+      "country": "DEU",
+      "cpv": [
+        "03400000",
+        "77211500",
+        "77340000"
+      ],
+      "cpvMain": "03400000",
+      "valueEur": null,
+      "deadline": "2027-01-11T22:59:00.000Z",
+      "nuts": [
+        "DEA2D",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/863460-2026",
+      "matchedCpv": [
+        "77211500",
+        "77340000"
+      ],
+      "score": 83
+    },
+    "863774-2026": {
+      "id": "863774-2026",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Baumpflegearbeiten an Straßenbäumen der Stadt Wiesbaden",
+      "buyer": "Entsorgungsbetriebe der Landeshauptstadt Wiesbaden (Ab 01.01.2027: Stadtservice Wiesbaden)",
+      "buyerCity": "Wiesbaden",
+      "country": "DEU",
+      "cpv": [
+        "77211500",
+        "77200000",
+        "77340000",
+        "77230000"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": null,
+      "deadline": "2027-01-19T09:00:00.000Z",
+      "nuts": [
+        "DE714",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/863774-2026",
+      "matchedCpv": [
+        "77211500",
+        "77340000"
+      ],
+      "score": 83
+    },
+    "863975-2026": {
+      "id": "863975-2026",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "title": "Deutschland – Pflege von Parkanlagen – Stadt Bramsche, Betriebshof, Unterhaltung der öffentlichen Grünflächen",
+      "buyer": "Stadt Bramsche - Vergabestelle",
+      "buyerCity": "Bramsche",
+      "country": "DEU",
+      "cpv": [
+        "77313000"
+      ],
+      "cpvMain": "77313000",
+      "valueEur": null,
+      "deadline": "2027-01-27T09:00:00.000Z",
+      "nuts": [
+        "DE94E",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/863975-2026",
+      "matchedCpv": [
+        "77313000"
+      ],
+      "score": 83
+    },
+    "863708-2026": {
+      "id": "863708-2026",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Grünflächenpflege Los 5 im Stadtgebiet Ludwigshafen 2027 - Landschaftsgärtnerische Arbeiten",
+      "buyer": "Stadt Ludwigshafen, WBL Grünflächen und Friedhöfe",
+      "buyerCity": "Ludwigshafen",
+      "country": "DEU",
+      "cpv": [
+        "77300000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2026-12-15T09:30:00.000Z",
+      "nuts": [
+        "DEB24",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/863708-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 68
+    },
+    "861393-2026": {
+      "id": "861393-2026",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "title": "Deutschland – Dachabdichtungs- und -dämmarbeiten – Max-Planck-Institut für biologische Kybernetik in Tübingen-Erweiterung Institut (Neubau): Dach",
+      "buyer": "Max-Planck-Gesellschaft Abt.III",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45261410",
+        "45112713"
+      ],
+      "cpvMain": "45261410",
+      "valueEur": null,
+      "deadline": "2026-12-22T09:00:00.000Z",
+      "nuts": [
+        "DE142",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/861393-2026",
+      "matchedCpv": [
+        "45112713"
+      ],
+      "score": 63
+    },
+    "862063-2026": {
+      "id": "862063-2026",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "title": "Deutschland – Dachdeckarbeiten – Dachdeckerarbeiten",
+      "buyer": "Bundesanstalt für Immobilienaufgaben, vertreten durch den Landesbetrieb Bau und Immobilien Hessen, Zentrale Vergabe",
+      "buyerCity": "Bad Nauheim",
+      "country": "DEU",
+      "cpv": [
+        "45261210",
+        "45261410",
+        "44112500",
+        "45112713"
+      ],
+      "cpvMain": "45261210",
+      "valueEur": null,
+      "deadline": "2027-01-12T09:00:00.000Z",
+      "nuts": [
+        "DE736",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/862063-2026",
+      "matchedCpv": [
+        "45112713"
+      ],
+      "score": 63
+    },
+    "864200-2026": {
+      "id": "864200-2026",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "title": "Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – Dachabdichtung und Dachbegrünung - VE 203",
+      "buyer": "Stadt Fürth",
+      "buyerCity": "Fürth",
+      "country": "DEU",
+      "cpv": [
+        "45260000",
+        "45261320",
+        "45261410",
+        "45261300",
+        "45112713"
+      ],
+      "cpvMain": "45260000",
+      "valueEur": null,
+      "deadline": "2027-01-14T09:00:00.000Z",
+      "nuts": [
+        "DE253",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/864200-2026",
+      "matchedCpv": [
+        "45112713"
+      ],
+      "score": 63
+    },
+    "862089-2026": {
+      "id": "862089-2026",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "title": "Deutschland – Dachdeckarbeiten – Neubau Grundschule Neukloster - Los 3 Dachdeckungsarbeiten",
+      "buyer": "Stadt Neukloster",
+      "buyerCity": "Neukloster",
+      "country": "DEU",
+      "cpv": [
+        "45261210",
+        "45261220",
+        "45261320",
+        "45112713"
+      ],
+      "cpvMain": "45261210",
+      "valueEur": 582021.17,
+      "deadline": null,
+      "nuts": [
+        "DE80M",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/862089-2026",
+      "matchedCpv": [
+        "45112713"
+      ],
+      "score": 60
     }
   },
-  "lastRun": "2026-12-10T20:01:42.925Z"
+  "lastRun": "2026-12-11T21:14:48.601Z"
 }
