@@ -2758,7 +2758,16 @@
     "870140-2026": "2026-12-16T00:39:06.747Z",
     "871439-2026": "2026-12-16T00:39:06.747Z",
     "871572-2026": "2026-12-16T00:39:06.747Z",
-    "868837-2026": "2026-12-16T00:39:06.747Z"
+    "868837-2026": "2026-12-16T00:39:06.747Z",
+    "875042-2026": "2026-12-17T11:12:14.256Z",
+    "875541-2026": "2026-12-17T11:12:14.256Z",
+    "876701-2026": "2026-12-17T11:12:14.256Z",
+    "876795-2026": "2026-12-17T11:12:14.256Z",
+    "878455-2026": "2026-12-17T11:12:14.256Z",
+    "874981-2026": "2026-12-17T11:12:14.256Z",
+    "877544-2026": "2026-12-17T11:12:14.256Z",
+    "878390-2026": "2026-12-17T11:12:14.256Z",
+    "875639-2026": "2026-12-17T11:12:14.256Z"
   },
   "notices": {
     "519810-2026": {
@@ -70598,7 +70607,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 68
+      "score": 63
     },
     "806413-2026": {
       "id": "806413-2026",
@@ -72580,7 +72589,7 @@
       "matchedCpv": [
         "45112713"
       ],
-      "score": 48
+      "score": 43
     },
     "842742-2026": {
       "id": "842742-2026",
@@ -72631,7 +72640,7 @@
       "matchedCpv": [
         "45112713"
       ],
-      "score": 48
+      "score": 43
     },
     "843516-2026": {
       "id": "843516-2026",
@@ -74456,7 +74465,7 @@
       "matchedCpv": [
         "45112713"
       ],
-      "score": 50
+      "score": 45
     },
     "860977-2026": {
       "id": "860977-2026",
@@ -75806,7 +75815,255 @@
         "45112712"
       ],
       "score": 40
+    },
+    "875042-2026": {
+      "id": "875042-2026",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Ludwigshöhviertel - landschaftsgärtnerische Arbeiten - Nachbarschaftsplätze und Jugendtreff Süd",
+      "buyer": "BVD New Living GmbH & Co. KG",
+      "buyerCity": "Darmstadt",
+      "country": "DEU",
+      "cpv": [
+        "45112700",
+        "45112000",
+        "45233222",
+        "77310000",
+        "45111220",
+        "45112723",
+        "45111100",
+        "45112100",
+        "44163110"
+      ],
+      "cpvMain": "45112700",
+      "valueEur": 1800000,
+      "deadline": "2027-02-04T11:00:00.000Z",
+      "nuts": [
+        "DE711",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/875042-2026",
+      "matchedCpv": [
+        "77310000",
+        "45112700",
+        "45112723"
+      ],
+      "score": 95
+    },
+    "875541-2026": {
+      "id": "875541-2026",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Gartenpflegedienstleistung der Parkanlage im Schlosspark der VBG-Akademie Schloss Untermerzbach",
+      "buyer": "Verwaltungs-Berufsgenossenschaft (VBG) - Hauptverwaltung Hamburg",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "77300000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2027-01-27T09:00:00.000Z",
+      "nuts": [
+        "DE267",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/875541-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 83
+    },
+    "876701-2026": {
+      "id": "876701-2026",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Grünpflege Verkehrsgrün Chemnitz - Lose 1,2,3",
+      "buyer": "Stadt Chemnitz",
+      "buyerCity": "Chemnitz",
+      "country": "DEU",
+      "cpv": [
+        "77310000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-01-18T08:00:00.000Z",
+      "nuts": [
+        "DED41",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/876701-2026",
+      "matchedCpv": [
+        "77310000"
+      ],
+      "score": 83
+    },
+    "876795-2026": {
+      "id": "876795-2026",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "title": "Deutschland – Technische Unterstützung – Betreuung & Pflege Radioaktivitätsmesssysteme, Gelände- & Sensorpflege & Hausmeisterservice Kahler Asten, Nürburg-B. & Bad Lippspringe und Reinigung Greifswald des Deutschen Wetterdienstes (DWD)",
+      "buyer": "Deutscher Wetterdienst",
+      "buyerCity": "Offenbach am Main",
+      "country": "DEU",
+      "cpv": [
+        "71356300",
+        "77314000",
+        "90911200",
+        "90911300",
+        "98341140"
+      ],
+      "cpvMain": "71356300",
+      "valueEur": null,
+      "deadline": "2027-01-25T22:59:00.000Z",
+      "nuts": [
+        "DE713",
+        "DEA57",
+        "DEB12",
+        "DEA47",
+        "DE80N",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/876795-2026",
+      "matchedCpv": [
+        "77314000"
+      ],
+      "score": 83
+    },
+    "878455-2026": {
+      "id": "878455-2026",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Stadtbezirk VI - Kronenpflege an Bäumen in Straßen und GA/KSP 2027 (Rahmenvertrag)",
+      "buyer": "Grün und Gruga",
+      "buyerCity": "Essen",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": null,
+      "deadline": "2027-01-18T09:00:00.000Z",
+      "nuts": [
+        "DEA13",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/878455-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 83
+    },
+    "874981-2026": {
+      "id": "874981-2026",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Bauleistungen für Grünanlagen – Freianlagen Icking",
+      "buyer": "Gemeinde Icking",
+      "buyerCity": "Icking",
+      "country": "DEU",
+      "cpv": [
+        "45112710",
+        "45000000",
+        "45112712"
+      ],
+      "cpvMain": "45112710",
+      "valueEur": 737688.56,
+      "deadline": null,
+      "nuts": [
+        "DE216",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/874981-2026",
+      "matchedCpv": [
+        "45112710",
+        "45112712"
+      ],
+      "score": 80
+    },
+    "877544-2026": {
+      "id": "877544-2026",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Offenes Verfahren (EU-weit) zur Vergabe von Grünpflege- und Grauflächenreinigungsleistungen für 5 Bundesliegenschaften in Nordrhein-Westfalen, Bundesanstalt für Immobilienaufgaben, Direktion Dortmund (Vergabenummer VOEK 578-25)",
+      "buyer": "Bundesanstalt für Immobilienaufgaben",
+      "buyerCity": "Bonn",
+      "country": "DEU",
+      "cpv": [
+        "77310000",
+        "77314000",
+        "77342000",
+        "90611000",
+        "90610000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": 661965.83,
+      "deadline": null,
+      "nuts": [
+        "DEA2D",
+        "DEA41",
+        "DEA43",
+        "DEA22",
+        "DEA15",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/877544-2026",
+      "matchedCpv": [
+        "77310000",
+        "77314000",
+        "77342000"
+      ],
+      "score": 80
+    },
+    "878390-2026": {
+      "id": "878390-2026",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Ausbau Dieskaustraße BA 27, TO: Straßen-, Gleis-, und Leitungsbau",
+      "buyer": "Stadt Leipzig",
+      "buyerCity": "Leipzig",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45233120",
+        "45231100",
+        "45231400",
+        "45234126",
+        "45234116",
+        "45234128",
+        "45231000",
+        "45231300",
+        "45112710"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DED51",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/878390-2026",
+      "matchedCpv": [
+        "45112710"
+      ],
+      "score": 68
+    },
+    "875639-2026": {
+      "id": "875639-2026",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "title": "Deutschland – Dachabdichtungs- und -dämmarbeiten – Dachabdichtungsarbeiten",
+      "buyer": "Landeshauptstadt München, Baureferat",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45261410",
+        "45112713"
+      ],
+      "cpvMain": "45261410",
+      "valueEur": null,
+      "deadline": "2027-02-02T09:20:00.000Z",
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/875639-2026",
+      "matchedCpv": [
+        "45112713"
+      ],
+      "score": 63
     }
   },
-  "lastRun": "2026-12-16T15:34:48.364Z"
+  "lastRun": "2026-12-17T11:12:14.256Z"
 }
