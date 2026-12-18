@@ -2767,7 +2767,12 @@
     "874981-2026": "2026-12-17T11:12:14.256Z",
     "877544-2026": "2026-12-17T11:12:14.256Z",
     "878390-2026": "2026-12-17T11:12:14.256Z",
-    "875639-2026": "2026-12-17T11:12:14.256Z"
+    "875639-2026": "2026-12-17T11:12:14.256Z",
+    "880298-2026": "2026-12-18T10:44:46.399Z",
+    "881297-2026": "2026-12-18T10:44:46.399Z",
+    "881459-2026": "2026-12-18T10:44:46.399Z",
+    "881693-2026": "2026-12-18T10:44:46.399Z",
+    "883654-2026": "2026-12-18T10:44:46.399Z"
   },
   "notices": {
     "519810-2026": {
@@ -76063,7 +76068,140 @@
         "45112713"
       ],
       "score": 63
+    },
+    "880298-2026": {
+      "id": "880298-2026",
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 11 - Gründdacharbeiten",
+      "buyer": "Stadt Schwedt/Oder",
+      "buyerCity": "Schwedt/Oder",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45261410",
+        "45261420",
+        "45261210",
+        "45261000",
+        "45112700",
+        "45112713",
+        "45112710"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": null,
+      "deadline": "2027-01-27T08:00:00.000Z",
+      "nuts": [
+        "DE40I",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/880298-2026",
+      "matchedCpv": [
+        "45112710",
+        "45112700",
+        "45112713"
+      ],
+      "score": 83
+    },
+    "881297-2026": {
+      "id": "881297-2026",
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Bereich Südost - Pflege Straßenbegleitgrün 2027-2029",
+      "buyer": "Grün und Gruga",
+      "buyerCity": "Essen",
+      "country": "DEU",
+      "cpv": [
+        "77310000",
+        "45112700"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "nuts": [
+        "DEA13",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/881297-2026",
+      "matchedCpv": [
+        "77310000",
+        "45112700"
+      ],
+      "score": 83
+    },
+    "881459-2026": {
+      "id": "881459-2026",
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Reinigung Grünanlagen und Abfallbehälterentleerung Bezirk 1, 2027-2028",
+      "buyer": "Umweltbetrieb Bremen",
+      "buyerCity": "Bremen",
+      "country": "DEU",
+      "cpv": [
+        "77300000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2027-01-19T09:00:00.000Z",
+      "nuts": [
+        "DE501",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/881459-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 83
+    },
+    "881693-2026": {
+      "id": "881693-2026",
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – World Conference Center Bonn - Außenanlagenpflege WCCB und Beethovenhalle",
+      "buyer": "Bonn Conference Center Management GmbH",
+      "buyerCity": "Bonn",
+      "country": "DEU",
+      "cpv": [
+        "77310000",
+        "77300000",
+        "90620000",
+        "90630000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-01-19T09:00:00.000Z",
+      "nuts": [
+        "DEA22",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/881693-2026",
+      "matchedCpv": [
+        "77310000",
+        "77300000"
+      ],
+      "score": 83
+    },
+    "883654-2026": {
+      "id": "883654-2026",
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen von Architekturbüros bei Freianlagen – Bürgerhaus Bornheide - Außenanlagen",
+      "buyer": "FHH Bezirksamt Hamburg-Altona - vertreten durch die Sprinkenhof GmbH",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "71222000",
+        "45112700",
+        "45112710"
+      ],
+      "cpvMain": "71222000",
+      "valueEur": null,
+      "deadline": "2027-01-18T11:00:00.000Z",
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/883654-2026",
+      "matchedCpv": [
+        "45112710",
+        "45112700"
+      ],
+      "score": 83
     }
   },
-  "lastRun": "2026-12-17T11:12:14.256Z"
+  "lastRun": "2026-12-18T10:44:46.399Z"
 }
