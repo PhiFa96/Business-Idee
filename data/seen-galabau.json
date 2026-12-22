@@ -2783,7 +2783,21 @@
     "888441-2026": "2026-12-21T12:12:49.881Z",
     "888645-2026": "2026-12-21T12:12:49.881Z",
     "886350-2026": "2026-12-21T12:12:49.881Z",
-    "886842-2026": "2026-12-21T12:12:49.881Z"
+    "886842-2026": "2026-12-21T12:12:49.881Z",
+    "890094-2026": "2026-12-22T11:59:12.301Z",
+    "890436-2026": "2026-12-22T11:59:12.301Z",
+    "893752-2026": "2026-12-22T11:59:12.301Z",
+    "894067-2026": "2026-12-22T11:59:12.301Z",
+    "894397-2026": "2026-12-22T11:59:12.301Z",
+    "894413-2026": "2026-12-22T11:59:12.301Z",
+    "891148-2026": "2026-12-22T11:59:12.301Z",
+    "891007-2026": "2026-12-22T11:59:12.301Z",
+    "891165-2026": "2026-12-22T11:59:12.301Z",
+    "891594-2026": "2026-12-22T11:59:12.301Z",
+    "892339-2026": "2026-12-22T11:59:12.301Z",
+    "890193-2026": "2026-12-22T11:59:12.301Z",
+    "891450-2026": "2026-12-22T11:59:12.301Z",
+    "893243-2026": "2026-12-22T11:59:12.301Z"
   },
   "notices": {
     "519810-2026": {
@@ -70908,7 +70922,7 @@
         "77340000",
         "77211400"
       ],
-      "score": 68
+      "score": 63
     },
     "812629-2026": {
       "id": "812629-2026",
@@ -70944,7 +70958,7 @@
         "45112720",
         "45112723"
       ],
-      "score": 68
+      "score": 63
     },
     "813448-2026": {
       "id": "813448-2026",
@@ -72737,7 +72751,7 @@
         "77310000",
         "77340000"
       ],
-      "score": 68
+      "score": 63
     },
     "843714-2026": {
       "id": "843714-2026",
@@ -74238,7 +74252,7 @@
       "matchedCpv": [
         "77300000"
       ],
-      "score": 68
+      "score": 63
     },
     "858588-2026": {
       "id": "858588-2026",
@@ -74653,7 +74667,7 @@
       "matchedCpv": [
         "45112713"
       ],
-      "score": 48
+      "score": 43
     },
     "862063-2026": {
       "id": "862063-2026",
@@ -75028,7 +75042,7 @@
       "matchedCpv": [
         "77310000"
       ],
-      "score": 68
+      "score": 63
     },
     "867596-2026": {
       "id": "867596-2026",
@@ -75542,7 +75556,7 @@
       "matchedCpv": [
         "77211500"
       ],
-      "score": 70
+      "score": 65
     },
     "872296-2026": {
       "id": "872296-2026",
@@ -76504,7 +76518,342 @@
         "77341000"
       ],
       "score": 48
+    },
+    "890094-2026": {
+      "id": "890094-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Arbeiten – A501.01 Freianlagen",
+      "buyer": "Landratsamt Mühldorf am Inn - FB 13 Kommunaler Hochbau",
+      "buyerCity": "Mühldorf a. Inn",
+      "country": "DEU",
+      "cpv": [
+        "45112700",
+        "45112710"
+      ],
+      "cpvMain": "45112700",
+      "valueEur": null,
+      "deadline": "2027-02-02T13:15:00.000Z",
+      "nuts": [
+        "DE21G",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/890094-2026",
+      "matchedCpv": [
+        "45112710",
+        "45112700"
+      ],
+      "score": 83
+    },
+    "890436-2026": {
+      "id": "890436-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Pflege der Grünflächen",
+      "buyer": "Stadt Hameln - Abt. 53 \"Stadtgrün\" -",
+      "buyerCity": "Hameln",
+      "country": "DEU",
+      "cpv": [
+        "77310000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-01-26T09:45:00.000Z",
+      "nuts": [
+        "DE923",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/890436-2026",
+      "matchedCpv": [
+        "77310000"
+      ],
+      "score": 83
+    },
+    "893752-2026": {
+      "id": "893752-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Nachpflanzungsmaßnahmen für NFL Neubau FGL Lausitz",
+      "buyer": "ONTRAS Gastransport GmbH",
+      "buyerCity": "Leipzig",
+      "country": "DEU",
+      "cpv": [
+        "77310000",
+        "77300000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-01-22T11:00:00.000Z",
+      "nuts": [
+        "DED2C",
+        "DEU",
+        "DED2D"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/893752-2026",
+      "matchedCpv": [
+        "77310000",
+        "77300000"
+      ],
+      "score": 83
+    },
+    "894067-2026": {
+      "id": "894067-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Bewässerung 67.23 Bezirk Mitte 2027 mit Verlängerungsoption",
+      "buyer": "Stadt Frankfurt am Main, Grünflächenamt",
+      "buyerCity": "Frankfurt am Main",
+      "country": "DEU",
+      "cpv": [
+        "77310000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-01-27T11:00:00.000Z",
+      "nuts": [
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/894067-2026",
+      "matchedCpv": [
+        "77310000"
+      ],
+      "score": 83
+    },
+    "894397-2026": {
+      "id": "894397-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Bauleistungen für Grünanlagen – Gartenhallenbad - Landschaftsbauarbeiten",
+      "buyer": "Stadt Leinfelden-Echterdingen - 66 Amt für Stadtgrün, Umwelt und Verkehrsinfrastruktur",
+      "buyerCity": "Leinfelden-Echterdingen",
+      "country": "DEU",
+      "cpv": [
+        "45112710",
+        "45112720"
+      ],
+      "cpvMain": "45112710",
+      "valueEur": null,
+      "deadline": "2027-02-11T09:00:00.000Z",
+      "nuts": [
+        "DE113",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/894397-2026",
+      "matchedCpv": [
+        "45112710",
+        "45112720"
+      ],
+      "score": 83
+    },
+    "894413-2026": {
+      "id": "894413-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Bewässerung 67.24 Bezirk Nord 2027 mit Verlängerungsoption",
+      "buyer": "Stadt Frankfurt am Main, Grünflächenamt",
+      "buyerCity": "Frankfurt am Main",
+      "country": "DEU",
+      "cpv": [
+        "77310000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-01-27T11:00:00.000Z",
+      "nuts": [
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/894413-2026",
+      "matchedCpv": [
+        "77310000"
+      ],
+      "score": 83
+    },
+    "891148-2026": {
+      "id": "891148-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Pflanz-, Ansaat- und Pflegearbeiten nach ATV DIN 18320",
+      "buyer": "Stadt Würzburg",
+      "buyerCity": "Würzburg",
+      "country": "DEU",
+      "cpv": [
+        "45112700",
+        "45112710"
+      ],
+      "cpvMain": "45112700",
+      "valueEur": 540369.56,
+      "deadline": null,
+      "nuts": [
+        "DE263",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/891148-2026",
+      "matchedCpv": [
+        "45112710",
+        "45112700"
+      ],
+      "score": 80
+    },
+    "891007-2026": {
+      "id": "891007-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Grundstückspflege – Grauflächenpflege 2027 ff.",
+      "buyer": "Grün Berlin GmbH",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77314000"
+      ],
+      "cpvMain": "77314000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/891007-2026",
+      "matchedCpv": [
+        "77314000"
+      ],
+      "score": 68
+    },
+    "891165-2026": {
+      "id": "891165-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – TS - Gewässerunterhaltung der Gewässer sonstiger Ordnung",
+      "buyer": "Wasserverband Eifel-Rur - Zentrale Vergabestelle -",
+      "buyerCity": "Düren",
+      "country": "DEU",
+      "cpv": [
+        "77310000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DEA26",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/891165-2026",
+      "matchedCpv": [
+        "77310000"
+      ],
+      "score": 68
+    },
+    "891594-2026": {
+      "id": "891594-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Stadtbezirk IV - Kronenpflege an Bäumen in Straßen und GA/KSP 2027 (Rahmenvertrag)",
+      "buyer": "Grün und Gruga",
+      "buyerCity": "Essen",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DEA13",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/891594-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 68
+    },
+    "892339-2026": {
+      "id": "892339-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Baumpflege – Stadtbezirk IV - Regelkontrollen an Bäumen in Straßen und GA/KSP",
+      "buyer": "Grün und Gruga",
+      "buyerCity": "Essen",
+      "country": "DEU",
+      "cpv": [
+        "77211500"
+      ],
+      "cpvMain": "77211500",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DEA13",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/892339-2026",
+      "matchedCpv": [
+        "77211500"
+      ],
+      "score": 68
+    },
+    "890193-2026": {
+      "id": "890193-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Bereich Floristik – Gestaltung von 13 Schauen in der Blumenhalle der Landesgartenschau 2027 Wittenberge",
+      "buyer": "Landesgartenschau 2027 Wittenberge gGmbH",
+      "buyerCity": "Wittenberge",
+      "country": "DEU",
+      "cpv": [
+        "77330000",
+        "03121210",
+        "39293200"
+      ],
+      "cpvMain": "77330000",
+      "valueEur": 330000,
+      "deadline": null,
+      "nuts": [
+        "DE40F",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/890193-2026",
+      "matchedCpv": [
+        "77330000"
+      ],
+      "score": 60
+    },
+    "891450-2026": {
+      "id": "891450-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Grundstückspflege – Pflege Außenanlage München",
+      "buyer": "Berufsgenossenschaft Holz und Metall",
+      "buyerCity": "Mainz",
+      "country": "DEU",
+      "cpv": [
+        "77314000",
+        "77312000",
+        "77313000"
+      ],
+      "cpvMain": "77314000",
+      "valueEur": 32918.12,
+      "deadline": null,
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/891450-2026",
+      "matchedCpv": [
+        "77314000",
+        "77312000",
+        "77313000"
+      ],
+      "score": 60
+    },
+    "893243-2026": {
+      "id": "893243-2026",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "title": "Deutschland – Baumschnitt – Rahmenvertrag Baumpflege LK Bautzen und Sächs. Schweiz",
+      "buyer": "Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement",
+      "buyerCity": "Dresden",
+      "country": "DEU",
+      "cpv": [
+        "77341000"
+      ],
+      "cpvMain": "77341000",
+      "valueEur": 59506,
+      "deadline": null,
+      "nuts": [
+        "DED2C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/893243-2026",
+      "matchedCpv": [
+        "77341000"
+      ],
+      "score": 40
     }
   },
-  "lastRun": "2026-12-21T12:12:49.881Z"
+  "lastRun": "2026-12-22T11:59:12.301Z"
 }
