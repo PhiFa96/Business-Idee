@@ -1,5 +1,308 @@
 [
   {
+    "id": "887224-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Bekämpfung von Forstschädlingen – Baum-, Gehölzpﬂ . und Schädlingsbekämpfung 27-28_Los 1- Los 4",
+    "buyer": "Die Autobahn GmbH des Bundes - NL Ost",
+    "buyerCity": "Halle (Saale)",
+    "country": "DEU",
+    "cpv": [
+      "77231200",
+      "77340000",
+      "77312100"
+    ],
+    "cpvMain": "77231200",
+    "valueEur": 881351.84,
+    "deadline": "2027-01-28T09:00:00.000Z",
+    "nuts": [
+      "DEE03",
+      "DEU",
+      "DEE07",
+      "DEE09",
+      "DEE01",
+      "DEE08"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/887224-2026",
+    "matchedCpv": [
+      "77340000",
+      "77312100"
+    ],
+    "score": 95,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
+    "id": "886147-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Dienstleistungen im Gartenbau – Grünflächenpflege Stadt Eschershausen",
+    "buyer": "Stadt Eschershausen",
+    "buyerCity": "Eschershausen",
+    "country": "DEU",
+    "cpv": [
+      "77300000",
+      "77312000",
+      "77313000",
+      "77314000",
+      "77340000"
+    ],
+    "cpvMain": "77300000",
+    "valueEur": null,
+    "deadline": "2027-01-19T11:00:00.000Z",
+    "nuts": [
+      "DE926",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/886147-2026",
+    "matchedCpv": [
+      "77300000",
+      "77312000",
+      "77313000",
+      "77314000",
+      "77340000"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
+    "id": "886963-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Grünflächenpflege 2027 - Neuvergabe Los 3, 4 und 5",
+    "buyer": "Landeshauptstadt Potsdam, Bereich Vergabemanagement",
+    "buyerCity": "Potsdam",
+    "country": "DEU",
+    "cpv": [
+      "77310000",
+      "77320000"
+    ],
+    "cpvMain": "77310000",
+    "valueEur": null,
+    "deadline": "2027-01-26T08:00:00.000Z",
+    "nuts": [
+      "DE404",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/886963-2026",
+    "matchedCpv": [
+      "77310000",
+      "77320000"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
+    "id": "887336-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Landschaftsgärtnerische Bauleistungen für Grünanlagen – 460 REN - Rathaus Ensemble Neutraubling - 460-5000-01 Freianlagen",
+    "buyer": "Stadt Neutraubling",
+    "buyerCity": "Neutraubling",
+    "country": "DEU",
+    "cpv": [
+      "45112710",
+      "45233250"
+    ],
+    "cpvMain": "45112710",
+    "valueEur": null,
+    "deadline": "2027-02-03T09:00:00.000Z",
+    "nuts": [
+      "DE238",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/887336-2026",
+    "matchedCpv": [
+      "45112710"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
+    "id": "888562-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Landschaftsgärtnerische Bauleistungen für Grünanlagen – Sanierung und Erweiterung der Grundschule Bremervörde; Außenanlagen",
+    "buyer": "Stadt Bremervörde",
+    "buyerCity": "Bremervörde",
+    "country": "DEU",
+    "cpv": [
+      "45112710"
+    ],
+    "cpvMain": "45112710",
+    "valueEur": null,
+    "deadline": "2027-01-21T09:00:00.000Z",
+    "nuts": [
+      "DE937",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/888562-2026",
+    "matchedCpv": [
+      "45112710"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
+    "id": "888656-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Straßenbauarbeiten – Verkehrs-, Entwässerungs- und Außenanlagen",
+    "buyer": "Magistrat der Stadt Kassel",
+    "buyerCity": "Kassel",
+    "country": "DEU",
+    "cpv": [
+      "45233120",
+      "45233222",
+      "45112500",
+      "45232410",
+      "45232450",
+      "45112710",
+      "45342000",
+      "45316110",
+      "45232300"
+    ],
+    "cpvMain": "45233120",
+    "valueEur": null,
+    "deadline": "2027-01-19T08:00:00.000Z",
+    "nuts": [
+      "DE731",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/888656-2026",
+    "matchedCpv": [
+      "45112710"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
+    "id": "887098-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Generationenbrücke in Reit im Winkl - Nutzungsänderung zu einer 4-Gruppigen Kindertagesstätte und Einbau von 6-9 Wohneinheiten für Senioren mit einem Begegnungsort -- 51000 Außenanlagen",
+    "buyer": "Gemeinde Reit im Winkl",
+    "buyerCity": "Reit im Winkl",
+    "country": "DEU",
+    "cpv": [
+      "45112700",
+      "45112710",
+      "45236000",
+      "77310000",
+      "45112723",
+      "45112000",
+      "45232452",
+      "45233222",
+      "45000000"
+    ],
+    "cpvMain": "45112700",
+    "valueEur": 564829,
+    "deadline": null,
+    "nuts": [
+      "DE21M",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/887098-2026",
+    "matchedCpv": [
+      "45112710",
+      "77310000",
+      "45112700",
+      "45112723"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
+    "id": "888441-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Dienstleistungen im Gartenbau – A3 Mäh- und Mulcharbeiten 2026 - 2029",
+    "buyer": "Die Autobahn GmbH des Bundes - NL Südbayern",
+    "buyerCity": "München",
+    "country": "DEU",
+    "cpv": [
+      "77300000"
+    ],
+    "cpvMain": "77300000",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DE232",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/888441-2026",
+    "matchedCpv": [
+      "77300000"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
+    "id": "888645-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Baumschnitt – Baumpflege",
+    "buyer": "Stadt Hameln - Abt. 53 \"Stadtgrün\" -",
+    "buyerCity": "Hameln",
+    "country": "DEU",
+    "cpv": [
+      "77341000"
+    ],
+    "cpvMain": "77341000",
+    "valueEur": null,
+    "deadline": "2027-01-20T10:30:00.000Z",
+    "nuts": [
+      "DE923",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/888645-2026",
+    "matchedCpv": [
+      "77341000"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
+    "id": "886350-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Dachabdichtungs- und -dämmarbeiten – Dachabdichtungsarbeiten - Biochemie",
+    "buyer": "Johannes Gutenberg-Universität Mainz",
+    "buyerCity": "Mainz",
+    "country": "DEU",
+    "cpv": [
+      "45261410",
+      "45112713",
+      "45000000"
+    ],
+    "cpvMain": "45261410",
+    "valueEur": 223461.64,
+    "deadline": null,
+    "nuts": [
+      "DEB35",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/886350-2026",
+    "matchedCpv": [
+      "45112713"
+    ],
+    "score": 60,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
+    "id": "886842-2026",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "title": "Deutschland – Baumschnitt – Rahmenvereinbarung Baumpflege 2026",
+    "buyer": "Stadt Leipzig",
+    "buyerCity": "Leipzig",
+    "country": "DEU",
+    "cpv": [
+      "77341000"
+    ],
+    "cpvMain": "77341000",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DED51",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/886842-2026",
+    "matchedCpv": [
+      "77341000"
+    ],
+    "score": 48,
+    "firstSeenAt": "2026-12-21T12:12:49.881Z"
+  },
+  {
     "id": "880298-2026",
     "publishedAt": "2026-12-17T23:00:00.000Z",
     "title": "Deutschland – Bauarbeiten – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 11 - Gründdacharbeiten",

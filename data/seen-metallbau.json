@@ -10305,7 +10305,51 @@
     "891335-2026": "2026-12-22T11:59:12.301Z",
     "891368-2026": "2026-12-22T11:59:12.301Z",
     "892202-2026": "2026-12-22T11:59:12.301Z",
-    "894056-2026": "2026-12-22T11:59:12.301Z"
+    "894056-2026": "2026-12-22T11:59:12.301Z",
+    "896312-2026": "2026-12-23T11:46:02.070Z",
+    "898450-2026": "2026-12-23T11:46:02.070Z",
+    "896032-2026": "2026-12-23T11:46:02.070Z",
+    "896105-2026": "2026-12-23T11:46:02.070Z",
+    "896596-2026": "2026-12-23T11:46:02.070Z",
+    "897334-2026": "2026-12-23T11:46:02.070Z",
+    "898007-2026": "2026-12-23T11:46:02.070Z",
+    "898341-2026": "2026-12-23T11:46:02.070Z",
+    "895117-2026": "2026-12-23T11:46:02.070Z",
+    "895505-2026": "2026-12-23T11:46:02.070Z",
+    "895668-2026": "2026-12-23T11:46:02.070Z",
+    "895853-2026": "2026-12-23T11:46:02.070Z",
+    "896137-2026": "2026-12-23T11:46:02.070Z",
+    "897101-2026": "2026-12-23T11:46:02.070Z",
+    "897373-2026": "2026-12-23T11:46:02.070Z",
+    "897669-2026": "2026-12-23T11:46:02.070Z",
+    "898190-2026": "2026-12-23T11:46:02.070Z",
+    "898586-2026": "2026-12-23T11:46:02.070Z",
+    "894451-2026": "2026-12-23T11:46:02.070Z",
+    "894657-2026": "2026-12-23T11:46:02.070Z",
+    "895025-2026": "2026-12-23T11:46:02.070Z",
+    "895793-2026": "2026-12-23T11:46:02.070Z",
+    "896015-2026": "2026-12-23T11:46:02.070Z",
+    "896797-2026": "2026-12-23T11:46:02.070Z",
+    "897111-2026": "2026-12-23T11:46:02.070Z",
+    "898602-2026": "2026-12-23T11:46:02.070Z",
+    "898699-2026": "2026-12-23T11:46:02.070Z",
+    "898841-2026": "2026-12-23T11:46:02.070Z",
+    "898966-2026": "2026-12-23T11:46:02.070Z",
+    "898968-2026": "2026-12-23T11:46:02.070Z",
+    "894930-2026": "2026-12-23T11:46:02.070Z",
+    "895047-2026": "2026-12-23T11:46:02.070Z",
+    "896388-2026": "2026-12-23T11:46:02.070Z",
+    "896987-2026": "2026-12-23T11:46:02.070Z",
+    "897250-2026": "2026-12-23T11:46:02.070Z",
+    "897398-2026": "2026-12-23T11:46:02.070Z",
+    "897571-2026": "2026-12-23T11:46:02.070Z",
+    "898851-2026": "2026-12-23T11:46:02.070Z",
+    "898896-2026": "2026-12-23T11:46:02.070Z",
+    "899347-2026": "2026-12-23T11:46:02.070Z",
+    "894978-2026": "2026-12-23T11:46:02.070Z",
+    "897938-2026": "2026-12-23T11:46:02.070Z",
+    "895831-2026": "2026-12-23T11:46:02.070Z",
+    "899447-2026": "2026-12-23T11:46:02.070Z"
   },
   "notices": {
     "519611-2026": {
@@ -263963,7 +264007,7 @@
       "matchedCpv": [
         "45343200"
       ],
-      "score": 48
+      "score": 43
     },
     "816661-2026": {
       "id": "816661-2026",
@@ -279434,7 +279478,1167 @@
         "45421146"
       ],
       "score": 40
+    },
+    "896312-2026": {
+      "id": "896312-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Stahlkonstruktionen – 318.2 Stahlbau",
+      "buyer": "Erzdiözese München und Freising KdöR, Erzbischöfliches Ordinariat München, Abt. 1.2.2 Vergabestelle Bau",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45223210",
+        "45262210"
+      ],
+      "cpvMain": "45223210",
+      "valueEur": 122621,
+      "deadline": "2027-01-27T09:30:00.000Z",
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/896312-2026",
+      "matchedCpv": [
+        "45223210"
+      ],
+      "score": 95
+    },
+    "898450-2026": {
+      "id": "898450-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen und Fenstern sowie Zubehör – 307.00 Außentüren und Fenster",
+      "buyer": "Erzdiözese München und Freising KdöR, Erzbischöfliches Ordinariat München, Abt. 1.2.2 Vergabestelle Bau",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45421100",
+        "44221100",
+        "44221120",
+        "44221200"
+      ],
+      "cpvMain": "45421100",
+      "valueEur": 603970,
+      "deadline": "2027-02-16T09:00:00.000Z",
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898450-2026",
+      "matchedCpv": [
+        "45421100",
+        "44221100",
+        "44221120",
+        "44221200"
+      ],
+      "score": 95
+    },
+    "896032-2026": {
+      "id": "896032-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Installation von Zäunen, Geländern und Sicherheitseinrichtungen – Außenanlagen",
+      "buyer": "Wirtschaftsförderung Bremen GmbH",
+      "buyerCity": "Bremen",
+      "country": "DEU",
+      "cpv": [
+        "45340000"
+      ],
+      "cpvMain": "45340000",
+      "valueEur": null,
+      "deadline": "2027-01-29T09:00:00.000Z",
+      "nuts": [
+        "DE501",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/896032-2026",
+      "matchedCpv": [
+        "45340000"
+      ],
+      "score": 83
+    },
+    "896105-2026": {
+      "id": "896105-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Sanierung mit Erweiterung Jugendzentrum Stadt Bamberg",
+      "buyer": "Stadt Bamberg / Zentrale Beschaffungs- und Vergabestelle",
+      "buyerCity": "Bamberg",
+      "country": "DEU",
+      "cpv": [
+        "45421100",
+        "44221000"
+      ],
+      "cpvMain": "45421100",
+      "valueEur": null,
+      "deadline": "2027-02-04T09:00:00.000Z",
+      "nuts": [
+        "DE241",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/896105-2026",
+      "matchedCpv": [
+        "45421100",
+        "44221000"
+      ],
+      "score": 83
+    },
+    "896596-2026": {
+      "id": "896596-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Brand- und Rauchschutztüren, Metall, innen",
+      "buyer": "Wirtschaftsförderung Bremen GmbH",
+      "buyerCity": "Bremen",
+      "country": "DEU",
+      "cpv": [
+        "45421100"
+      ],
+      "cpvMain": "45421100",
+      "valueEur": null,
+      "deadline": "2027-01-25T08:00:00.000Z",
+      "nuts": [
+        "DE501",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/896596-2026",
+      "matchedCpv": [
+        "45421100"
+      ],
+      "score": 83
+    },
+    "897334-2026": {
+      "id": "897334-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen – Sanierung Schwimmbad Gemeinde Türkenfeld_LV_313_Innentüren",
+      "buyer": "Gemeinde Türkenfeld",
+      "buyerCity": "Türkenfeld",
+      "country": "DEU",
+      "cpv": [
+        "45421131",
+        "44221200",
+        "44221220",
+        "45421000",
+        "45421160"
+      ],
+      "cpvMain": "45421131",
+      "valueEur": null,
+      "deadline": "2027-01-28T11:00:00.000Z",
+      "nuts": [
+        "DE21C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/897334-2026",
+      "matchedCpv": [
+        "45421160",
+        "45421131",
+        "44221200",
+        "44221220",
+        "45421000"
+      ],
+      "score": 83
+    },
+    "898007-2026": {
+      "id": "898007-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Metallbauarbeiten – Johannes-Selenka-Schule - Allgemeine Sanierung - Schlosserarbeiten_JE",
+      "buyer": "Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle",
+      "buyerCity": "Braunschweig",
+      "country": "DEU",
+      "cpv": [
+        "45262670",
+        "45223210",
+        "45421140"
+      ],
+      "cpvMain": "45262670",
+      "valueEur": null,
+      "deadline": "2027-01-08T06:30:00.000Z",
+      "nuts": [
+        "DE911",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898007-2026",
+      "matchedCpv": [
+        "45223210",
+        "45421140"
+      ],
+      "score": 83
+    },
+    "898341-2026": {
+      "id": "898341-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Schlosserarbeiten_Rolltor_Metalltüren, Erweiterungsneubau und Teilumbau Kinder- & Jugendpsychiatrie Osianderstrasse 16, 72076 Tübingen",
+      "buyer": "Universitätsklinikum Tübingen",
+      "buyerCity": "Tübingen",
+      "country": "DEU",
+      "cpv": [
+        "45421100",
+        "44221220",
+        "45262670"
+      ],
+      "cpvMain": "45421100",
+      "valueEur": null,
+      "deadline": "2027-01-25T12:00:00.000Z",
+      "nuts": [
+        "DE142",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898341-2026",
+      "matchedCpv": [
+        "45421100",
+        "44221220"
+      ],
+      "score": 83
+    },
+    "895117-2026": {
+      "id": "895117-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauleistungen im Hochbau – Teilsanierung der Mittelschule Frontenhausen - Fenster- und Pfostenriegelfassade",
+      "buyer": "Markt Frontenhausen",
+      "buyerCity": "Frontenhausen",
+      "country": "DEU",
+      "cpv": [
+        "45210000",
+        "45214000",
+        "45200000",
+        "45421142",
+        "45421100",
+        "45421110",
+        "45443000"
+      ],
+      "cpvMain": "45210000",
+      "valueEur": 156653,
+      "deadline": null,
+      "nuts": [
+        "DE22C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/895117-2026",
+      "matchedCpv": [
+        "45421100",
+        "45421142",
+        "45421110"
+      ],
+      "score": 80
+    },
+    "895505-2026": {
+      "id": "895505-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Schreinerarbeiten Fenster",
+      "buyer": "Staatl. Bauamt München 1",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45421100",
+        "44115900"
+      ],
+      "cpvMain": "45421100",
+      "valueEur": 2381680,
+      "deadline": null,
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/895505-2026",
+      "matchedCpv": [
+        "45421100"
+      ],
+      "score": 80
+    },
+    "895668-2026": {
+      "id": "895668-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen – GS EDS, Haus 6 - Schreinerarbeiten, Innentüren",
+      "buyer": "Gemeinde Veitshöchheim",
+      "buyerCity": "Veitshöchheim",
+      "country": "DEU",
+      "cpv": [
+        "45421131",
+        "45421100",
+        "45421000",
+        "44221220",
+        "45421141"
+      ],
+      "cpvMain": "45421131",
+      "valueEur": 229511,
+      "deadline": null,
+      "nuts": [
+        "DE26C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/895668-2026",
+      "matchedCpv": [
+        "45421100",
+        "45421131",
+        "45421000",
+        "44221220",
+        "45421141"
+      ],
+      "score": 80
+    },
+    "895853-2026": {
+      "id": "895853-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Stahlkonstruktionen – DLR Standort Oberpfaffenhofen: Neubau Betriebsrestaurant und Konferenzzentrum (BRK), Ausziehtribüne (26-0265_B)",
+      "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e. V.",
+      "buyerCity": "Braunschweig",
+      "country": "DEU",
+      "cpv": [
+        "45223210"
+      ],
+      "cpvMain": "45223210",
+      "valueEur": 498362,
+      "deadline": null,
+      "nuts": [
+        "DE21L",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/895853-2026",
+      "matchedCpv": [
+        "45223210"
+      ],
+      "score": 80
+    },
+    "896137-2026": {
+      "id": "896137-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Schwimmbäder – Freizeitbad GalaxSea Jena - Energetische Sanierung - Los 9: Fensterbauer/Glasfassaden",
+      "buyer": "Jenaer Bäder und Freizeit GmbH",
+      "buyerCity": "Jena",
+      "country": "DEU",
+      "cpv": [
+        "45212212",
+        "45441000",
+        "45421100",
+        "45443000",
+        "44221100",
+        "44221200"
+      ],
+      "cpvMain": "45212212",
+      "valueEur": 249048.27,
+      "deadline": null,
+      "nuts": [
+        "DEG03",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/896137-2026",
+      "matchedCpv": [
+        "45421100",
+        "44221100",
+        "44221200"
+      ],
+      "score": 80
+    },
+    "897101-2026": {
+      "id": "897101-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau GESAMTKLINIKUM Heidekreis in Bad Fallingbostel - Trockenbauarbeiten",
+      "buyer": "Heidekreis-Klinikum gGmbH",
+      "buyerCity": "Walsrode",
+      "country": "DEU",
+      "cpv": [
+        "45215100",
+        "45421141",
+        "45421100",
+        "45421146",
+        "45000000"
+      ],
+      "cpvMain": "45215100",
+      "valueEur": 6492242.28,
+      "deadline": null,
+      "nuts": [
+        "DE938",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/897101-2026",
+      "matchedCpv": [
+        "45421100",
+        "45421141",
+        "45421146"
+      ],
+      "score": 80
+    },
+    "897373-2026": {
+      "id": "897373-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – GS Pingsdorf - Anbau + Sanierung \"Metallbau\" (Fenster und Türen Alu)",
+      "buyer": "Stadt Brühl - Der Bürgermeister",
+      "buyerCity": "Brühl",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45262670",
+        "45421100"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": 418243,
+      "deadline": null,
+      "nuts": [
+        "DEA27",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/897373-2026",
+      "matchedCpv": [
+        "45421100"
+      ],
+      "score": 80
+    },
+    "897669-2026": {
+      "id": "897669-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen – SN-3031-0003_Bogenhausen 1.BA_DFr",
+      "buyer": "Münchner Wohnen GmbH",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45421131",
+        "45421100"
+      ],
+      "cpvMain": "45421131",
+      "valueEur": 76204,
+      "deadline": null,
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/897669-2026",
+      "matchedCpv": [
+        "45421100",
+        "45421131"
+      ],
+      "score": 80
+    },
+    "898190-2026": {
+      "id": "898190-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Außenanlagen",
+      "buyer": "Landratsamt Eichstätt",
+      "buyerCity": "Eichstätt",
+      "country": "DEU",
+      "cpv": [
+        "45112700",
+        "45112000",
+        "45232450",
+        "45340000"
+      ],
+      "cpvMain": "45112700",
+      "valueEur": 716001.02,
+      "deadline": null,
+      "nuts": [
+        "DE219",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898190-2026",
+      "matchedCpv": [
+        "45340000"
+      ],
+      "score": 80
+    },
+    "898586-2026": {
+      "id": "898586-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bau von Straßenbrücken – Ersatzneubau Straßenbrückenanlage Schleuse Eisenhüttenstadt",
+      "buyer": "Wasserstraßen -Neubauamt Berlin",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "45221111",
+        "45223210",
+        "45223500",
+        "45233100",
+        "45230000"
+      ],
+      "cpvMain": "45221111",
+      "valueEur": 17587519.95,
+      "deadline": null,
+      "nuts": [
+        "DE40C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898586-2026",
+      "matchedCpv": [
+        "45223210"
+      ],
+      "score": 70
+    },
+    "894451-2026": {
+      "id": "894451-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Installation von Einbauküchen – Kücheneinrichtung EG",
+      "buyer": "Wirtschaftsförderung Bremen GmbH",
+      "buyerCity": "Bremen",
+      "country": "DEU",
+      "cpv": [
+        "45421151"
+      ],
+      "cpvMain": "45421151",
+      "valueEur": null,
+      "deadline": "2027-01-26T09:00:00.000Z",
+      "nuts": [
+        "DE501",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/894451-2026",
+      "matchedCpv": [
+        "45421151"
+      ],
+      "score": 63
+    },
+    "894657-2026": {
+      "id": "894657-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Installation von Trennwänden – Sanierung Schwimmbad Gemeinde Türkenfeld_LV_308_Trockenbau",
+      "buyer": "Gemeinde Türkenfeld",
+      "buyerCity": "Türkenfeld",
+      "country": "DEU",
+      "cpv": [
+        "45421152",
+        "45421146"
+      ],
+      "cpvMain": "45421152",
+      "valueEur": null,
+      "deadline": "2027-01-28T09:00:00.000Z",
+      "nuts": [
+        "DE21C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/894657-2026",
+      "matchedCpv": [
+        "45421152",
+        "45421146"
+      ],
+      "score": 63
+    },
+    "895025-2026": {
+      "id": "895025-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Anna-Seghers-Straße_Innentüren (Rohrrahmentüren)",
+      "buyer": "Stadt Brühl - Der Bürgermeister",
+      "buyerCity": "Brühl",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45421131",
+        "44221200"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": null,
+      "deadline": "2027-01-11T10:00:00.000Z",
+      "nuts": [
+        "DEA27",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/895025-2026",
+      "matchedCpv": [
+        "45421131",
+        "44221200"
+      ],
+      "score": 63
+    },
+    "895793-2026": {
+      "id": "895793-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Türantriebe",
+      "buyer": "Klinikum Nürnberg",
+      "buyerCity": "Nürnberg",
+      "country": "DEU",
+      "cpv": [
+        "45215100",
+        "45215130",
+        "45421110",
+        "45421130",
+        "45421131"
+      ],
+      "cpvMain": "45215100",
+      "valueEur": null,
+      "deadline": "2027-01-27T09:00:00.000Z",
+      "nuts": [
+        "DE254",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/895793-2026",
+      "matchedCpv": [
+        "45421110",
+        "45421130",
+        "45421131"
+      ],
+      "score": 63
+    },
+    "896015-2026": {
+      "id": "896015-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Toren – Gebäudemanagement, Neubau Feuerwehrtechnische Zentrale, Sektionaltore",
+      "buyer": "Landkreis Leer",
+      "buyerCity": "Leer",
+      "country": "DEU",
+      "cpv": [
+        "45421148"
+      ],
+      "cpvMain": "45421148",
+      "valueEur": null,
+      "deadline": "2027-01-22T10:00:00.000Z",
+      "nuts": [
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/896015-2026",
+      "matchedCpv": [
+        "45421148"
+      ],
+      "score": 63
+    },
+    "896797-2026": {
+      "id": "896797-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von abgehängten Decken – 0057 - Klinikum Memmingen, Neubau Klinikum - Trockenbau Decken GK und MK",
+      "buyer": "Klinikum Memmingen AöR",
+      "buyerCity": "Memmingen",
+      "country": "DEU",
+      "cpv": [
+        "45421146"
+      ],
+      "cpvMain": "45421146",
+      "valueEur": null,
+      "deadline": "2027-01-29T10:00:00.000Z",
+      "nuts": [
+        "DE274",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/896797-2026",
+      "matchedCpv": [
+        "45421146"
+      ],
+      "score": 63
+    },
+    "897111-2026": {
+      "id": "897111-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Putzarbeiten – Brandmeldeanlage",
+      "buyer": "Zentralklinik Ostfriesische Meere gGmbH",
+      "buyerCity": "Aurich",
+      "country": "DEU",
+      "cpv": [
+        "45410000",
+        "45421141"
+      ],
+      "cpvMain": "45410000",
+      "valueEur": null,
+      "deadline": "2027-02-05T09:00:00.000Z",
+      "nuts": [
+        "DE947",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/897111-2026",
+      "matchedCpv": [
+        "45421141"
+      ],
+      "score": 63
+    },
+    "898602-2026": {
+      "id": "898602-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen – Innentüren_Holz, Erweiterungsneubau und Teilumbau Kinder- und Jugendpsychiatrie Osianderstrasse 16, 72076 Tübingen",
+      "buyer": "Universitätsklinikum Tübingen",
+      "buyerCity": "Tübingen",
+      "country": "DEU",
+      "cpv": [
+        "45421131",
+        "44221200",
+        "44221220"
+      ],
+      "cpvMain": "45421131",
+      "valueEur": null,
+      "deadline": "2027-01-29T11:00:00.000Z",
+      "nuts": [
+        "DE142",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898602-2026",
+      "matchedCpv": [
+        "45421131",
+        "44221200",
+        "44221220"
+      ],
+      "score": 63
+    },
+    "898699-2026": {
+      "id": "898699-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bau von Krankenhauseinrichtungen – BG Klinikum Hamburg - Neubau Bergedorf - Allianzpartner 4 - BAUMEISTER | Bauliche Ausführung Hoch- und Innenausbau, Tiefbau und Außenanlagen",
+      "buyer": "BG Klinikum Hamburg gGmbH",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "45215140",
+        "45113000",
+        "45110000",
+        "45262200",
+        "45220000",
+        "45232000",
+        "45223220",
+        "45443000",
+        "45261000",
+        "45400000",
+        "45233000",
+        "45112700",
+        "45343100"
+      ],
+      "cpvMain": "45215140",
+      "valueEur": null,
+      "deadline": "2027-01-18T11:00:00.000Z",
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898699-2026",
+      "matchedCpv": [
+        "45343100"
+      ],
+      "score": 63
+    },
+    "898841-2026": {
+      "id": "898841-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Trennwänden – Faltwände",
+      "buyer": "Wirtschaftsförderung Bremen GmbH",
+      "buyerCity": "Bremen",
+      "country": "DEU",
+      "cpv": [
+        "45421141"
+      ],
+      "cpvMain": "45421141",
+      "valueEur": null,
+      "deadline": "2027-01-22T09:00:00.000Z",
+      "nuts": [
+        "DE501",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898841-2026",
+      "matchedCpv": [
+        "45421141"
+      ],
+      "score": 63
+    },
+    "898966-2026": {
+      "id": "898966-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Trennwänden – WC-Trennwände",
+      "buyer": "Wirtschaftsförderung Bremen GmbH",
+      "buyerCity": "Bremen",
+      "country": "DEU",
+      "cpv": [
+        "45421141"
+      ],
+      "cpvMain": "45421141",
+      "valueEur": null,
+      "deadline": "2027-01-28T09:00:00.000Z",
+      "nuts": [
+        "DE501",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898966-2026",
+      "matchedCpv": [
+        "45421141"
+      ],
+      "score": 63
+    },
+    "898968-2026": {
+      "id": "898968-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von abgehängten Decken – Los 20 Schallschutzdecken Ersatzneubau Haus Alpha der Christlichen Maria Montessori Grundschule",
+      "buyer": "Montessori Verein Annaberg e.V.",
+      "buyerCity": "Annaberg-Buchholz",
+      "country": "DEU",
+      "cpv": [
+        "45421146"
+      ],
+      "cpvMain": "45421146",
+      "valueEur": null,
+      "deadline": "2027-01-07T11:00:00.000Z",
+      "nuts": [
+        "DED42",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898968-2026",
+      "matchedCpv": [
+        "45421146"
+      ],
+      "score": 63
+    },
+    "894930-2026": {
+      "id": "894930-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bau von Feuerwachen – Innentüren",
+      "buyer": "Stadt Freising",
+      "buyerCity": "Freising",
+      "country": "DEU",
+      "cpv": [
+        "45216121",
+        "45421131"
+      ],
+      "cpvMain": "45216121",
+      "valueEur": 75199,
+      "deadline": null,
+      "nuts": [
+        "DE21B",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/894930-2026",
+      "matchedCpv": [
+        "45421131"
+      ],
+      "score": 60
+    },
+    "895047-2026": {
+      "id": "895047-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bau von Bürogebäuden – Tischler Möbel – Erweiterung und Sanierung Kreishaus",
+      "buyer": "Kreis Herzogtum Lauenburg",
+      "buyerCity": "Ratzeburg",
+      "country": "DEU",
+      "cpv": [
+        "45213150",
+        "45420000",
+        "45421000",
+        "45421150",
+        "45421153",
+        "45422000",
+        "45422100",
+        "45262670"
+      ],
+      "cpvMain": "45213150",
+      "valueEur": 653970,
+      "deadline": null,
+      "nuts": [
+        "DEF06",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/895047-2026",
+      "matchedCpv": [
+        "45421000",
+        "45421150",
+        "45421153"
+      ],
+      "score": 60
+    },
+    "896388-2026": {
+      "id": "896388-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Fenstern – Stadthalle Zeulenroda-VE_305.2 - Fenster- und Sonnenschutzarbeiten",
+      "buyer": "Stadt Zeulenroda-Triebes",
+      "buyerCity": "Zeulenroda-Triebes",
+      "country": "DEU",
+      "cpv": [
+        "45421132",
+        "45441000",
+        "44221100",
+        "44115900",
+        "45212190"
+      ],
+      "cpvMain": "45421132",
+      "valueEur": 95631,
+      "deadline": null,
+      "nuts": [
+        "DEG0L",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/896388-2026",
+      "matchedCpv": [
+        "45421132",
+        "44221100"
+      ],
+      "score": 60
+    },
+    "896987-2026": {
+      "id": "896987-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Installation von Einbauküchen – DLR Standort Braunschweig: Neubau Gebäude 112, Teeküchen (26-0244_B)",
+      "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e. V.",
+      "buyerCity": "Braunschweig",
+      "country": "DEU",
+      "cpv": [
+        "45421151",
+        "45421153",
+        "39141400",
+        "39711100",
+        "39713100"
+      ],
+      "cpvMain": "45421151",
+      "valueEur": 155559.56,
+      "deadline": null,
+      "nuts": [
+        "DE911",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/896987-2026",
+      "matchedCpv": [
+        "45421151",
+        "45421153"
+      ],
+      "score": 60
+    },
+    "897250-2026": {
+      "id": "897250-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen – Denksteinweg 17 - Innentüren",
+      "buyer": "SBH | Schulbau Hamburg",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "45421131"
+      ],
+      "cpvMain": "45421131",
+      "valueEur": 89969,
+      "deadline": null,
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/897250-2026",
+      "matchedCpv": [
+        "45421131"
+      ],
+      "score": 60
+    },
+    "897398-2026": {
+      "id": "897398-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Stahlkonstruktionen – 0057 - Klinikum Memmingen, Neubau Klinikum - Stahlbauarbeiten Hubschrauberlandeplatz",
+      "buyer": "Klinikum Memmingen AöR",
+      "buyerCity": "Memmingen",
+      "country": "DEU",
+      "cpv": [
+        "45223210"
+      ],
+      "cpvMain": "45223210",
+      "valueEur": 0,
+      "deadline": null,
+      "nuts": [
+        "DE274",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/897398-2026",
+      "matchedCpv": [
+        "45223210"
+      ],
+      "score": 60
+    },
+    "897571-2026": {
+      "id": "897571-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauleistungen im Hochbau – Teilsanierung der Mittelschule Frontenhausen - Innentüren",
+      "buyer": "Markt Frontenhausen",
+      "buyerCity": "Frontenhausen",
+      "country": "DEU",
+      "cpv": [
+        "45210000",
+        "45214000",
+        "45200000",
+        "45421140",
+        "45421131",
+        "44221210",
+        "45421111",
+        "44221220"
+      ],
+      "cpvMain": "45210000",
+      "valueEur": 318023,
+      "deadline": null,
+      "nuts": [
+        "DE22C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/897571-2026",
+      "matchedCpv": [
+        "45421140",
+        "45421131",
+        "44221210",
+        "45421111",
+        "44221220"
+      ],
+      "score": 60
+    },
+    "898851-2026": {
+      "id": "898851-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau GESAMTKLINIKUM Heidekreis in Bad Fallingbostel - Tischlerarbeiten",
+      "buyer": "Heidekreis-Klinikum gGmbH",
+      "buyerCity": "Walsrode",
+      "country": "DEU",
+      "cpv": [
+        "45215100",
+        "45421153",
+        "45421150",
+        "45432210"
+      ],
+      "cpvMain": "45215100",
+      "valueEur": 2806009.92,
+      "deadline": null,
+      "nuts": [
+        "DE938",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898851-2026",
+      "matchedCpv": [
+        "45421153",
+        "45421150"
+      ],
+      "score": 60
+    },
+    "898896-2026": {
+      "id": "898896-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Sonnenschutzarbeiten – Grundschule Rindelbach, Neubau - Sonnenschutzarbeiten",
+      "buyer": "Stadtverwaltung Ellwangen - Hochbauamt",
+      "buyerCity": "Ellwangen (Jagst)",
+      "country": "DEU",
+      "cpv": [
+        "45212190",
+        "45214210",
+        "39515430",
+        "45421143"
+      ],
+      "cpvMain": "45212190",
+      "valueEur": 66417.4,
+      "deadline": null,
+      "nuts": [
+        "DE11D",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/898896-2026",
+      "matchedCpv": [
+        "45421143"
+      ],
+      "score": 60
+    },
+    "899347-2026": {
+      "id": "899347-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen – Schreinerarbeiten - Innentüren I Aufstockung u. Sanierung Walter-Erbe-Schule Tübingen",
+      "buyer": "Universitätsstadt Tübingen - Zentrale Vergabestelle",
+      "buyerCity": "Tübingen",
+      "country": "DEU",
+      "cpv": [
+        "45421131",
+        "44000000",
+        "44221200",
+        "44221210",
+        "44221211",
+        "44221220",
+        "45000000"
+      ],
+      "cpvMain": "45421131",
+      "valueEur": 116718,
+      "deadline": null,
+      "nuts": [
+        "DE142",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/899347-2026",
+      "matchedCpv": [
+        "45421131",
+        "44221200",
+        "44221210",
+        "44221211",
+        "44221220"
+      ],
+      "score": 60
+    },
+    "894978-2026": {
+      "id": "894978-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen – Amplonius-Gymnasium Erweiterung um einen naturwissenschaftlichen Trakt - Tischlerarbeiten (Innentüren)",
+      "buyer": "Stadt Rheinberg - Zentrale Vergabestelle",
+      "buyerCity": "Rheinberg",
+      "country": "DEU",
+      "cpv": [
+        "45421131",
+        "44221200"
+      ],
+      "cpvMain": "45421131",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DEA1F",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/894978-2026",
+      "matchedCpv": [
+        "45421131",
+        "44221200"
+      ],
+      "score": 48
+    },
+    "897938-2026": {
+      "id": "897938-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Erweiterungsbau \"Projekt - und Innovationscenters\" inkl. Umbau des Bildungszentrums der AOK Hessen | Homberg (Ohm) - Tischlerarbeiten Türen und Trennwände",
+      "buyer": "AOK - Die Gesundheitskasse in Hessen",
+      "buyerCity": "Frankfurt am Main",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45421131",
+        "45421141",
+        "45422000"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE725",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/897938-2026",
+      "matchedCpv": [
+        "45421131",
+        "45421141"
+      ],
+      "score": 48
+    },
+    "895831-2026": {
+      "id": "895831-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Trennwänden – Brandschutztechnische Sanierung GS Kirchgraben Albstadt-Ebingen / Mobile Trennwand BA3",
+      "buyer": "Stadtverwaltung Albstadt, Amt für Gebäudemanagement und Anlagenbetrieb",
+      "buyerCity": "Albstadt",
+      "country": "DEU",
+      "cpv": [
+        "45421141",
+        "44112310"
+      ],
+      "cpvMain": "45421141",
+      "valueEur": 30055,
+      "deadline": null,
+      "nuts": [
+        "DE143",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/895831-2026",
+      "matchedCpv": [
+        "45421141"
+      ],
+      "score": 40
+    },
+    "899447-2026": {
+      "id": "899447-2026",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Trennwänden – Trockenbau I (VE023.1), CVK, DHZC",
+      "buyer": "Charité - Universitätsmedizin Berlin",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "45421141",
+        "45421130"
+      ],
+      "cpvMain": "45421141",
+      "valueEur": 0.01,
+      "deadline": null,
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/899447-2026",
+      "matchedCpv": [
+        "45421141",
+        "45421130"
+      ],
+      "score": 40
     }
   },
-  "lastRun": "2026-12-22T11:59:12.301Z"
+  "lastRun": "2026-12-23T11:46:02.070Z"
 }
