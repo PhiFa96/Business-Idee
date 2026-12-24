@@ -2812,7 +2812,17 @@
     "896342-2026": "2026-12-23T11:46:02.070Z",
     "898457-2026": "2026-12-23T11:46:02.070Z",
     "896907-2026": "2026-12-23T11:46:02.070Z",
-    "897891-2026": "2026-12-23T11:46:02.070Z"
+    "897891-2026": "2026-12-23T11:46:02.070Z",
+    "900754-2026": "2026-12-24T11:51:29.548Z",
+    "901060-2026": "2026-12-24T11:51:29.548Z",
+    "901950-2026": "2026-12-24T11:51:29.548Z",
+    "902646-2026": "2026-12-24T11:51:29.548Z",
+    "902677-2026": "2026-12-24T11:51:29.548Z",
+    "902001-2026": "2026-12-24T11:51:29.548Z",
+    "899924-2026": "2026-12-24T11:51:29.548Z",
+    "903017-2026": "2026-12-24T11:51:29.548Z",
+    "901024-2026": "2026-12-24T11:51:29.548Z",
+    "902968-2026": "2026-12-24T11:51:29.548Z"
   },
   "notices": {
     "519810-2026": {
@@ -77271,7 +77281,269 @@
         "77310000"
       ],
       "score": 60
+    },
+    "900754-2026": {
+      "id": "900754-2026",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Straßenbegleitgrünmahd 2027, Bezirk 3",
+      "buyer": "Umweltbetrieb Bremen",
+      "buyerCity": "Bremen",
+      "country": "DEU",
+      "cpv": [
+        "77300000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2027-01-26T09:00:00.000Z",
+      "nuts": [
+        "DE501",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/900754-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 83
+    },
+    "901060-2026": {
+      "id": "901060-2026",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Gartenpflege RIM Hannover",
+      "buyer": "Bundesagentur für Arbeit (BA), vertreten durch den Vorstand, hier vertreten durch die Leitung des Geschäftsbereiches Einkauf im BA-Service-Haus",
+      "buyerCity": "Nürnberg",
+      "country": "DEU",
+      "cpv": [
+        "77300000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2027-01-18T11:00:00.000Z",
+      "nuts": [
+        "DE929",
+        "DEU",
+        "DE911",
+        "DE912",
+        "DE916",
+        "DEZZZ",
+        "DE91C",
+        "DE918"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/901060-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 83
+    },
+    "901950-2026": {
+      "id": "901950-2026",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Pflege der Dachbegrünung und Kiesdächer - TU Dresden, diverse Gebäude",
+      "buyer": "Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement",
+      "buyerCity": "Dresden",
+      "country": "DEU",
+      "cpv": [
+        "77300000",
+        "77310000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2027-01-15T08:00:00.000Z",
+      "nuts": [
+        "DED21",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/901950-2026",
+      "matchedCpv": [
+        "77300000",
+        "77310000"
+      ],
+      "score": 83
+    },
+    "902646-2026": {
+      "id": "902646-2026",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Mäharbeiten BVG-weit in 12 Losen",
+      "buyer": "Berliner Verkehrsbetriebe, Bereich Einkauf/ Materialwirtschaft",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "77310000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": "2027-02-01T06:00:00.000Z",
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/902646-2026",
+      "matchedCpv": [
+        "77310000"
+      ],
+      "score": 83
+    },
+    "902677-2026": {
+      "id": "902677-2026",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Arbeiten – TGZ_BDC_Los 505.01_Winkelstützen Ost",
+      "buyer": "TGZ Halle Technologie- und Gründerzentrum Halle GmbH",
+      "buyerCity": "Halle (Saale)",
+      "country": "DEU",
+      "cpv": [
+        "45112700",
+        "45262620",
+        "45112710",
+        "45112000",
+        "45262300"
+      ],
+      "cpvMain": "45112700",
+      "valueEur": null,
+      "deadline": "2027-01-13T13:00:00.000Z",
+      "nuts": [
+        "DEE02",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/902677-2026",
+      "matchedCpv": [
+        "45112710",
+        "45112700"
+      ],
+      "score": 83
+    },
+    "902001-2026": {
+      "id": "902001-2026",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Generalsanierung Gartenschule Ettlingen, Außenanlagen",
+      "buyer": "Landratsamt Karlsruhe, Amt für Gebäudemanagement, Bauverwaltung",
+      "buyerCity": "Karlsruhe",
+      "country": "DEU",
+      "cpv": [
+        "45112700",
+        "45112710",
+        "45112723",
+        "45112500",
+        "45233250",
+        "45262300",
+        "77310000"
+      ],
+      "cpvMain": "45112700",
+      "valueEur": 779585.6,
+      "deadline": null,
+      "nuts": [
+        "DE123",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/902001-2026",
+      "matchedCpv": [
+        "45112710",
+        "77310000",
+        "45112700",
+        "45112723"
+      ],
+      "score": 80
+    },
+    "899924-2026": {
+      "id": "899924-2026",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Grünflächenpflege für diverse Förderschulen ab dem 01.01.2027",
+      "buyer": "LVR-Dezernat Gebäude- und Liegenschaftsmanagement, Umwelt, Energie, Bauen für Menschen GmbH",
+      "buyerCity": "Köln",
+      "country": "DEU",
+      "cpv": [
+        "77310000"
+      ],
+      "cpvMain": "77310000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/899924-2026",
+      "matchedCpv": [
+        "77310000"
+      ],
+      "score": 68
+    },
+    "903017-2026": {
+      "id": "903017-2026",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – NGH-G-H06 Dachabdichtungsarbeiten einschl. Dachbegrünung",
+      "buyer": "Stadt Würzburg Fachbereich Schule",
+      "buyerCity": "Würzburg",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45210000",
+        "45214200",
+        "45214220",
+        "45261410",
+        "45112713"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": 1262165,
+      "deadline": null,
+      "nuts": [
+        "DE263",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/903017-2026",
+      "matchedCpv": [
+        "45112713"
+      ],
+      "score": 60
+    },
+    "901024-2026": {
+      "id": "901024-2026",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau GESAMTKLINIKUM Heidekreis in Bad Fallingbostel",
+      "buyer": "Heidekreis-Klinikum gGmbH",
+      "buyerCity": "Walsrode",
+      "country": "DEU",
+      "cpv": [
+        "45215100",
+        "45261410",
+        "45261300",
+        "45261320",
+        "45112713"
+      ],
+      "cpvMain": "45215100",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE938",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/901024-2026",
+      "matchedCpv": [
+        "45112713"
+      ],
+      "score": 48
+    },
+    "902968-2026": {
+      "id": "902968-2026",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau GESAMTKLINIKUM Heidekreis in Bad Fallingbostel",
+      "buyer": "Heidekreis-Klinikum gGmbH",
+      "buyerCity": "Walsrode",
+      "country": "DEU",
+      "cpv": [
+        "45215100",
+        "45261410",
+        "45261300",
+        "45261320",
+        "45112713"
+      ],
+      "cpvMain": "45215100",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE938",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/902968-2026",
+      "matchedCpv": [
+        "45112713"
+      ],
+      "score": 48
     }
   },
-  "lastRun": "2026-12-23T11:46:02.070Z"
+  "lastRun": "2026-12-24T11:51:29.548Z"
 }
