@@ -1,5 +1,423 @@
 [
   {
+    "id": "895302-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Grundstückspflege – Rasenmahd Samtgemeinde Mittelweser 2027/2028",
+    "buyer": "Samtgemeinde Mittelweser c/o Landkreis Nienburg/Weser - Zentrale Vergabestelle",
+    "buyerCity": "Nienburg/Weser",
+    "country": "DEU",
+    "cpv": [
+      "77314000"
+    ],
+    "cpvMain": "77314000",
+    "valueEur": 370000,
+    "deadline": "2027-01-21T09:00:00.000Z",
+    "nuts": [
+      "DE927",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/895302-2026",
+    "matchedCpv": [
+      "77314000"
+    ],
+    "score": 95,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "896818-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Baustelleneinrichtung – Busbeschleunigung Metrobuslinie 3, Haltestellen Rothenburgsort Hst. Zollvereinsstraße, Hamburg",
+    "buyer": "Landesbetrieb Straßen, Brücken und Gewässer",
+    "buyerCity": "Hamburg",
+    "country": "DEU",
+    "cpv": [
+      "45113000",
+      "03120000",
+      "03452000",
+      "34928471",
+      "44113120",
+      "44113130",
+      "44113600",
+      "44163110",
+      "44423400",
+      "44912400",
+      "45112000",
+      "45112730",
+      "45232452",
+      "45232453",
+      "45233221",
+      "45233222",
+      "45233290",
+      "45262300",
+      "63712700",
+      "77211500",
+      "77341000",
+      "90523100"
+    ],
+    "cpvMain": "45113000",
+    "valueEur": 2600000,
+    "deadline": "2027-01-19T09:00:00.000Z",
+    "nuts": [
+      "DE600",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/896818-2026",
+    "matchedCpv": [
+      "77211500",
+      "45112730",
+      "77341000"
+    ],
+    "score": 95,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "894788-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Landschaftsgärtnerische Arbeiten – TGZ_BDC_Los 505.01_Winkelstützen Ost",
+    "buyer": "TGZ Halle Technologie- und Gründerzentrum Halle GmbH",
+    "buyerCity": "Halle (Saale)",
+    "country": "DEU",
+    "cpv": [
+      "45112700",
+      "45262620",
+      "45112710",
+      "45112000",
+      "45262300"
+    ],
+    "cpvMain": "45112700",
+    "valueEur": null,
+    "deadline": "2027-01-13T13:00:00.000Z",
+    "nuts": [
+      "DEE02",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/894788-2026",
+    "matchedCpv": [
+      "45112710",
+      "45112700"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "896130-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Dienstleistungen im Gartenbau – Straßenbegleitgrünmahd 2027, Bezirk 1",
+    "buyer": "Umweltbetrieb Bremen",
+    "buyerCity": "Bremen",
+    "country": "DEU",
+    "cpv": [
+      "77300000"
+    ],
+    "cpvMain": "77300000",
+    "valueEur": null,
+    "deadline": "2027-01-21T09:00:00.000Z",
+    "nuts": [
+      "DE501",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/896130-2026",
+    "matchedCpv": [
+      "77300000"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "896486-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Dienstleistungen im Gartenbau – Straßenbegleitgrünmahd 2027, Bezirk 5",
+    "buyer": "Umweltbetrieb Bremen",
+    "buyerCity": "Bremen",
+    "country": "DEU",
+    "cpv": [
+      "77300000"
+    ],
+    "cpvMain": "77300000",
+    "valueEur": null,
+    "deadline": "2027-01-21T10:00:00.000Z",
+    "nuts": [
+      "DE501",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/896486-2026",
+    "matchedCpv": [
+      "77300000"
+    ],
+    "score": 83,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "897291-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Landschaftsgärtnerische Arbeiten – Ersatzneubau Hallenbad Heißen",
+    "buyer": "Stadt Mülheim an der Ruhr",
+    "buyerCity": "Mülheim an der Ruhr",
+    "country": "DEU",
+    "cpv": [
+      "45112700",
+      "45112720",
+      "45233253",
+      "77310000",
+      "45232450",
+      "34928200"
+    ],
+    "cpvMain": "45112700",
+    "valueEur": 1447882.13,
+    "deadline": null,
+    "nuts": [
+      "DEA16",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/897291-2026",
+    "matchedCpv": [
+      "77310000",
+      "45112700",
+      "45112720"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "897930-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Bundes- und Landesstraßen im Landkreis Schmalkalden-Meiningen; Grasmahd - Jahresvertrag 2027/2028",
+    "buyer": "Thüringer Landesamt für Bau und Verkehr, Referat 45 - Region Südwest",
+    "buyerCity": "Zella-Mehlis",
+    "country": "DEU",
+    "cpv": [
+      "77310000"
+    ],
+    "cpvMain": "77310000",
+    "valueEur": 491303.69,
+    "deadline": null,
+    "nuts": [
+      "DEG0Q",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/897930-2026",
+    "matchedCpv": [
+      "77310000"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "898439-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Baustelleneinrichtung – Grundinstandsetzung der Straße inkl. Nebenflächen und Umbau der Haltestellen",
+    "buyer": "Landesbetrieb Straßen, Brücken und Gewässer",
+    "buyerCity": "Hamburg",
+    "country": "DEU",
+    "cpv": [
+      "45113000",
+      "03120000",
+      "03452000",
+      "34928471",
+      "44113120",
+      "44113130",
+      "44113600",
+      "44163110",
+      "44423400",
+      "44912400",
+      "45112000",
+      "45112730",
+      "45232453",
+      "45233221",
+      "45233222",
+      "45233290",
+      "45262300",
+      "63712700",
+      "77211500",
+      "77341000",
+      "90523100"
+    ],
+    "cpvMain": "45113000",
+    "valueEur": 2339965.56,
+    "deadline": null,
+    "nuts": [
+      "DE600",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/898439-2026",
+    "matchedCpv": [
+      "77211500",
+      "45112730",
+      "77341000"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "899354-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Bundes- und Landesstraßen im Landkreis Hildburghausen und Sonneberg; Grasmahd - Jahresvertrag 2027/2028",
+    "buyer": "Thüringer Landesamt für Bau und Verkehr, Referat 45 - Region Südwest",
+    "buyerCity": "Zella-Mehlis",
+    "country": "DEU",
+    "cpv": [
+      "77310000"
+    ],
+    "cpvMain": "77310000",
+    "valueEur": 650252.92,
+    "deadline": null,
+    "nuts": [
+      "DEG0V",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/899354-2026",
+    "matchedCpv": [
+      "77310000"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "894818-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Grün- und Außenanlagenpflege Polizeipräsidium und Liegenschaften der Polizei Frankfurt (2 Lose)",
+    "buyer": "Land Hessen, vertreten durch das Hessische Competence Center -Beschaffungen-",
+    "buyerCity": "Wiesbaden",
+    "country": "DEU",
+    "cpv": [
+      "77310000"
+    ],
+    "cpvMain": "77310000",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DE712",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/894818-2026",
+    "matchedCpv": [
+      "77310000"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "895680-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Landschaftsgärtnerische Bauleistungen für Grünanlagen – Neubau Kita Kuhweid und MGH Weinheim, Landschaftsbauarbeiten",
+    "buyer": "Stadt Weinheim",
+    "buyerCity": "Weinheim",
+    "country": "DEU",
+    "cpv": [
+      "45112710"
+    ],
+    "cpvMain": "45112710",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DE128",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/895680-2026",
+    "matchedCpv": [
+      "45112710"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "896342-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Dienstleistungen im Gartenbau – Unterhaltungspflege Parkteil VI",
+    "buyer": "Grün Berlin GmbH",
+    "buyerCity": "Berlin",
+    "country": "DEU",
+    "cpv": [
+      "77300000"
+    ],
+    "cpvMain": "77300000",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DE300",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/896342-2026",
+    "matchedCpv": [
+      "77300000"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "898457-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Dienstleistungen im Gartenbau – Garten- und Baumpflegearbeiten für das Landesfunkhaus Niedersachsen",
+    "buyer": "Norddeutscher Rundfunk",
+    "buyerCity": "Hamburg",
+    "country": "DEU",
+    "cpv": [
+      "77300000",
+      "77340000"
+    ],
+    "cpvMain": "77300000",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DE929",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/898457-2026",
+    "matchedCpv": [
+      "77300000",
+      "77340000"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "896907-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Landschaftsgärtnerische Bauleistungen für Friedhöfe – Kriegsgräberstätte Zentendorf, LOS 1 - Landschaftsbau und Denkmalanlage",
+    "buyer": "Gemeinde Neißeaue",
+    "buyerCity": "Neißeaue",
+    "country": "DEU",
+    "cpv": [
+      "45112714"
+    ],
+    "cpvMain": "45112714",
+    "valueEur": null,
+    "deadline": "2027-01-21T09:00:00.000Z",
+    "nuts": [
+      "DED2D",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/896907-2026",
+    "matchedCpv": [
+      "45112714"
+    ],
+    "score": 63,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
+    "id": "897891-2026",
+    "publishedAt": "2026-12-22T23:00:00.000Z",
+    "title": "Deutschland – Anpflanzungs- und Pflegearbeiten an Grünflächen – Pflege Außenanlagen für diverse Liegenschaften in Schleswig-Holstein",
+    "buyer": "Land Schleswig-Holstein vertreten durch die Gebäudemanagement Schleswig-Holstein AöR",
+    "buyerCity": "Kiel",
+    "country": "DEU",
+    "cpv": [
+      "77310000"
+    ],
+    "cpvMain": "77310000",
+    "valueEur": 1,
+    "deadline": null,
+    "nuts": [
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/897891-2026",
+    "matchedCpv": [
+      "77310000"
+    ],
+    "score": 60,
+    "firstSeenAt": "2026-12-23T11:46:02.070Z"
+  },
+  {
     "id": "890094-2026",
     "publishedAt": "2026-12-21T23:00:00.000Z",
     "title": "Deutschland – Landschaftsgärtnerische Arbeiten – A501.01 Freianlagen",
@@ -1393,7 +1811,7 @@
     "matchedCpv": [
       "45112713"
     ],
-    "score": 75,
+    "score": 60,
     "firstSeenAt": "2026-12-16T00:39:06.747Z"
   },
   {
@@ -3597,7 +4015,7 @@
       "77340000",
       "77314000"
     ],
-    "score": 95,
+    "score": 80,
     "firstSeenAt": "2026-12-07T15:58:59.903Z"
   },
   {
@@ -4671,7 +5089,7 @@
     "matchedCpv": [
       "77300000"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-12-03T04:08:18.254Z"
   },
   {
@@ -4809,7 +5227,7 @@
       "45112700",
       "45112711"
     ],
-    "score": 95,
+    "score": 80,
     "firstSeenAt": "2026-12-01T22:59:56.555Z"
   },
   {
@@ -5241,7 +5659,7 @@
     "matchedCpv": [
       "77314000"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-11-26T14:12:57.962Z"
   },
   {
