@@ -19980,7 +19980,19 @@
     "899781-2026": "2026-12-24T11:51:29.548Z",
     "900521-2026": "2026-12-24T11:51:29.548Z",
     "902490-2026": "2026-12-24T11:51:29.548Z",
-    "899704-2026": "2026-12-24T11:51:29.548Z"
+    "899704-2026": "2026-12-24T11:51:29.548Z",
+    "904247-2026": "2026-12-28T13:36:06.016Z",
+    "903998-2026": "2026-12-28T13:36:06.016Z",
+    "904291-2026": "2026-12-28T13:36:06.016Z",
+    "904394-2026": "2026-12-28T13:36:06.016Z",
+    "904606-2026": "2026-12-28T13:36:06.016Z",
+    "903477-2026": "2026-12-28T13:36:06.016Z",
+    "904226-2026": "2026-12-28T13:36:06.016Z",
+    "903753-2026": "2026-12-28T13:36:06.016Z",
+    "903907-2026": "2026-12-28T13:36:06.016Z",
+    "904164-2026": "2026-12-28T13:36:06.016Z",
+    "904594-2026": "2026-12-28T13:36:06.016Z",
+    "904369-2026": "2026-12-28T13:36:06.016Z"
   },
   "notices": {
     "521697-2026": {
@@ -496810,7 +496822,7 @@
         "45314000",
         "45312100"
       ],
-      "score": 83
+      "score": 68
     },
     "830293-2026": {
       "id": "830293-2026",
@@ -498472,7 +498484,7 @@
         "45312200",
         "45312000"
       ],
-      "score": 83
+      "score": 68
     },
     "832248-2026": {
       "id": "832248-2026",
@@ -499028,7 +499040,7 @@
       "matchedCpv": [
         "45331100"
       ],
-      "score": 63
+      "score": 48
     },
     "834568-2026": {
       "id": "834568-2026",
@@ -499851,7 +499863,7 @@
       "matchedCpv": [
         "45331000"
       ],
-      "score": 83
+      "score": 68
     },
     "841454-2026": {
       "id": "841454-2026",
@@ -501372,7 +501384,7 @@
       "matchedCpv": [
         "45313100"
       ],
-      "score": 63
+      "score": 48
     },
     "839986-2026": {
       "id": "839986-2026",
@@ -503243,7 +503255,7 @@
         "45330000",
         "45331200"
       ],
-      "score": 83
+      "score": 68
     },
     "843824-2026": {
       "id": "843824-2026",
@@ -505818,7 +505830,7 @@
       "matchedCpv": [
         "45316210"
       ],
-      "score": 63
+      "score": 48
     },
     "846886-2026": {
       "id": "846886-2026",
@@ -506142,7 +506154,7 @@
       "matchedCpv": [
         "45311200"
       ],
-      "score": 83
+      "score": 68
     },
     "852824-2026": {
       "id": "852824-2026",
@@ -506858,7 +506870,7 @@
       "matchedCpv": [
         "45312100"
       ],
-      "score": 63
+      "score": 48
     },
     "853579-2026": {
       "id": "853579-2026",
@@ -511060,7 +511072,7 @@
         "45315100",
         "45315700"
       ],
-      "score": 83
+      "score": 68
     },
     "861702-2026": {
       "id": "861702-2026",
@@ -521012,7 +521024,7 @@
       "matchedCpv": [
         "45315000"
       ],
-      "score": 80
+      "score": 75
     },
     "881126-2026": {
       "id": "881126-2026",
@@ -529722,7 +529734,307 @@
         "45313100"
       ],
       "score": 40
+    },
+    "904247-2026": {
+      "id": "904247-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Heizungs-, Lüftungs- und Klimaanlagen – Feuchte-reduziertes Microenvironment (PR1327302)",
+      "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V., IKTS",
+      "buyerCity": "Dresden",
+      "country": "DEU",
+      "cpv": [
+        "42512300",
+        "44211110",
+        "45331000"
+      ],
+      "cpvMain": "42512300",
+      "valueEur": 2035750,
+      "deadline": "2027-02-09T13:00:00.000Z",
+      "nuts": [
+        "DED43",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/904247-2026",
+      "matchedCpv": [
+        "45331000"
+      ],
+      "score": 95
+    },
+    "903998-2026": {
+      "id": "903998-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Elektrotechnikinstallation – LAB Gebäudeautomation",
+      "buyer": "Klinikum Dortmund gGmbH",
+      "buyerCity": "Dortmund",
+      "country": "DEU",
+      "cpv": [
+        "45315100",
+        "48921000",
+        "45315700",
+        "45317000"
+      ],
+      "cpvMain": "45315100",
+      "valueEur": null,
+      "deadline": "2027-02-08T11:15:00.000Z",
+      "nuts": [
+        "DEA52",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/903998-2026",
+      "matchedCpv": [
+        "45317000",
+        "45315100",
+        "45315700"
+      ],
+      "score": 83
+    },
+    "904291-2026": {
+      "id": "904291-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Installation von Elektroanlagen – SVB Elektroarbeiten PV-Anlage + Energiespeicher",
+      "buyer": "Schwimmverein Bamberg e.V.",
+      "buyerCity": "Bamberg",
+      "country": "DEU",
+      "cpv": [
+        "45311000"
+      ],
+      "cpvMain": "45311000",
+      "valueEur": null,
+      "deadline": "2027-02-03T09:00:00.000Z",
+      "nuts": [
+        "DE241",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/904291-2026",
+      "matchedCpv": [
+        "45311000"
+      ],
+      "score": 83
+    },
+    "904394-2026": {
+      "id": "904394-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Kraftwerke – Errichtung einer Photovoltaikanlage auf der Deponie Niemark für die Entsorgungsbetriebe Lübeck",
+      "buyer": "EBL - Entsorgungsbetriebe Lübeck",
+      "buyerCity": "Lübeck",
+      "country": "DEU",
+      "cpv": [
+        "45251100",
+        "09331200",
+        "09332000",
+        "45311000",
+        "45315300"
+      ],
+      "cpvMain": "45251100",
+      "valueEur": null,
+      "deadline": "2027-02-18T11:00:00.000Z",
+      "nuts": [
+        "DEF03",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/904394-2026",
+      "matchedCpv": [
+        "45311000",
+        "45315300"
+      ],
+      "score": 83
+    },
+    "904606-2026": {
+      "id": "904606-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Flussregulierungs- und Hochwasserschutzarbeiten – PaRe.3010 BA 6 Tiefbauarbeiten Schöpfwerk Oberalteich",
+      "buyer": "WIGES Wasserbauliche Infrastrukturgesellschaft mbH",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45246000",
+        "45112000",
+        "44212410",
+        "45262212",
+        "45262426",
+        "45330000",
+        "45262310",
+        "45112700"
+      ],
+      "cpvMain": "45246000",
+      "valueEur": null,
+      "deadline": "2027-02-16T09:00:00.000Z",
+      "nuts": [
+        "DE22B",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/904606-2026",
+      "matchedCpv": [
+        "45330000"
+      ],
+      "score": 83
+    },
+    "903477-2026": {
+      "id": "903477-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Sonstige Elektroinstallationsarbeiten – Beschaffung von Ladeinfrastruktur für Elektrobusse Ausbaustufe 2",
+      "buyer": "Dresdner Verkehrsbetriebe AG",
+      "buyerCity": "Dresden",
+      "country": "DEU",
+      "cpv": [
+        "45317000"
+      ],
+      "cpvMain": "45317000",
+      "valueEur": 12481243.85,
+      "deadline": null,
+      "nuts": [
+        "DED21",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/903477-2026",
+      "matchedCpv": [
+        "45317000"
+      ],
+      "score": 80
+    },
+    "904226-2026": {
+      "id": "904226-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Installation von Elektroanlagen – RBZ - Aufstockung Mikrotechnologie | Elektroinstallation",
+      "buyer": "F0E",
+      "buyerCity": "Itzehoe",
+      "country": "DEU",
+      "cpv": [
+        "45311000"
+      ],
+      "cpvMain": "45311000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DEF0E",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/904226-2026",
+      "matchedCpv": [
+        "45311000"
+      ],
+      "score": 68
+    },
+    "903753-2026": {
+      "id": "903753-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Sanitärarbeiten - UMM Uniklinik Mannheim - Aufstockung Haus 25 (Apotheke) - Erweiterung für 3 Institutslabore",
+      "buyer": "Universitätsklinikum Heidelberg - UK Mannheim GmbH",
+      "buyerCity": "Mannheim",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45232460",
+        "45332400"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": null,
+      "deadline": "2027-01-29T09:00:00.000Z",
+      "nuts": [
+        "DE122",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/903753-2026",
+      "matchedCpv": [
+        "45332400"
+      ],
+      "score": 63
+    },
+    "903907-2026": {
+      "id": "903907-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Installation von Aufzügen – Baugewerbe Innung Dortmund und Lünen_Ersatzneubau \"Ausbildungszentrum Bau\" in Dortmund Körne_VE460 Aufzugsanlage",
+      "buyer": "Baugewerbe-Innung Dortmund und Lünen",
+      "buyerCity": "Dortmund",
+      "country": "DEU",
+      "cpv": [
+        "45313100",
+        "42416100",
+        "42414000"
+      ],
+      "cpvMain": "45313100",
+      "valueEur": null,
+      "deadline": "2027-02-01T10:00:00.000Z",
+      "nuts": [
+        "DEA52",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/903907-2026",
+      "matchedCpv": [
+        "45313100"
+      ],
+      "score": 63
+    },
+    "904164-2026": {
+      "id": "904164-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Installation von kältetechnischen Anlagen – LAB Kälteanlagen",
+      "buyer": "Klinikum Dortmund gGmbH",
+      "buyerCity": "Dortmund",
+      "country": "DEU",
+      "cpv": [
+        "45331231"
+      ],
+      "cpvMain": "45331231",
+      "valueEur": null,
+      "deadline": "2027-02-08T10:45:00.000Z",
+      "nuts": [
+        "DEA52",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/904164-2026",
+      "matchedCpv": [
+        "45331231"
+      ],
+      "score": 63
+    },
+    "904594-2026": {
+      "id": "904594-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Installation von Lüftungsanlagen – LAB Raumlufttechnische Anlagen",
+      "buyer": "Klinikum Dortmund gGmbH",
+      "buyerCity": "Dortmund",
+      "country": "DEU",
+      "cpv": [
+        "45331210"
+      ],
+      "cpvMain": "45331210",
+      "valueEur": null,
+      "deadline": "2027-02-08T10:30:00.000Z",
+      "nuts": [
+        "DEA52",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/904594-2026",
+      "matchedCpv": [
+        "45331210"
+      ],
+      "score": 63
+    },
+    "904369-2026": {
+      "id": "904369-2026",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "title": "Deutschland – Einbruchmeldeanlagen – SV-SWE-260310-004, Planung, Lieferung, Installation, Inbetriebnahme sowie Wartung und Support von drahtlosen Zaun-Detektionssystemen",
+      "buyer": "Stadtwerke München GmbH",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "31625300",
+        "45312200"
+      ],
+      "cpvMain": "31625300",
+      "valueEur": 0,
+      "deadline": null,
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/904369-2026",
+      "matchedCpv": [
+        "45312200"
+      ],
+      "score": 40
     }
   },
-  "lastRun": "2026-12-25T11:45:03.515Z"
+  "lastRun": "2026-12-28T13:36:06.016Z"
 }
