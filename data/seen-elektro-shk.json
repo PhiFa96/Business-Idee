@@ -19992,7 +19992,21 @@
     "903907-2026": "2026-12-28T13:36:06.016Z",
     "904164-2026": "2026-12-28T13:36:06.016Z",
     "904594-2026": "2026-12-28T13:36:06.016Z",
-    "904369-2026": "2026-12-28T13:36:06.016Z"
+    "904369-2026": "2026-12-28T13:36:06.016Z",
+    "905047-2026": "2026-12-29T12:57:39.731Z",
+    "905262-2026": "2026-12-29T12:57:39.731Z",
+    "905510-2026": "2026-12-29T12:57:39.731Z",
+    "905671-2026": "2026-12-29T12:57:39.731Z",
+    "906208-2026": "2026-12-29T12:57:39.731Z",
+    "906420-2026": "2026-12-29T12:57:39.731Z",
+    "905749-2026": "2026-12-29T12:57:39.731Z",
+    "905313-2026": "2026-12-29T12:57:39.731Z",
+    "905317-2026": "2026-12-29T12:57:39.731Z",
+    "906362-2026": "2026-12-29T12:57:39.731Z",
+    "906916-2026": "2026-12-29T12:57:39.731Z",
+    "905179-2026": "2026-12-29T12:57:39.731Z",
+    "906586-2026": "2026-12-29T12:57:39.731Z",
+    "907215-2026": "2026-12-29T12:57:39.731Z"
   },
   "notices": {
     "521697-2026": {
@@ -496647,7 +496661,7 @@
         "45330000",
         "45331100"
       ],
-      "score": 83
+      "score": 68
     },
     "829284-2026": {
       "id": "829284-2026",
@@ -496778,7 +496792,7 @@
         "45311200",
         "45317000"
       ],
-      "score": 83
+      "score": 68
     },
     "829863-2026": {
       "id": "829863-2026",
@@ -497569,7 +497583,7 @@
       "matchedCpv": [
         "45315300"
       ],
-      "score": 63
+      "score": 48
     },
     "830577-2026": {
       "id": "830577-2026",
@@ -497592,7 +497606,7 @@
       "matchedCpv": [
         "45313100"
       ],
-      "score": 63
+      "score": 48
     },
     "831040-2026": {
       "id": "831040-2026",
@@ -498134,7 +498148,7 @@
         "45311200",
         "45311000"
       ],
-      "score": 95
+      "score": 80
     },
     "833181-2026": {
       "id": "833181-2026",
@@ -500021,7 +500035,7 @@
       "matchedCpv": [
         "45330000"
       ],
-      "score": 83
+      "score": 68
     },
     "842689-2026": {
       "id": "842689-2026",
@@ -501360,7 +501374,7 @@
       "matchedCpv": [
         "45315100"
       ],
-      "score": 63
+      "score": 48
     },
     "839784-2026": {
       "id": "839784-2026",
@@ -501407,7 +501421,7 @@
       "matchedCpv": [
         "45331210"
       ],
-      "score": 63
+      "score": 48
     },
     "840994-2026": {
       "id": "840994-2026",
@@ -504633,7 +504647,7 @@
       "matchedCpv": [
         "45312100"
       ],
-      "score": 55
+      "score": 40
     },
     "846133-2026": {
       "id": "846133-2026",
@@ -505140,7 +505154,7 @@
       "matchedCpv": [
         "45331000"
       ],
-      "score": 83
+      "score": 68
     },
     "849711-2026": {
       "id": "849711-2026",
@@ -505663,7 +505677,7 @@
       "matchedCpv": [
         "45313100"
       ],
-      "score": 63
+      "score": 48
     },
     "847544-2026": {
       "id": "847544-2026",
@@ -507427,7 +507441,7 @@
       "matchedCpv": [
         "45311200"
       ],
-      "score": 95
+      "score": 80
     },
     "853997-2026": {
       "id": "853997-2026",
@@ -507475,7 +507489,7 @@
         "45311000",
         "45317300"
       ],
-      "score": 83
+      "score": 68
     },
     "854274-2026": {
       "id": "854274-2026",
@@ -509549,7 +509563,7 @@
         "45312200",
         "45312000"
       ],
-      "score": 83
+      "score": 68
     },
     "858841-2026": {
       "id": "858841-2026",
@@ -521773,7 +521787,7 @@
       "matchedCpv": [
         "45331000"
       ],
-      "score": 83
+      "score": 68
     },
     "880582-2026": {
       "id": "880582-2026",
@@ -530034,7 +530048,353 @@
         "45312200"
       ],
       "score": 40
+    },
+    "905047-2026": {
+      "id": "905047-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Schulgebäude – Neubau einer Stadtteilschule und Erweiterung eines Gymnasiums am Standort Turnierstieg 18 / 24 in Hamburg – Planungs- und Bauleistungen gem. VOB (Ausführung technische Ausrüstung)",
+      "buyer": "SBH | Schulbau Hamburg",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "45214200",
+        "45220000",
+        "45316000",
+        "45317000",
+        "45343000"
+      ],
+      "cpvMain": "45214200",
+      "valueEur": 11500000,
+      "deadline": null,
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905047-2026",
+      "matchedCpv": [
+        "45316000",
+        "45317000"
+      ],
+      "score": 80
+    },
+    "905262-2026": {
+      "id": "905262-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Elektrotechnikinstallation – Neubau Grundschule Grebben/Elektro- und Nachrichtentechnik",
+      "buyer": "Stadt Heinsberg",
+      "buyerCity": "Heinsberg",
+      "country": "DEU",
+      "cpv": [
+        "45315100",
+        "45310000",
+        "45312100"
+      ],
+      "cpvMain": "45315100",
+      "valueEur": 801388.61,
+      "deadline": null,
+      "nuts": [
+        "DEA29",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905262-2026",
+      "matchedCpv": [
+        "45310000",
+        "45315100",
+        "45312100"
+      ],
+      "score": 80
+    },
+    "905510-2026": {
+      "id": "905510-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Elektroinstallationsarbeiten – HEAE MBW -H2- Elektroinstallationsarbeiten",
+      "buyer": "Land Hessen, vertreten durch den Landesbetrieb Bau und Immobilien Hessen, Zentrale Vergabe",
+      "buyerCity": "Bad Nauheim",
+      "country": "DEU",
+      "cpv": [
+        "45311200"
+      ],
+      "cpvMain": "45311200",
+      "valueEur": 456594.9,
+      "deadline": null,
+      "nuts": [
+        "DE721",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905510-2026",
+      "matchedCpv": [
+        "45311200"
+      ],
+      "score": 80
+    },
+    "905671-2026": {
+      "id": "905671-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Neubau Bauhof Benk BA 3, Elektroinstallation",
+      "buyer": "Landkreis Rottal-Inn",
+      "buyerCity": "Pfarrkirchen",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45311200"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": 781123.33,
+      "deadline": null,
+      "nuts": [
+        "DE22A",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905671-2026",
+      "matchedCpv": [
+        "45311200"
+      ],
+      "score": 80
+    },
+    "906208-2026": {
+      "id": "906208-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Grundschule Obernkirchen - Heizungs- und Sanitärarbeiten",
+      "buyer": "Landkreis Schaumburg - Vergabestelle",
+      "buyerCity": "Stadthagen",
+      "country": "DEU",
+      "cpv": [
+        "45331000",
+        "45232460",
+        "45315000",
+        "45332400"
+      ],
+      "cpvMain": "45331000",
+      "valueEur": 893341.67,
+      "deadline": null,
+      "nuts": [
+        "DE928",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/906208-2026",
+      "matchedCpv": [
+        "45331000",
+        "45315000",
+        "45332400"
+      ],
+      "score": 80
+    },
+    "906420-2026": {
+      "id": "906420-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Installation von Elektroanlagen – CFvWG - 4.-5- BA - Elektroinstallation",
+      "buyer": "Stadt Ratingen, Der Bürgermeister, Rechtsamt, Zentrale Vergabestelle",
+      "buyerCity": "Ratingen",
+      "country": "DEU",
+      "cpv": [
+        "45311000",
+        "45311200"
+      ],
+      "cpvMain": "45311000",
+      "valueEur": 1811897.08,
+      "deadline": null,
+      "nuts": [
+        "DEA1C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/906420-2026",
+      "matchedCpv": [
+        "45311000",
+        "45311200"
+      ],
+      "score": 80
+    },
+    "905749-2026": {
+      "id": "905749-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Blitzschutzarbeiten – rekoSUN - Bauphase 2 - F10 - Blitzschutz",
+      "buyer": "Stadt Nürnberg - Stadtentwässerung und Umweltanalytik Nürnberg",
+      "buyerCity": "Nürnberg",
+      "country": "DEU",
+      "cpv": [
+        "45312310"
+      ],
+      "cpvMain": "45312310",
+      "valueEur": null,
+      "deadline": "2027-02-02T08:10:00.000Z",
+      "nuts": [
+        "DE254",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905749-2026",
+      "matchedCpv": [
+        "45312310"
+      ],
+      "score": 63
+    },
+    "905313-2026": {
+      "id": "905313-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Blitzschutzarbeiten – Neubau Kita Dohuser Weg - Blitzschutz",
+      "buyer": "Stadt Wittmund",
+      "buyerCity": "Wittmund",
+      "country": "DEU",
+      "cpv": [
+        "45312310",
+        "45311000"
+      ],
+      "cpvMain": "45312310",
+      "valueEur": 16030,
+      "deadline": null,
+      "nuts": [
+        "DE94H",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905313-2026",
+      "matchedCpv": [
+        "45311000",
+        "45312310"
+      ],
+      "score": 60
+    },
+    "905317-2026": {
+      "id": "905317-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Installation von Verkehrsampeln – Lieferung und Montage von Lichtsignalanlagen mit Provisorien",
+      "buyer": "Landeshauptstadt München, Baureferat",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45316212",
+        "45316200"
+      ],
+      "cpvMain": "45316212",
+      "valueEur": 342848,
+      "deadline": null,
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905317-2026",
+      "matchedCpv": [
+        "45316212",
+        "45316200"
+      ],
+      "score": 60
+    },
+    "906362-2026": {
+      "id": "906362-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Installation von Verkehrsampeln – Lieferung und Montage von Lichtsignalanlagen mit Provisorien",
+      "buyer": "Landeshauptstadt München, Baureferat",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45316212",
+        "45316200"
+      ],
+      "cpvMain": "45316212",
+      "valueEur": 312245,
+      "deadline": null,
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/906362-2026",
+      "matchedCpv": [
+        "45316212",
+        "45316200"
+      ],
+      "score": 60
+    },
+    "906916-2026": {
+      "id": "906916-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Installation von Lüftungsanlagen – CFvWG - 4.-5. BA - Lüftung",
+      "buyer": "Stadt Ratingen, Der Bürgermeister, Rechtsamt, Zentrale Vergabestelle",
+      "buyerCity": "Ratingen",
+      "country": "DEU",
+      "cpv": [
+        "45331210"
+      ],
+      "cpvMain": "45331210",
+      "valueEur": 1034144.39,
+      "deadline": null,
+      "nuts": [
+        "DEA1C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/906916-2026",
+      "matchedCpv": [
+        "45331210"
+      ],
+      "score": 60
+    },
+    "905179-2026": {
+      "id": "905179-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Stromversorgungsanlagen – MPI für Biochemie, EVA Erhöhung Versorgungssicherheit mit elektrischer Energie: Starkstrom",
+      "buyer": "Max-Planck-Gesellschaft Abt.III",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45315300"
+      ],
+      "cpvMain": "45315300",
+      "valueEur": 1,
+      "deadline": null,
+      "nuts": [
+        "DE21H",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905179-2026",
+      "matchedCpv": [
+        "45315300"
+      ],
+      "score": 40
+    },
+    "906586-2026": {
+      "id": "906586-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Hochspannungsarbeiten – SV-JWA-260218-004 - TW - 110 kV Kabelbau - Projekt UW GIS - UW GRA - UW BOG_Reha Teil 2",
+      "buyer": "SWM Infrastruktur GmbH & Co. KG",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45315400"
+      ],
+      "cpvMain": "45315400",
+      "valueEur": 0,
+      "deadline": null,
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/906586-2026",
+      "matchedCpv": [
+        "45315400"
+      ],
+      "score": 40
+    },
+    "907215-2026": {
+      "id": "907215-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Installation von Aufzügen – Neubau Kita Dohuser Weg - Förderanlagen",
+      "buyer": "Stadt Wittmund",
+      "buyerCity": "Wittmund",
+      "country": "DEU",
+      "cpv": [
+        "45313100",
+        "50750000"
+      ],
+      "cpvMain": "45313100",
+      "valueEur": 41700,
+      "deadline": null,
+      "nuts": [
+        "DE94H",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/907215-2026",
+      "matchedCpv": [
+        "45313100"
+      ],
+      "score": 40
     }
   },
-  "lastRun": "2026-12-28T13:36:06.016Z"
+  "lastRun": "2026-12-29T12:57:39.731Z"
 }

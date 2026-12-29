@@ -2822,7 +2822,9 @@
     "899924-2026": "2026-12-24T11:51:29.548Z",
     "903017-2026": "2026-12-24T11:51:29.548Z",
     "901024-2026": "2026-12-24T11:51:29.548Z",
-    "902968-2026": "2026-12-24T11:51:29.548Z"
+    "902968-2026": "2026-12-24T11:51:29.548Z",
+    "906002-2026": "2026-12-29T12:57:39.731Z",
+    "906645-2026": "2026-12-29T12:57:39.731Z"
   },
   "notices": {
     "519810-2026": {
@@ -73479,7 +73481,7 @@
       "matchedCpv": [
         "77211500"
       ],
-      "score": 95
+      "score": 80
     },
     "851222-2026": {
       "id": "851222-2026",
@@ -73502,7 +73504,7 @@
       "matchedCpv": [
         "77211500"
       ],
-      "score": 95
+      "score": 80
     },
     "851494-2026": {
       "id": "851494-2026",
@@ -73756,7 +73758,7 @@
       "matchedCpv": [
         "77211500"
       ],
-      "score": 75
+      "score": 60
     },
     "852913-2026": {
       "id": "852913-2026",
@@ -77543,7 +77545,61 @@
         "45112713"
       ],
       "score": 48
+    },
+    "906002-2026": {
+      "id": "906002-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Technische Unterstützung – Betreuung & Pflege Radioaktivitätsmesssysteme, Gelände- & Sensorpflege & Hausmeisterservice Kahler Asten, Nürburg-B. & Bad Lippspringe und Reinigung Greifswald des Deutschen Wetterdienstes (DWD)",
+      "buyer": "Deutscher Wetterdienst",
+      "buyerCity": "Offenbach am Main",
+      "country": "DEU",
+      "cpv": [
+        "71356300",
+        "77314000",
+        "90911200",
+        "90911300",
+        "98341140"
+      ],
+      "cpvMain": "71356300",
+      "valueEur": null,
+      "deadline": "2027-01-25T22:59:00.000Z",
+      "nuts": [
+        "DE713",
+        "DEA57",
+        "DEB12",
+        "DEA47",
+        "DE80N",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/906002-2026",
+      "matchedCpv": [
+        "77314000"
+      ],
+      "score": 83
+    },
+    "906645-2026": {
+      "id": "906645-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Dienstleistungen im Gartenbau – Grünpflege an öffentlichen Gebäuden der Südstadt",
+      "buyer": "Stadt Pforzheim - Zentrale Vergabestelle/Zentraleinkauf_gta",
+      "buyerCity": "Pforzheim",
+      "country": "DEU",
+      "cpv": [
+        "77300000"
+      ],
+      "cpvMain": "77300000",
+      "valueEur": null,
+      "deadline": "2027-02-02T09:00:00.000Z",
+      "nuts": [
+        "DE129",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/906645-2026",
+      "matchedCpv": [
+        "77300000"
+      ],
+      "score": 83
     }
   },
-  "lastRun": "2026-12-28T13:36:06.016Z"
+  "lastRun": "2026-12-29T12:57:39.731Z"
 }

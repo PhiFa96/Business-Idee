@@ -10377,7 +10377,17 @@
     "900825-2026": "2026-12-24T11:51:29.548Z",
     "902138-2026": "2026-12-24T11:51:29.548Z",
     "902143-2026": "2026-12-24T11:51:29.548Z",
-    "904401-2026": "2026-12-28T13:36:06.016Z"
+    "904401-2026": "2026-12-28T13:36:06.016Z",
+    "904942-2026": "2026-12-29T12:57:39.731Z",
+    "905891-2026": "2026-12-29T12:57:39.731Z",
+    "905475-2026": "2026-12-29T12:57:39.731Z",
+    "906456-2026": "2026-12-29T12:57:39.731Z",
+    "905300-2026": "2026-12-29T12:57:39.731Z",
+    "905426-2026": "2026-12-29T12:57:39.731Z",
+    "905047-2026": "2026-12-29T12:57:39.731Z",
+    "907213-2026": "2026-12-29T12:57:39.731Z",
+    "906292-2026": "2026-12-29T12:57:39.731Z",
+    "906730-2026": "2026-12-29T12:57:39.731Z"
   },
   "notices": {
     "519611-2026": {
@@ -269806,7 +269816,7 @@
       "matchedCpv": [
         "45421153"
       ],
-      "score": 63
+      "score": 48
     },
     "845514-2026": {
       "id": "845514-2026",
@@ -270771,7 +270781,7 @@
         "45421112",
         "45421130"
       ],
-      "score": 83
+      "score": 68
     },
     "852977-2026": {
       "id": "852977-2026",
@@ -271999,7 +272009,7 @@
       "matchedCpv": [
         "45421130"
       ],
-      "score": 63
+      "score": 48
     },
     "855221-2026": {
       "id": "855221-2026",
@@ -274658,7 +274668,7 @@
       "matchedCpv": [
         "45340000"
       ],
-      "score": 83
+      "score": 68
     },
     "869319-2026": {
       "id": "869319-2026",
@@ -279686,7 +279696,7 @@
         "45223210",
         "45421140"
       ],
-      "score": 83
+      "score": 68
     },
     "898341-2026": {
       "id": "898341-2026",
@@ -281389,7 +281399,251 @@
         "45421153"
       ],
       "score": 63
+    },
+    "904942-2026": {
+      "id": "904942-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Metallbauarbeiten – Gemeinde Bissendorf / Neubau Grundschule Wissingen - Metallbauarbeiten (VE 303)",
+      "buyer": "Landkreis Osnabrück - Abt. 13.3 Zentrale Vergabestelle - im Auftrag der Gemeinde Bissendorf",
+      "buyerCity": "Osnabrück",
+      "country": "DEU",
+      "cpv": [
+        "45262670",
+        "45421100",
+        "45443000"
+      ],
+      "cpvMain": "45262670",
+      "valueEur": 774452.4,
+      "deadline": null,
+      "nuts": [
+        "DE94E",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/904942-2026",
+      "matchedCpv": [
+        "45421100"
+      ],
+      "score": 80
+    },
+    "905891-2026": {
+      "id": "905891-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Metallbauarbeiten – Neubau Sporthalle Melle / Metallbauarbeiten",
+      "buyer": "Landkreis Osnabrück - Abt. 13.3 Zentrale Vergabestelle",
+      "buyerCity": "Osnabrück",
+      "country": "DEU",
+      "cpv": [
+        "45262670",
+        "45421100"
+      ],
+      "cpvMain": "45262670",
+      "valueEur": 441712,
+      "deadline": null,
+      "nuts": [
+        "DE94E",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905891-2026",
+      "matchedCpv": [
+        "45421100"
+      ],
+      "score": 80
+    },
+    "905475-2026": {
+      "id": "905475-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – KG-392 Gerüste",
+      "buyer": "Stadt Müllheim im Markgräflerland",
+      "buyerCity": "Müllheim im Markgräflerland",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45200000",
+        "45223210"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE132",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905475-2026",
+      "matchedCpv": [
+        "45223210"
+      ],
+      "score": 68
+    },
+    "906456-2026": {
+      "id": "906456-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Stahlkonstruktionen – Nürnberg, Regensburger Straße 104 - 106, 330-Stahlbau",
+      "buyer": "Bundesagentur für Arbeit, SB 93 Recht/Vergabe",
+      "buyerCity": "Nürnberg",
+      "country": "DEU",
+      "cpv": [
+        "45223210"
+      ],
+      "cpvMain": "45223210",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/906456-2026",
+      "matchedCpv": [
+        "45223210"
+      ],
+      "score": 68
+    },
+    "905300-2026": {
+      "id": "905300-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Installation von Einbauküchen – Neubau der Elsa-Brändström-Realschule / Ausstattung Hauswirtschaft - Lehrküche + Teeküchen",
+      "buyer": "Stadt Rheine",
+      "buyerCity": "Rheine",
+      "country": "DEU",
+      "cpv": [
+        "45421151"
+      ],
+      "cpvMain": "45421151",
+      "valueEur": null,
+      "deadline": "2027-02-16T09:00:00.000Z",
+      "nuts": [
+        "DEA37",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905300-2026",
+      "matchedCpv": [
+        "45421151"
+      ],
+      "score": 63
+    },
+    "905426-2026": {
+      "id": "905426-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Bau von Kantinen – Neubau Berufskolleg Dinslaken - VE 023 - Cafeteria + Lehrküchen",
+      "buyer": "Kreis Wesel",
+      "buyerCity": "Wesel",
+      "country": "DEU",
+      "cpv": [
+        "45212422",
+        "45421151"
+      ],
+      "cpvMain": "45212422",
+      "valueEur": 527093.15,
+      "deadline": null,
+      "nuts": [
+        "DEA1F",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905426-2026",
+      "matchedCpv": [
+        "45421151"
+      ],
+      "score": 60
+    },
+    "905047-2026": {
+      "id": "905047-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten für Schulgebäude – Neubau einer Stadtteilschule und Erweiterung eines Gymnasiums am Standort Turnierstieg 18 / 24 in Hamburg – Planungs- und Bauleistungen gem. VOB (Ausführung technische Ausrüstung)",
+      "buyer": "SBH | Schulbau Hamburg",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "45214200",
+        "45220000",
+        "45316000",
+        "45317000",
+        "45343000"
+      ],
+      "cpvMain": "45214200",
+      "valueEur": 11500000,
+      "deadline": null,
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/905047-2026",
+      "matchedCpv": [
+        "45343000"
+      ],
+      "score": 50
+    },
+    "907213-2026": {
+      "id": "907213-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Bautischlerarbeiten – Schreiner",
+      "buyer": "Landratsamt Landshut Kreiseigener Hochbau",
+      "buyerCity": "Essenbach",
+      "country": "DEU",
+      "cpv": [
+        "45421000",
+        "45421153",
+        "45422000",
+        "45420000"
+      ],
+      "cpvMain": "45421000",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE227",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/907213-2026",
+      "matchedCpv": [
+        "45421000",
+        "45421153"
+      ],
+      "score": 48
+    },
+    "906292-2026": {
+      "id": "906292-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Installation von Trennwänden – WC-Trennwände 2. BA - Umbau und Erweiterung der Bertolt-Brecht-Gesamtschule in Seelze",
+      "buyer": "Stadt Seelze - 21.1 Innere Verwaltung - Zentrale Vergabestelle",
+      "buyerCity": "Seelze",
+      "country": "DEU",
+      "cpv": [
+        "45421152"
+      ],
+      "cpvMain": "45421152",
+      "valueEur": 17482.25,
+      "deadline": null,
+      "nuts": [
+        "DE929",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/906292-2026",
+      "matchedCpv": [
+        "45421152"
+      ],
+      "score": 40
+    },
+    "906730-2026": {
+      "id": "906730-2026",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "title": "Deutschland – Gipskartonarbeiten – Energetische Sanierung Konradin-Grundschule und Erweiterung um 4 Klassenräume, Barbarossastraße 29 - 31, 87600 Kaufbeuren",
+      "buyer": "Stadt Kaufbeuren",
+      "buyerCity": "Kaufbeuren",
+      "country": "DEU",
+      "cpv": [
+        "45324000",
+        "45421146"
+      ],
+      "cpvMain": "45324000",
+      "valueEur": 37228.4,
+      "deadline": null,
+      "nuts": [
+        "DE272",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/906730-2026",
+      "matchedCpv": [
+        "45421146"
+      ],
+      "score": 40
     }
   },
-  "lastRun": "2026-12-28T13:36:06.016Z"
+  "lastRun": "2026-12-29T12:57:39.731Z"
 }
