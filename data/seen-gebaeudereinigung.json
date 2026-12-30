@@ -6653,7 +6653,11 @@
     "907142-2026": "2026-12-29T12:57:39.731Z",
     "905364-2026": "2026-12-29T12:57:39.731Z",
     "905476-2026": "2026-12-29T12:57:39.731Z",
-    "906130-2026": "2026-12-29T12:57:39.731Z"
+    "906130-2026": "2026-12-29T12:57:39.731Z",
+    "910380-2026": "2026-12-30T12:09:49.233Z",
+    "910490-2026": "2026-12-30T12:09:49.233Z",
+    "908888-2026": "2026-12-30T12:09:49.233Z",
+    "907773-2026": "2026-12-30T12:09:49.233Z"
   },
   "notices": {
     "447978-2026": {
@@ -173495,7 +173499,102 @@
         "90911200"
       ],
       "score": 60
+    },
+    "910380-2026": {
+      "id": "910380-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Reinigungs- und Hygienedienste – Spüldienstleistungen und andere küchenspezifischen Leistungen im Kasino der DEG",
+      "buyer": "DEG - Deutsche Investitions- und Entwicklungsgesellschaft mbH / Vergabestelle",
+      "buyerCity": "Köln",
+      "country": "DEU",
+      "cpv": [
+        "90900000",
+        "90910000"
+      ],
+      "cpvMain": "90900000",
+      "valueEur": 2500000,
+      "deadline": "2027-02-02T09:00:00.000Z",
+      "nuts": [
+        "DEA23",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/910380-2026",
+      "matchedCpv": [
+        "90910000"
+      ],
+      "score": 95
+    },
+    "910490-2026": {
+      "id": "910490-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Unterhaltsreinigung Rathaus Mittelstraße",
+      "buyer": "Gemeinde Schönefeld",
+      "buyerCity": "Schönefeld",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90910000"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-02-03T07:30:00.000Z",
+      "nuts": [
+        "DE406",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/910490-2026",
+      "matchedCpv": [
+        "90911200",
+        "90910000"
+      ],
+      "score": 83
+    },
+    "908888-2026": {
+      "id": "908888-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – Gebäudereinigung Beethovenstr. 15 ab 01.03.2027",
+      "buyer": "Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement",
+      "buyerCity": "Dresden",
+      "country": "DEU",
+      "cpv": [
+        "90910000"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": 1094435.58,
+      "deadline": null,
+      "nuts": [
+        "DED51",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/908888-2026",
+      "matchedCpv": [
+        "90910000"
+      ],
+      "score": 80
+    },
+    "907773-2026": {
+      "id": "907773-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Flüchtlingswohnheim Bochumer Str. 14-16 - UR",
+      "buyer": "Stadt Mannheim - Fachbereich Bau- und Immobilienmanagement",
+      "buyerCity": "Mannheim",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE126",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/907773-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 68
     }
   },
-  "lastRun": "2026-12-29T12:57:39.731Z"
+  "lastRun": "2026-12-30T12:09:49.233Z"
 }

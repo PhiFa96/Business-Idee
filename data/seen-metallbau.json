@@ -10387,7 +10387,16 @@
     "905047-2026": "2026-12-29T12:57:39.731Z",
     "907213-2026": "2026-12-29T12:57:39.731Z",
     "906292-2026": "2026-12-29T12:57:39.731Z",
-    "906730-2026": "2026-12-29T12:57:39.731Z"
+    "906730-2026": "2026-12-29T12:57:39.731Z",
+    "907935-2026": "2026-12-30T12:09:49.233Z",
+    "910141-2026": "2026-12-30T12:09:49.233Z",
+    "909541-2026": "2026-12-30T12:09:49.233Z",
+    "907701-2026": "2026-12-30T12:09:49.233Z",
+    "907889-2026": "2026-12-30T12:09:49.233Z",
+    "910014-2026": "2026-12-30T12:09:49.233Z",
+    "909497-2026": "2026-12-30T12:09:49.233Z",
+    "909816-2026": "2026-12-30T12:09:49.233Z",
+    "910450-2026": "2026-12-30T12:09:49.233Z"
   },
   "notices": {
     "519611-2026": {
@@ -281643,7 +281652,237 @@
         "45421146"
       ],
       "score": 40
+    },
+    "907935-2026": {
+      "id": "907935-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Trennwänden – WSB_16 (Innenelemente Holz-Alu)",
+      "buyer": "Amt Büsum-Wesselburen",
+      "buyerCity": "Büsum",
+      "country": "DEU",
+      "cpv": [
+        "45421141",
+        "45421152",
+        "45422000",
+        "45421160"
+      ],
+      "cpvMain": "45421141",
+      "valueEur": 75657.82,
+      "deadline": null,
+      "nuts": [
+        "DEF05",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/907935-2026",
+      "matchedCpv": [
+        "45421160",
+        "45421141",
+        "45421152"
+      ],
+      "score": 80
+    },
+    "910141-2026": {
+      "id": "910141-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Trennwänden – BÜ_16 (Innenelemente Holz-Alu)",
+      "buyer": "Amt Büsum-Wesselburen",
+      "buyerCity": "Büsum",
+      "country": "DEU",
+      "cpv": [
+        "45421141",
+        "45421160",
+        "45421152",
+        "45422000"
+      ],
+      "cpvMain": "45421141",
+      "valueEur": 366916.42,
+      "deadline": null,
+      "nuts": [
+        "DEF05",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/910141-2026",
+      "matchedCpv": [
+        "45421160",
+        "45421141",
+        "45421152"
+      ],
+      "score": 80
+    },
+    "909541-2026": {
+      "id": "909541-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen und Fenstern – Eißendorfer Straße 26 - Tischler Fenster",
+      "buyer": "GMH | Gebäudemanagement Hamburg GmbH",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "45421130"
+      ],
+      "cpvMain": "45421130",
+      "valueEur": 8641000,
+      "deadline": "2027-01-12T09:00:00.000Z",
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/909541-2026",
+      "matchedCpv": [
+        "45421130"
+      ],
+      "score": 75
+    },
+    "907701-2026": {
+      "id": "907701-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Installation von Trennwänden – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-14: WC-Trennwände",
+      "buyer": "Burgenlandkreis",
+      "buyerCity": "Naumburg (Saale)",
+      "country": "DEU",
+      "cpv": [
+        "45421152"
+      ],
+      "cpvMain": "45421152",
+      "valueEur": null,
+      "deadline": "2027-02-02T09:00:00.000Z",
+      "nuts": [
+        "DEE08",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/907701-2026",
+      "matchedCpv": [
+        "45421152"
+      ],
+      "score": 63
+    },
+    "907889-2026": {
+      "id": "907889-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Trennwänden – Mittelpunktgrundschule Hungen - Schreinerarbeiten Innentüren",
+      "buyer": "Landkreis Gießen - Der Kreisausschuss -",
+      "buyerCity": "Gießen",
+      "country": "DEU",
+      "cpv": [
+        "45421141",
+        "44221210",
+        "44221220"
+      ],
+      "cpvMain": "45421141",
+      "valueEur": null,
+      "deadline": "2027-01-29T11:00:00.000Z",
+      "nuts": [
+        "DE721",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/907889-2026",
+      "matchedCpv": [
+        "45421141",
+        "44221210",
+        "44221220"
+      ],
+      "score": 63
+    },
+    "910014-2026": {
+      "id": "910014-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Bauleistungen im Bereich der Löschanlagen für den Neubau Herzzentrum und Informatics for Life am Universitätsklinikum Heidelberg VE 474.01",
+      "buyer": "Universitätsklinikum Heidelberg",
+      "buyerCity": "Heidelberg",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45343200"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": null,
+      "deadline": "2027-01-27T10:00:00.000Z",
+      "nuts": [
+        "DE125",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/910014-2026",
+      "matchedCpv": [
+        "45343200"
+      ],
+      "score": 63
+    },
+    "909497-2026": {
+      "id": "909497-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Bau von Sporthallen – Neubau Schulcampus Deisenhofen - Prallwand Sporthalle",
+      "buyer": "Zweckverband Staatliche weiterführende Schulen im Süden des Landkreises München",
+      "buyerCity": "Oberhaching",
+      "country": "DEU",
+      "cpv": [
+        "45212225",
+        "45421131",
+        "45421000",
+        "45432210"
+      ],
+      "cpvMain": "45212225",
+      "valueEur": 637409.23,
+      "deadline": null,
+      "nuts": [
+        "DE21H",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/909497-2026",
+      "matchedCpv": [
+        "45421131",
+        "45421000"
+      ],
+      "score": 60
+    },
+    "909816-2026": {
+      "id": "909816-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Bautischlerarbeiten – Tischler Ausbau und Innentüren",
+      "buyer": "Landratsamt Eichstätt",
+      "buyerCity": "Eichstätt",
+      "country": "DEU",
+      "cpv": [
+        "45421000",
+        "45421131",
+        "45420000"
+      ],
+      "cpvMain": "45421000",
+      "valueEur": 1253088.25,
+      "deadline": null,
+      "nuts": [
+        "DE219",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/909816-2026",
+      "matchedCpv": [
+        "45421000",
+        "45421131"
+      ],
+      "score": 60
+    },
+    "910450-2026": {
+      "id": "910450-2026",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "title": "Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – Brandschutzsanierung_Pommernallee 2-4 - VOEK 421-25",
+      "buyer": "Bundesanstalt für Immobilienaufgaben",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "45111000",
+        "45343100"
+      ],
+      "cpvMain": "45111000",
+      "valueEur": 445358,
+      "deadline": null,
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/910450-2026",
+      "matchedCpv": [
+        "45343100"
+      ],
+      "score": 60
     }
   },
-  "lastRun": "2026-12-29T12:57:39.731Z"
+  "lastRun": "2026-12-30T12:09:49.233Z"
 }
