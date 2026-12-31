@@ -6657,7 +6657,16 @@
     "910380-2026": "2026-12-30T12:09:49.233Z",
     "910490-2026": "2026-12-30T12:09:49.233Z",
     "908888-2026": "2026-12-30T12:09:49.233Z",
-    "907773-2026": "2026-12-30T12:09:49.233Z"
+    "907773-2026": "2026-12-30T12:09:49.233Z",
+    "911259-2026": "2026-12-31T12:39:13.833Z",
+    "911329-2026": "2026-12-31T12:39:13.833Z",
+    "913104-2026": "2026-12-31T12:39:13.833Z",
+    "911804-2026": "2026-12-31T12:39:13.833Z",
+    "912727-2026": "2026-12-31T12:39:13.833Z",
+    "912071-2026": "2026-12-31T12:39:13.833Z",
+    "912267-2026": "2026-12-31T12:39:13.833Z",
+    "911755-2026": "2026-12-31T12:39:13.833Z",
+    "911976-2026": "2026-12-31T12:39:13.833Z"
   },
   "notices": {
     "447978-2026": {
@@ -173594,7 +173603,232 @@
         "90911200"
       ],
       "score": 68
+    },
+    "911259-2026": {
+      "id": "911259-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Gebäudereinigung im StO-Bereich Müllheim",
+      "buyer": "Bundeswehr Dienstleistungszentrum Stetten a.k.M.",
+      "buyerCity": "Stetten a.k.M.",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-02-25T12:00:00.000Z",
+      "nuts": [
+        "DE131",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911259-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 83
+    },
+    "911329-2026": {
+      "id": "911329-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Technische Unterstützung – Betreuung & Pflege Radioaktivitätsmesssysteme, Gelände- & Sensorpflege & Hausmeisterservice Kahler Asten, Nürburg-B. & Bad Lippspringe und Reinigung Greifswald des Deutschen Wetterdienstes (DWD)",
+      "buyer": "Deutscher Wetterdienst",
+      "buyerCity": "Offenbach am Main",
+      "country": "DEU",
+      "cpv": [
+        "71356300",
+        "77314000",
+        "90911200",
+        "90911300",
+        "98341140"
+      ],
+      "cpvMain": "71356300",
+      "valueEur": null,
+      "deadline": "2027-01-25T22:59:00.000Z",
+      "nuts": [
+        "DE713",
+        "DEA57",
+        "DEB12",
+        "DEA47",
+        "DE80N",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911329-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911300"
+      ],
+      "score": 83
+    },
+    "913104-2026": {
+      "id": "913104-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Gebäudereinigung der Reichspräsident-Ebert-Kaserne und Dienstliegenschaft Reiherdamm Hamburg",
+      "buyer": "Bundeswehr-Dienstleistungszentrum Hamburg",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "90911200",
+        "90911100"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": "2027-02-01T12:00:00.000Z",
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/913104-2026",
+      "matchedCpv": [
+        "90911200",
+        "90911100"
+      ],
+      "score": 83
+    },
+    "911804-2026": {
+      "id": "911804-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Wohnungs-, Gebäude- und Fensterreinigung – Unterhalts− und Glasreinigung am Baumwipfelpfad Steigerwald",
+      "buyer": "Bayerische Staatsforsten AöR",
+      "buyerCity": "Regensburg",
+      "country": "DEU",
+      "cpv": [
+        "90911000"
+      ],
+      "cpvMain": "90911000",
+      "valueEur": 243100,
+      "deadline": null,
+      "nuts": [
+        "DE245",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911804-2026",
+      "matchedCpv": [
+        "90911000"
+      ],
+      "score": 80
+    },
+    "912727-2026": {
+      "id": "912727-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Reinigungsdienste – Gebäudereinigung - ABZ Bobritzsch",
+      "buyer": "Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement",
+      "buyerCity": "Dresden",
+      "country": "DEU",
+      "cpv": [
+        "90910000"
+      ],
+      "cpvMain": "90910000",
+      "valueEur": 989529.73,
+      "deadline": null,
+      "nuts": [
+        "DED43",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/912727-2026",
+      "matchedCpv": [
+        "90910000"
+      ],
+      "score": 80
+    },
+    "912071-2026": {
+      "id": "912071-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – UHR Brentanoschule",
+      "buyer": "Stadt Frankfurt am Main, Amt für Bau und Immobilien",
+      "buyerCity": "Frankfurt am Main",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE712",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/912071-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 68
+    },
+    "912267-2026": {
+      "id": "912267-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – UHR Albert-Schweitzer-Schule",
+      "buyer": "Stadt Frankfurt am Main, Amt für Bau und Immobilien",
+      "buyerCity": "Frankfurt am Main",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": null,
+      "deadline": null,
+      "nuts": [
+        "DE712",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/912267-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 68
+    },
+    "911755-2026": {
+      "id": "911755-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Technische Unterstützung – Gelände- und Sensorpflege an den DWD Standorten Lingen-Baccum und Hannover-Nordstadt, Sensorpflege am DWD Standort Norderney und Hausmeisterservice inkl. Reinigung (Leerstand) am DWD Standort Fehmarn",
+      "buyer": "Deutscher Wetterdienst",
+      "buyerCity": "Offenbach am Main",
+      "country": "DEU",
+      "cpv": [
+        "71356300",
+        "77314000",
+        "98341140",
+        "90911200"
+      ],
+      "cpvMain": "71356300",
+      "valueEur": 86371,
+      "deadline": null,
+      "nuts": [
+        "DE713",
+        "DEU",
+        "DE949",
+        "DE947",
+        "DEF08",
+        "DE929"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911755-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 60
+    },
+    "911976-2026": {
+      "id": "911976-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Gebäudereinigung – Stadtbücherei im Herzogkasten Volkshochschulen",
+      "buyer": "Stadt Ingolstadt",
+      "buyerCity": "Ingolstadt",
+      "country": "DEU",
+      "cpv": [
+        "90911200"
+      ],
+      "cpvMain": "90911200",
+      "valueEur": 46376.14,
+      "deadline": null,
+      "nuts": [
+        "DE211",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911976-2026",
+      "matchedCpv": [
+        "90911200"
+      ],
+      "score": 60
     }
   },
-  "lastRun": "2026-12-30T12:09:49.233Z"
+  "lastRun": "2026-12-31T12:39:13.833Z"
 }

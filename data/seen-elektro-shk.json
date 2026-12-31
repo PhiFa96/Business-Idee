@@ -20035,7 +20035,24 @@
     "908582-2026": "2026-12-30T12:09:49.233Z",
     "908938-2026": "2026-12-30T12:09:49.233Z",
     "910124-2026": "2026-12-30T12:09:49.233Z",
-    "910152-2026": "2026-12-30T12:09:49.233Z"
+    "910152-2026": "2026-12-30T12:09:49.233Z",
+    "913372-2026": "2026-12-31T12:39:13.833Z",
+    "911360-2026": "2026-12-31T12:39:13.833Z",
+    "912132-2026": "2026-12-31T12:39:13.833Z",
+    "911559-2026": "2026-12-31T12:39:13.833Z",
+    "911596-2026": "2026-12-31T12:39:13.833Z",
+    "912810-2026": "2026-12-31T12:39:13.833Z",
+    "911852-2026": "2026-12-31T12:39:13.833Z",
+    "912050-2026": "2026-12-31T12:39:13.833Z",
+    "910807-2026": "2026-12-31T12:39:13.833Z",
+    "910993-2026": "2026-12-31T12:39:13.833Z",
+    "911686-2026": "2026-12-31T12:39:13.833Z",
+    "913139-2026": "2026-12-31T12:39:13.833Z",
+    "911303-2026": "2026-12-31T12:39:13.833Z",
+    "911708-2026": "2026-12-31T12:39:13.833Z",
+    "912428-2026": "2026-12-31T12:39:13.833Z",
+    "912942-2026": "2026-12-31T12:39:13.833Z",
+    "912901-2026": "2026-12-31T12:39:13.833Z"
   },
   "notices": {
     "521697-2026": {
@@ -531153,7 +531170,459 @@
         "45331210"
       ],
       "score": 40
+    },
+    "913372-2026": {
+      "id": "913372-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Betankung von Fahrzeugen – Diverse Liegenschaften - Dienstleistungskonzession Gestattung",
+      "buyer": "Land Berlin – Sondervermögen Immobilien des Landes Berlin (SILB) c/o BIM Berliner Immobilienmanagement GmbH",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "63712600",
+        "31158000",
+        "31681500",
+        "45223300",
+        "45311000",
+        "45311200",
+        "71323100",
+        "71322000",
+        "34144900"
+      ],
+      "cpvMain": "63712600",
+      "valueEur": 3945004.97,
+      "deadline": "2027-02-16T11:50:00.000Z",
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/913372-2026",
+      "matchedCpv": [
+        "45311000",
+        "45311200"
+      ],
+      "score": 95
+    },
+    "911360-2026": {
+      "id": "911360-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Installation von Zentralheizungen – Sanierung Schwimmbad Gemeinde Türkenfeld_LV_402_Wärmeversorgungsanlagen",
+      "buyer": "Gemeinde Türkenfeld",
+      "buyerCity": "Türkenfeld",
+      "country": "DEU",
+      "cpv": [
+        "45331100",
+        "45330000",
+        "45321000",
+        "45331000"
+      ],
+      "cpvMain": "45331100",
+      "valueEur": null,
+      "deadline": "2027-02-05T10:30:00.000Z",
+      "nuts": [
+        "DE21C",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911360-2026",
+      "matchedCpv": [
+        "45330000",
+        "45331000",
+        "45331100"
+      ],
+      "score": 83
+    },
+    "912132-2026": {
+      "id": "912132-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Neubau Grundschule Wertheim - Lüftungsinstallation nach DIN 18379",
+      "buyer": "Stadt Wertheim",
+      "buyerCity": "Wertheim",
+      "country": "DEU",
+      "cpv": [
+        "45331000",
+        "45331200",
+        "45331210"
+      ],
+      "cpvMain": "45331000",
+      "valueEur": null,
+      "deadline": "2027-02-01T10:00:00.000Z",
+      "nuts": [
+        "DE11B",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/912132-2026",
+      "matchedCpv": [
+        "45331000",
+        "45331200",
+        "45331210"
+      ],
+      "score": 83
+    },
+    "911559-2026": {
+      "id": "911559-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Bau von Grundschulen – Elektroarbeiten für den Neubau einer Grundschulerweiterung und Neubau einer Mensa mit Kita",
+      "buyer": "Gemeinde Berghaupten",
+      "buyerCity": "Berghaupten",
+      "country": "DEU",
+      "cpv": [
+        "45214210",
+        "45311200",
+        "45212422"
+      ],
+      "cpvMain": "45214210",
+      "valueEur": 835096.06,
+      "deadline": null,
+      "nuts": [
+        "DE134",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911559-2026",
+      "matchedCpv": [
+        "45311200"
+      ],
+      "score": 80
+    },
+    "911596-2026": {
+      "id": "911596-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Bau von Grundschulen – Heizungsbau- und Sanitärbauarbeiten für den Neubau der Grundschulerweiterung und den Neubau der Mensa mit Kita",
+      "buyer": "Gemeinde Berghaupten",
+      "buyerCity": "Berghaupten",
+      "country": "DEU",
+      "cpv": [
+        "45214210",
+        "45332400",
+        "45331000",
+        "45212422"
+      ],
+      "cpvMain": "45214210",
+      "valueEur": 516031.52,
+      "deadline": null,
+      "nuts": [
+        "DE134",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911596-2026",
+      "matchedCpv": [
+        "45331000",
+        "45332400"
+      ],
+      "score": 80
+    },
+    "912810-2026": {
+      "id": "912810-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Bauleistungen im Bereich Gas, Wasser, Abwasser für den Neubau Herzzentrum und Informatics for Life am Universitätsklinikum Heidelberg",
+      "buyer": "Universitätsklinikum Heidelberg",
+      "buyerCity": "Heidelberg",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "44163111",
+        "45332000",
+        "44161200",
+        "44161100"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": 10997292.86,
+      "deadline": null,
+      "nuts": [
+        "DE125",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/912810-2026",
+      "matchedCpv": [
+        "45332000"
+      ],
+      "score": 80
+    },
+    "911852-2026": {
+      "id": "911852-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Installation von Lüftungs- und Klimaanlagen – KH Merheim - Haus 20B, Umbau Station 3C Intensivstation - Raumlufttechnik",
+      "buyer": "Kliniken der Stadt Köln gGmbH",
+      "buyerCity": "Köln",
+      "country": "DEU",
+      "cpv": [
+        "45331200",
+        "42500000"
+      ],
+      "cpvMain": "45331200",
+      "valueEur": 660000,
+      "deadline": "2027-02-04T13:00:00.000Z",
+      "nuts": [
+        "DEA23",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911852-2026",
+      "matchedCpv": [
+        "45331200"
+      ],
+      "score": 75
+    },
+    "912050-2026": {
+      "id": "912050-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Installation von Sanitäreinrichtungen – KH Merheim - Haus 20B, Umbau Station 3C Intensivstation - Sanitärarbeiten",
+      "buyer": "Kliniken der Stadt Köln gGmbH",
+      "buyerCity": "Köln",
+      "country": "DEU",
+      "cpv": [
+        "45332400"
+      ],
+      "cpvMain": "45332400",
+      "valueEur": 365000,
+      "deadline": "2027-02-02T13:00:00.000Z",
+      "nuts": [
+        "DEA23",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/912050-2026",
+      "matchedCpv": [
+        "45332400"
+      ],
+      "score": 75
+    },
+    "910807-2026": {
+      "id": "910807-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Installation von Zentralheizungen – Neubau Grundschule Wertheim - Heizungsinstallation nach DIN 18380",
+      "buyer": "Stadt Wertheim",
+      "buyerCity": "Wertheim",
+      "country": "DEU",
+      "cpv": [
+        "45331100",
+        "44621220",
+        "44621110",
+        "42512300",
+        "39715210",
+        "42131110",
+        "42511110"
+      ],
+      "cpvMain": "45331100",
+      "valueEur": null,
+      "deadline": "2027-02-01T09:45:00.000Z",
+      "nuts": [
+        "DE11B",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/910807-2026",
+      "matchedCpv": [
+        "45331100"
+      ],
+      "score": 63
+    },
+    "910993-2026": {
+      "id": "910993-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Installation von Sanitäreinrichtungen – Neubau Grundschule Wertheim - Sanitärinstallation nach DIN 18381",
+      "buyer": "Stadt Wertheim",
+      "buyerCity": "Wertheim",
+      "country": "DEU",
+      "cpv": [
+        "45332400",
+        "45232460",
+        "39715300",
+        "42131400"
+      ],
+      "cpvMain": "45332400",
+      "valueEur": null,
+      "deadline": "2027-02-01T10:15:00.000Z",
+      "nuts": [
+        "DE11B",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/910993-2026",
+      "matchedCpv": [
+        "45332400"
+      ],
+      "score": 63
+    },
+    "911686-2026": {
+      "id": "911686-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Installation von Lüftungsanlagen – Raumlufttechnische Anlagen, Bauarbeiten zu RL-Technik",
+      "buyer": "Land Berlin – Sondervermögen Immobilien des Landes Berlin (SILB) c/o BIM Berliner Immobilienmanagement GmbH",
+      "buyerCity": "Berlin",
+      "country": "DEU",
+      "cpv": [
+        "45331210"
+      ],
+      "cpvMain": "45331210",
+      "valueEur": null,
+      "deadline": "2027-02-04T08:10:00.000Z",
+      "nuts": [
+        "DE300",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911686-2026",
+      "matchedCpv": [
+        "45331210"
+      ],
+      "score": 63
+    },
+    "913139-2026": {
+      "id": "913139-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Elektrotechnikinstallation – Sanierung Ufgauhalle - Elektroinstallation",
+      "buyer": "Stadt Rheinstetten",
+      "buyerCity": "Rheinstetten",
+      "country": "DEU",
+      "cpv": [
+        "45315100"
+      ],
+      "cpvMain": "45315100",
+      "valueEur": null,
+      "deadline": "2027-02-01T08:00:00.000Z",
+      "nuts": [
+        "DE123",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/913139-2026",
+      "matchedCpv": [
+        "45315100"
+      ],
+      "score": 63
+    },
+    "911303-2026": {
+      "id": "911303-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Bau von Grundschulen – Lüftungsbauarbeiten für den Neubau der Grundschulerweiterung und Neubau Mensa mit Kita",
+      "buyer": "Gemeinde Berghaupten",
+      "buyerCity": "Berghaupten",
+      "country": "DEU",
+      "cpv": [
+        "45214210",
+        "45331210",
+        "45212422"
+      ],
+      "cpvMain": "45214210",
+      "valueEur": 486938.53,
+      "deadline": null,
+      "nuts": [
+        "DE134",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911303-2026",
+      "matchedCpv": [
+        "45331210"
+      ],
+      "score": 60
+    },
+    "911708-2026": {
+      "id": "911708-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Stromversorgungsanlagen – Schlüsselfertige Realisierung und Finanzierung von drei Batteriespeicheranlagen mit einer Gesamtleistung von ca. 22 MW",
+      "buyer": "Stadtwerke Neumarkt i.d.OPf. Energie GmbH",
+      "buyerCity": "Neumarkt",
+      "country": "DEU",
+      "cpv": [
+        "45315300",
+        "51110000",
+        "31400000",
+        "66113000",
+        "71314000"
+      ],
+      "cpvMain": "45315300",
+      "valueEur": 20620000,
+      "deadline": null,
+      "nuts": [
+        "DE236",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911708-2026",
+      "matchedCpv": [
+        "45315300"
+      ],
+      "score": 60
+    },
+    "912428-2026": {
+      "id": "912428-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Ladegeräte – VLG - Beschaffung von Ladeinfrastruktur für Elektrobusse",
+      "buyer": "Verkehrsgesellschaft Landkreis Gifhorn mbH (VLG)",
+      "buyerCity": "Gifhorn",
+      "country": "DEU",
+      "cpv": [
+        "31158000",
+        "45311200"
+      ],
+      "cpvMain": "31158000",
+      "valueEur": 0,
+      "deadline": null,
+      "nuts": [
+        "DE914",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/912428-2026",
+      "matchedCpv": [
+        "45311200"
+      ],
+      "score": 60
+    },
+    "912942-2026": {
+      "id": "912942-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Gleichrichter – Neubau GUW Wendeschleife - hier: technische Ausrüstung",
+      "buyer": "MV Mannheimer Verkehr GmbH",
+      "buyerCity": "Mannheim",
+      "country": "DEU",
+      "cpv": [
+        "31153000",
+        "31682300",
+        "31158100",
+        "31170000",
+        "31213300",
+        "31214000",
+        "45317300",
+        "51112000",
+        "51112200",
+        "31200000",
+        "31230000",
+        "31210000",
+        "31682000",
+        "31151000",
+        "31162000"
+      ],
+      "cpvMain": "31153000",
+      "valueEur": 424287.96,
+      "deadline": null,
+      "nuts": [
+        "DE126",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/912942-2026",
+      "matchedCpv": [
+        "45317300"
+      ],
+      "score": 60
+    },
+    "912901-2026": {
+      "id": "912901-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Bau von Grundschulen – Die Gemeinde Berghaupten baut im Rahmen der Einführung des Rechtsanspruchs auf Ganztagsbetreuung eine Grundschulerweiterung sowie einen Neubau einer Mensa und Kita. Hier geht es um den Bau der Aufzugsanlagen.",
+      "buyer": "Gemeinde Berghaupten",
+      "buyerCity": "Berghaupten",
+      "country": "DEU",
+      "cpv": [
+        "45214210",
+        "45313100",
+        "45212422"
+      ],
+      "cpvMain": "45214210",
+      "valueEur": 91390,
+      "deadline": null,
+      "nuts": [
+        "DE134",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/912901-2026",
+      "matchedCpv": [
+        "45313100"
+      ],
+      "score": 40
     }
   },
-  "lastRun": "2026-12-30T12:09:49.233Z"
+  "lastRun": "2026-12-31T12:39:13.833Z"
 }

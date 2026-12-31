@@ -2830,7 +2830,9 @@
     "907413-2026": "2026-12-30T12:09:49.233Z",
     "908913-2026": "2026-12-30T12:09:49.233Z",
     "910060-2026": "2026-12-30T12:09:49.233Z",
-    "910422-2026": "2026-12-30T12:09:49.233Z"
+    "910422-2026": "2026-12-30T12:09:49.233Z",
+    "911329-2026": "2026-12-31T12:39:13.833Z",
+    "911755-2026": "2026-12-31T12:39:13.833Z"
   },
   "notices": {
     "519810-2026": {
@@ -77757,7 +77759,68 @@
         "45112713"
       ],
       "score": 40
+    },
+    "911329-2026": {
+      "id": "911329-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Technische Unterstützung – Betreuung & Pflege Radioaktivitätsmesssysteme, Gelände- & Sensorpflege & Hausmeisterservice Kahler Asten, Nürburg-B. & Bad Lippspringe und Reinigung Greifswald des Deutschen Wetterdienstes (DWD)",
+      "buyer": "Deutscher Wetterdienst",
+      "buyerCity": "Offenbach am Main",
+      "country": "DEU",
+      "cpv": [
+        "71356300",
+        "77314000",
+        "90911200",
+        "90911300",
+        "98341140"
+      ],
+      "cpvMain": "71356300",
+      "valueEur": null,
+      "deadline": "2027-01-25T22:59:00.000Z",
+      "nuts": [
+        "DE713",
+        "DEA57",
+        "DEB12",
+        "DEA47",
+        "DE80N",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911329-2026",
+      "matchedCpv": [
+        "77314000"
+      ],
+      "score": 83
+    },
+    "911755-2026": {
+      "id": "911755-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Technische Unterstützung – Gelände- und Sensorpflege an den DWD Standorten Lingen-Baccum und Hannover-Nordstadt, Sensorpflege am DWD Standort Norderney und Hausmeisterservice inkl. Reinigung (Leerstand) am DWD Standort Fehmarn",
+      "buyer": "Deutscher Wetterdienst",
+      "buyerCity": "Offenbach am Main",
+      "country": "DEU",
+      "cpv": [
+        "71356300",
+        "77314000",
+        "98341140",
+        "90911200"
+      ],
+      "cpvMain": "71356300",
+      "valueEur": 86371,
+      "deadline": null,
+      "nuts": [
+        "DE713",
+        "DEU",
+        "DE949",
+        "DE947",
+        "DEF08",
+        "DE929"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911755-2026",
+      "matchedCpv": [
+        "77314000"
+      ],
+      "score": 80
     }
   },
-  "lastRun": "2026-12-30T12:09:49.233Z"
+  "lastRun": "2026-12-31T12:39:13.833Z"
 }

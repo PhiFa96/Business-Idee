@@ -10396,7 +10396,14 @@
     "910014-2026": "2026-12-30T12:09:49.233Z",
     "909497-2026": "2026-12-30T12:09:49.233Z",
     "909816-2026": "2026-12-30T12:09:49.233Z",
-    "910450-2026": "2026-12-30T12:09:49.233Z"
+    "910450-2026": "2026-12-30T12:09:49.233Z",
+    "911142-2026": "2026-12-31T12:39:13.833Z",
+    "912697-2026": "2026-12-31T12:39:13.833Z",
+    "913205-2026": "2026-12-31T12:39:13.833Z",
+    "911398-2026": "2026-12-31T12:39:13.833Z",
+    "910803-2026": "2026-12-31T12:39:13.833Z",
+    "911131-2026": "2026-12-31T12:39:13.833Z",
+    "911383-2026": "2026-12-31T12:39:13.833Z"
   },
   "notices": {
     "519611-2026": {
@@ -281882,7 +281889,185 @@
         "45343100"
       ],
       "score": 60
+    },
+    "911142-2026": {
+      "id": "911142-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Konstruktiver Holzbau, Stahlbau, Fenster",
+      "buyer": "FHH Bezirksamt Hamburg-Mitte vertreten durch Sprinkenhof GmbH",
+      "buyerCity": "Hamburg",
+      "country": "DEU",
+      "cpv": [
+        "45421100",
+        "45223210",
+        "45422100"
+      ],
+      "cpvMain": "45421100",
+      "valueEur": 1871317.6,
+      "deadline": null,
+      "nuts": [
+        "DE600",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911142-2026",
+      "matchedCpv": [
+        "45421100",
+        "45223210"
+      ],
+      "score": 80
+    },
+    "912697-2026": {
+      "id": "912697-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Bauarbeiten – Generalsanierung Kreiskrankenhaus Heppenheim - Innentüren",
+      "buyer": "Kreiskrankenhaus Bergstraße GmbH eine Einrichtung des Universitätsklinikums Heidelberg",
+      "buyerCity": "Heppenheim",
+      "country": "DEU",
+      "cpv": [
+        "45000000",
+        "45421100"
+      ],
+      "cpvMain": "45000000",
+      "valueEur": 174924,
+      "deadline": null,
+      "nuts": [
+        "DE715",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/912697-2026",
+      "matchedCpv": [
+        "45421100"
+      ],
+      "score": 80
+    },
+    "913205-2026": {
+      "id": "913205-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Bau von Grundschulen – Stahlbauarbeiten für den Neubau einer Grundschulerweiterung und Neubau einer Mensa mit Kita",
+      "buyer": "Gemeinde Berghaupten",
+      "buyerCity": "Berghaupten",
+      "country": "DEU",
+      "cpv": [
+        "45214210",
+        "45262410",
+        "44233000",
+        "45223210",
+        "45212422",
+        "45262400"
+      ],
+      "cpvMain": "45214210",
+      "valueEur": 136230.1,
+      "deadline": null,
+      "nuts": [
+        "DE134",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/913205-2026",
+      "matchedCpv": [
+        "45262410",
+        "45223210"
+      ],
+      "score": 80
+    },
+    "911398-2026": {
+      "id": "911398-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Bautischlerei-Einbauarbeiten ohne Metall – Neubau der Elsa-Brändström-Realschule / Tischlerarbeiten",
+      "buyer": "Stadt Rheine",
+      "buyerCity": "Rheine",
+      "country": "DEU",
+      "cpv": [
+        "45421150",
+        "45420000"
+      ],
+      "cpvMain": "45421150",
+      "valueEur": null,
+      "deadline": "2027-02-09T09:00:00.000Z",
+      "nuts": [
+        "DEA37",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911398-2026",
+      "matchedCpv": [
+        "45421150"
+      ],
+      "score": 63
+    },
+    "910803-2026": {
+      "id": "910803-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Fenstern – Fenster Aussenturen Haus 1",
+      "buyer": "Staatl. Bauamt München 1",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45421132"
+      ],
+      "cpvMain": "45421132",
+      "valueEur": 189542.76,
+      "deadline": null,
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/910803-2026",
+      "matchedCpv": [
+        "45421132"
+      ],
+      "score": 60
+    },
+    "911131-2026": {
+      "id": "911131-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Einbau von Fenstern – Fenster Aussenturen Haus 2",
+      "buyer": "Staatl. Bauamt München 1",
+      "buyerCity": "München",
+      "country": "DEU",
+      "cpv": [
+        "45421132"
+      ],
+      "cpvMain": "45421132",
+      "valueEur": 207635.6,
+      "deadline": null,
+      "nuts": [
+        "DE212",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911131-2026",
+      "matchedCpv": [
+        "45421132"
+      ],
+      "score": 60
+    },
+    "911383-2026": {
+      "id": "911383-2026",
+      "publishedAt": "2026-12-30T23:00:00.000Z",
+      "title": "Deutschland – Bautischlerei-Einbauarbeiten – Grundschulstandort Schönwalde (Schule, Sporthalle, Buswendeschleife, Sport- und Freianlagen): Einbaumöbel",
+      "buyer": "Gemeinde Wandlitz",
+      "buyerCity": "Wandlitz",
+      "country": "DEU",
+      "cpv": [
+        "45420000",
+        "45421143",
+        "39100000",
+        "39160000",
+        "39110000",
+        "45421151"
+      ],
+      "cpvMain": "45420000",
+      "valueEur": 151748.75,
+      "deadline": null,
+      "nuts": [
+        "DE405",
+        "DEU"
+      ],
+      "url": "https://ted.europa.eu/bg/notice/-/detail/911383-2026",
+      "matchedCpv": [
+        "45421143",
+        "45421151"
+      ],
+      "score": 60
     }
   },
-  "lastRun": "2026-12-30T12:09:49.233Z"
+  "lastRun": "2026-12-31T12:39:13.833Z"
 }
