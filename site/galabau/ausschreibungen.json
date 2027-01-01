@@ -1,5 +1,163 @@
 [
   {
+    "id": "907918-2026",
+    "publishedAt": "2026-12-29T23:00:00.000Z",
+    "title": "Deutschland – Hausmeisterdienste – Facility-Management ZUE Gladbeck Verbund",
+    "buyer": "Bezirksregierung Münster",
+    "buyerCity": "Münster",
+    "country": "DEU",
+    "cpv": [
+      "98341140",
+      "77310000",
+      "90620000"
+    ],
+    "cpvMain": "98341140",
+    "valueEur": 390190,
+    "deadline": null,
+    "nuts": [
+      "DEA36",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/907918-2026",
+    "matchedCpv": [
+      "77310000"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-30T12:09:49.233Z"
+  },
+  {
+    "id": "910454-2026",
+    "publishedAt": "2026-12-29T23:00:00.000Z",
+    "title": "Deutschland – Baumpflege – Verkehrssicherungsmaßnahmen an kommunalen Bäumen",
+    "buyer": "Stadtverwaltung Hohen Neuendorf",
+    "buyerCity": "Hohen Neuendorf",
+    "country": "DEU",
+    "cpv": [
+      "77211500",
+      "77211400",
+      "77300000",
+      "77340000",
+      "77341000"
+    ],
+    "cpvMain": "77211500",
+    "valueEur": 875343,
+    "deadline": null,
+    "nuts": [
+      "DE40A",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/910454-2026",
+    "matchedCpv": [
+      "77211500",
+      "77300000",
+      "77340000",
+      "77211400",
+      "77341000"
+    ],
+    "score": 80,
+    "firstSeenAt": "2026-12-30T12:09:49.233Z"
+  },
+  {
+    "id": "907413-2026",
+    "publishedAt": "2026-12-29T23:00:00.000Z",
+    "title": "Deutschland – Dienstleistungen im Gartenbau – Gärtnerische Pflege 2027, opt. Verlängerung bis 2030",
+    "buyer": "Stadt Frankfurt am Main, Grünflächenamt",
+    "buyerCity": "Frankfurt am Main",
+    "country": "DEU",
+    "cpv": [
+      "77300000",
+      "77313000"
+    ],
+    "cpvMain": "77300000",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/907413-2026",
+    "matchedCpv": [
+      "77300000",
+      "77313000"
+    ],
+    "score": 68,
+    "firstSeenAt": "2026-12-30T12:09:49.233Z"
+  },
+  {
+    "id": "908913-2026",
+    "publishedAt": "2026-12-29T23:00:00.000Z",
+    "title": "Deutschland – Dienstleistungen im Gartenbau – Hydrokulturpflege",
+    "buyer": "Landeshauptstadt München, Baureferat",
+    "buyerCity": "München",
+    "country": "DEU",
+    "cpv": [
+      "77300000",
+      "77330000"
+    ],
+    "cpvMain": "77300000",
+    "valueEur": 0.01,
+    "deadline": null,
+    "nuts": [
+      "DE212",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/908913-2026",
+    "matchedCpv": [
+      "77300000",
+      "77330000"
+    ],
+    "score": 60,
+    "firstSeenAt": "2026-12-30T12:09:49.233Z"
+  },
+  {
+    "id": "910060-2026",
+    "publishedAt": "2026-12-29T23:00:00.000Z",
+    "title": "Deutschland – Heckenschnitt – Pflegearbeiten Hauptfriedhof Landau für die Jahre 2027-2030 / Grünflächen-, Grab- und Wegepflege",
+    "buyer": "Stadtverwaltung Landau",
+    "buyerCity": "Landau in der Pfalz",
+    "country": "DEU",
+    "cpv": [
+      "77342000",
+      "98371111"
+    ],
+    "cpvMain": "77342000",
+    "valueEur": null,
+    "deadline": null,
+    "nuts": [
+      "DEB33",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/910060-2026",
+    "matchedCpv": [
+      "77342000"
+    ],
+    "score": 48,
+    "firstSeenAt": "2026-12-30T12:09:49.233Z"
+  },
+  {
+    "id": "910422-2026",
+    "publishedAt": "2026-12-29T23:00:00.000Z",
+    "title": "Deutschland – Dachabdichtungs- und -dämmarbeiten – Junges Wohnen am Waidesgrund - Dachabdichtungs- und Klempnerarbeiten",
+    "buyer": "Klinikum Fulda gAG",
+    "buyerCity": "Fulda",
+    "country": "DEU",
+    "cpv": [
+      "45261410",
+      "45112713",
+      "45261300"
+    ],
+    "cpvMain": "45261410",
+    "valueEur": 1,
+    "deadline": null,
+    "nuts": [
+      "DE732",
+      "DEU"
+    ],
+    "url": "https://ted.europa.eu/bg/notice/-/detail/910422-2026",
+    "matchedCpv": [
+      "45112713"
+    ],
+    "score": 40,
+    "firstSeenAt": "2026-12-30T12:09:49.233Z"
+  },
+  {
     "id": "906002-2026",
     "publishedAt": "2026-12-28T23:00:00.000Z",
     "title": "Deutschland – Technische Unterstützung – Betreuung & Pflege Radioaktivitätsmesssysteme, Gelände- & Sensorpflege & Hausmeisterservice Kahler Asten, Nürburg-B. & Bad Lippspringe und Reinigung Greifswald des Deutschen Wetterdienstes (DWD)",
@@ -3269,7 +3427,7 @@
     "matchedCpv": [
       "77300000"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-12-10T20:01:42.925Z"
   },
   {
@@ -4833,7 +4991,7 @@
       "77211100",
       "77211300"
     ],
-    "score": 95,
+    "score": 80,
     "firstSeenAt": "2026-12-04T05:28:20.950Z"
   },
   {
@@ -4952,7 +5110,7 @@
       "77211500",
       "77341000"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-12-04T05:28:20.950Z"
   },
   {
@@ -5158,7 +5316,7 @@
     "matchedCpv": [
       "77314000"
     ],
-    "score": 83,
+    "score": 68,
     "firstSeenAt": "2026-12-03T04:08:18.254Z"
   },
   {
